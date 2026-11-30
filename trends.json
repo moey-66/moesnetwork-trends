@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:46:39.526007Z",
+ "generatedAt": "2026-11-30T00:07:24.802466Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -71,20 +71,19 @@
    "label": "Blood sugar & metabolic",
    "group": "Health area",
    "kind": "topic",
-   "score": 82,
+   "score": 60,
    "direction": "up",
-   "growth": 2.47,
-   "recent": 13,
-   "baseline": 42,
+   "growth": 1.83,
+   "recent": 10,
+   "baseline": 45,
    "mentions": 55,
    "sources": 22,
-   "recentSources": 4,
+   "recentSources": 3,
    "categories": [
     "news",
     "sa"
    ],
    "spark": [
-    2,
     1,
     0,
     1,
@@ -97,7 +96,8 @@
     3,
     3,
     6,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -114,58 +114,6 @@
      "title": "Fiber Supplement Market Forecast to 2035: Demand to Accelerate on Gut Microbiome and Blood Sugar Management Trends",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMG9MS3VyN2hEQlBUUTZkT0VCZTJVZVZSMm9EeDNoUGkxN0RUcEoyUmJIUWhiRG1Ib241YURqMGN1VVFVYXhBRGVNbkZfZ2s2NUp0NWZlMUg5eVhyRVBRSWlGSVJSUGREazM5TXoxbnZ4cUY4czBQWWdZb01GY2ZFdnpuTHljSVI0WXJMM0ZKcFZjbF9ldjNpVkFhUXlFZVpVaWtXR0VaaDlIZksxbFBMaFpSN253UEgwNExkUGQzNkh2VFNmRy1fUVlQeUo2ZEFLa2hVQWJ4QkROWFU?oc=5",
      "source": "IndexBox (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "womens-health",
-   "label": "Women's health",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 47,
-   "direction": "up",
-   "growth": 1.57,
-   "recent": 3,
-   "baseline": 14,
-   "mentions": 17,
-   "sources": 13,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma",
-    "sa"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    2,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Prenatal Vitamin Ingredients Market To 2035: Bioavailability Shift Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQnFfcDEyZ3lwU2xrWk54ZHc0YklfLXlKSFMwUFIzdGlXQ2E1SlNXMndueG5EZ3poMDVld2tFS0ZWdWhrRVd0SENQZlQwakRibk83ZmRqb05yd2VuSExzTUZjb0VZeUZWa215eUFERTc0S1hYSXh5bDdpV3NQblVjRmMyWmh3TDkwckxhVUktY2pfQ1JHWHZYeXIwbmpzUV95OGFKeW50Z0pxSlNmRlhwYURVTTJmSGQwVm1MY3VkZXIzQVRCQzdXTnZ0M0VvMGpS?oc=5",
-     "source": "IndexBox (via Google News)"
-    },
-    {
-     "title": "Probiotics may ease menopause symptoms, but not hot flushes",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS1pOOU0wQ3llQ3l1dG4zb2gwYVZkb2ZIRFhaTmtKNTJoZWJhckw4VGM1eXZxakhJSzNJYTMxdmx4T1VGaTZuT3FYcWprSFBhM1FRdUlyTDdPbEdLX00wdXdaLWw5X0FjY1dHck5GRmFQUzBKdWp1cTMxaW5YWlZlZURMZDJZWHVjMHF5emhrLTBpTmswNkctYTBZdDdicEtWU296TFR3WC1Rdw?oc=5",
-     "source": "News-Medical (via Google News)"
-    },
-    {
-     "title": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-     "link": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/",
-     "source": "STAT"
     }
    ]
   },
@@ -188,7 +136,6 @@
    "spark": [
     0,
     0,
-    0,
     2,
     0,
     0,
@@ -198,6 +145,7 @@
     0,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -219,19 +167,18 @@
    "label": "Collagen",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 31,
+   "score": 38,
    "direction": "flat",
-   "growth": 0.88,
-   "recent": 8,
-   "baseline": 83,
-   "mentions": 91,
-   "sources": 62,
-   "recentSources": 8,
+   "growth": 0.97,
+   "recent": 9,
+   "baseline": 84,
+   "mentions": 93,
+   "sources": 63,
+   "recentSources": 9,
    "categories": [
     "news"
    ],
    "spark": [
-    5,
     1,
     8,
     1,
@@ -241,12 +188,18 @@
     3,
     4,
     2,
-    5,
+    6,
     7,
+    1,
     1,
     0
    ],
    "examples": [
+    {
+     "title": "Pro Collagen Ingredient Market To 2035: Premium Peptides and Clinical Claims Drive Forward Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFdmZER2YnBTUGcxdXNPaHR6NC0wRWZXd3FjVzRxbXZfYWhHZzFVOEg1dXVORzhrTUx6cDlBZEd4dVlEY1p3VXBPWDZSNzBaNTl4ZmZocjRnVVpIZGd0QlAyWFVwdlNHbDVrR3RtV0puT0ZlMXc0eWxqUjZXS1RoSUdIWWFPNldRT3VFbnZ4X245SkgxaDJtRGVSMkoxUDRWXzFYSGh0RFgyX3BLblIxT2hMMXFENXkxbVhkUGNWUlNuU1g2QTVIMVVNbDdmMnB1LTJBUWo5aE9tOVdfa0kxaDRrQWZWNkF5MmJsR3FXaTB1Zk5i?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
     {
      "title": "Collagen Supplements",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VM3VaRGptcVBvb0V2ZGZhblFzZjBWci1MeDhMYUVMeTJCNS0zTjJOSDZjVmV5c3JKbjZRMVRvOFhfbGVUVi1ObGRKenY2cXZER2dpYWN2VVJXOUg0dk5KVzJPOEUtZ0xXV2RsckRMcmtEdw?oc=5",
@@ -256,11 +209,6 @@
      "title": "Cosmic Doctor's Coco Collagen Is More Than the Ideal Holiday Flavor",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkREeE8wNDdvUDl2ZjZKdmdTRlFCMThkdWJSWXBORG9JQUU1REFoZWtTbTVoM0NuVlFKOTJaSXpJVDNDR2N4RG13a0ZiYnc5Tk9SeUZWU0ZpWlJFdVEtT3pjVWhJdHR4VkpodEtpNG5FNUNPLVRwVVdXckE5UFRDTjlSNFJGODhBSXhINjNrYjBYc0xWcTEzRFl3?oc=5",
      "source": "Yahoo Finance (via Google News)"
-    },
-    {
-     "title": "BioOptimal Supplements Shares Consumer Guide to Heavy Metal Testing in Collagen Powders",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHRuREpJZE5waHBDWGxlQWhYZWRSUTEyaHhYRW5ud1huV0pkVndyN2JMN1FZMjVhcXVCQ0Y2RlF4SnhmenVabmFSZVVhMkU0YW1OVjlmRTBrc3lGbDJZSE9hbEhNTEpSZ0FHLTRjcEo1VTlUOHZxYmxOWGRoWU1pZjh1M3BoT2UtRnlYMmFtOGI2aU5xYnJQMExWR2RXdjRlbGxCczhWb3hTZFRnMVlvSl9fX29uMHB6bF9Oajc1V0tKTC1wcUlHU2RQVlVEMm1GT1NhLW1GN3BDNVRZUFBzajB6UQ?oc=5",
-     "source": "The Des Moines Register (via Google News)"
     }
    ]
   },
@@ -269,12 +217,12 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 28,
+   "score": 29,
    "direction": "flat",
-   "growth": 1.2,
+   "growth": 1.24,
    "recent": 3,
-   "baseline": 21,
-   "mentions": 24,
+   "baseline": 20,
+   "mentions": 23,
    "sources": 7,
    "recentSources": 3,
    "categories": [
@@ -282,7 +230,6 @@
     "regulatory"
    ],
    "spark": [
-    2,
     2,
     0,
     3,
@@ -295,6 +242,7 @@
     0,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -332,7 +280,6 @@
     "news"
    ],
    "spark": [
-    3,
     4,
     6,
     8,
@@ -345,7 +292,8 @@
     0,
     6,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -370,19 +318,18 @@
    "label": "Powders & drink mixes",
    "group": "Format",
    "kind": "topic",
-   "score": 26,
+   "score": 25,
    "direction": "flat",
-   "growth": 1.17,
+   "growth": 1.15,
    "recent": 5,
-   "baseline": 37,
-   "mentions": 42,
-   "sources": 25,
+   "baseline": 38,
+   "mentions": 43,
+   "sources": 26,
    "recentSources": 4,
    "categories": [
     "news"
    ],
    "spark": [
-    1,
     5,
     0,
     1,
@@ -392,10 +339,11 @@
     3,
     2,
     0,
-    0,
+    1,
     3,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -435,7 +383,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -446,7 +393,8 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -458,6 +406,52 @@
      "title": "Nestlé tests wearable tech to power personalised nutrition",
      "link": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/",
      "source": "FoodNavigator"
+    }
+   ]
+  },
+  {
+   "id": "womens-health",
+   "label": "Women's health",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 20,
+   "direction": "flat",
+   "growth": 1.12,
+   "recent": 2,
+   "baseline": 15,
+   "mentions": 17,
+   "sources": 13,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "sa"
+   ],
+   "spark": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Prenatal Vitamin Ingredients Market To 2035: Bioavailability Shift Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQnFfcDEyZ3lwU2xrWk54ZHc0YklfLXlKSFMwUFIzdGlXQ2E1SlNXMndueG5EZ3poMDVld2tFS0ZWdWhrRVd0SENQZlQwakRibk83ZmRqb05yd2VuSExzTUZjb0VZeUZWa215eUFERTc0S1hYSXh5bDdpV3NQblVjRmMyWmh3TDkwckxhVUktY2pfQ1JHWHZYeXIwbmpzUV95OGFKeW50Z0pxSlNmRlhwYURVTTJmSGQwVm1MY3VkZXIzQVRCQzdXTnZ0M0VvMGpS?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Probiotics may ease menopause symptoms, but not hot flushes",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS1pOOU0wQ3llQ3l1dG4zb2gwYVZkb2ZIRFhaTmtKNTJoZWJhckw4VGM1eXZxakhJSzNJYTMxdmx4T1VGaTZuT3FYcWprSFBhM1FRdUlyTDdPbEdLX00wdXdaLWw5X0FjY1dHck5GRmFQUzBKdWp1cTMxaW5YWlZlZURMZDJZWHVjMHF5emhrLTBpTmswNkctYTBZdDdicEtWU296TFR3WC1Rdw?oc=5",
+     "source": "News-Medical (via Google News)"
     }
    ]
   },
@@ -480,7 +474,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -490,6 +483,7 @@
     0,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -503,56 +497,6 @@
      "title": "Garden of Life Raw Probiotics for Men - Acidophilus and Bifidobacteria Probiotic-Created Vitamins, Minerals, Enzymes and Prebiotics - Gluten and Soy-Free, Non-GMO - 90 Vegetarian Capsules",
      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQY2RUQlZRNk5BZC1BM19WUHo2TmxfcUcxWUdvdk9xNWpQd2VrRldWX2w1TWZYbkVSM3VyN2UxUW8wNkhfdEVTQ0hRd1lXOEhIUWZERGhQTjBOLWpybHJ3UG90V0xzX1gxeUZXVkJhOGNlZFZBNGRpb29ZWE9GRUxGZmNiYnlycDNEbktjQ0Q3SGRHaGJXZ1M1OTRjOFFQQVYxR3NWUC1KVzFKTWMwVm5xY2dtVDFpQkl4akVTOHNLOHRtODAyQ0thTjlZdXBhSUdPOWlXaU11U3h3WDlPQ0t2RWlSdTRHMDdwcEUyN3h2Mzh4ZGQzN25BRGVmZGFuSXVDQWo2emV6eUxvT2hSLXVnaUtYSTRxaWU4dUpKTl82QkFhZzAza2FsTkNXQVZEV1U3VUlDZjhMNHkxVW9vLVU4c3RkUGdFVHdabVJKSU5NbkRQdC1GdE8yc01YeUV1TDNqTlBGMDRvMmlTQllCcWc?oc=5",
      "source": "Whole Foods Market (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 8,
-   "direction": "down",
-   "growth": 0.51,
-   "recent": 8,
-   "baseline": 150,
-   "mentions": 158,
-   "sources": 82,
-   "recentSources": 8,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    9,
-    3,
-    6,
-    7,
-    1,
-    6,
-    2,
-    4,
-    6,
-    5,
-    5,
-    3,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "Thinking about creatine supplements? Try these foods first, says nutritionist",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldYZWwtTmRHeXhRenpKX205Vi1pZXRGdkdmOGNLeDc5bVZ2MW4zQktvSmY3enVDcGM3SGtSZ0Y1a1d4ZklNcUNCT2Iyd3o1RmV5TFBEcjg1cGFCYzNPRlVENFpmLUZaZUwySFlSOHB3SlE3VmNUSF9HZ0pSbmlzR1Z2QXNHRFBfVlF3cVFta2MwcFRkRlQ2UXhB?oc=5",
-     "source": "Men's Fitness (via Google News)"
-    },
-    {
-     "title": "Jeff Nippard Busts 12 Creatine Myths in 60 Seconds (The Timing One Surprised Even Experienced Lifters)",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWlWUFpBZkRRTmxyVDJQU2xnUnN1STFBaGk5UjlMSXdBVl96NDRJd3JqOHJ2RnBWdGVqTk96SzRvMUNGSl8wb3lqVGpKeGducVo0N2hoNmlLbmJROWp3Yi1od2xKNVR0T3FTRFZzcERYa2cwZlZGX1BvMldMalNtZlZB?oc=5",
-     "source": "BoxLife Magazine (via Google News)"
-    },
-    {
-     "title": "So, Your Teen Is Asking About Creatine. Is It Safe—or Necessary—for Young Athletes?",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDJPeXdDeFp3WXhhYlZ1QlpEdTVDbjZQM2pKZ2xhRVBvbEc1NVR2cTFzOVpYYk0yTVNXTEdpVThGOEE5WkI2TkZjbEt3VzhxREZ3SFpjbGk0eVNRXzJ1UC1CT1B4Z1Y2QmphQU1obFpLcjhOSGhJMHplbkFiY2J3LUpZaVpHcVk?oc=5",
-     "source": "Women's Health (via Google News)"
     }
    ]
   },
@@ -573,7 +517,6 @@
     "news"
    ],
    "spark": [
-    1,
     2,
     2,
     1,
@@ -586,7 +529,8 @@
     1,
     3,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -625,7 +569,6 @@
    "spark": [
     2,
     2,
-    2,
     1,
     0,
     0,
@@ -636,6 +579,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -668,7 +612,6 @@
     "news"
    ],
    "spark": [
-    1,
     2,
     0,
     2,
@@ -681,7 +624,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -693,6 +637,56 @@
      "title": "What to know about whey protein powder prices, potential shortages and alternatives",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONTl2N25idmFzM016REdzSmY1TmRMakVTS1M0Ny1UelE1Q2hPRXhhSkkzclJjZFJ6TjY1cnhBU1RxakdXYURydnJaZlE2VWt1VTlqNmFqMUtqclZLb0dvM0xFX3hLSklEVmdvX1lVRTV4enBuR3lGaGZnN1VSMmxWNmdydG9wSWlsODVSN2U2Z1B0UUZGNG92WkI5LXRBVm1fRFNvN25NYUo4NzjSAbABQVVfeXFMTWcxNk0tN0J2cTAwZ1NJTHV5M21CMjlyYi1nNE9SdGVtUnI0X3p2Smw0NUVqNm5XNVQxMXhsRWJ2dTllVUpneklpamoyNDN5ZFpoR195TVVyZ3dJWTdwZVJjd05QcTYteE9VOVdWY1JzVDBRUFR3aFVaeUExSjdfdGp6d1FmZ2paXzVuZWVjb3piU1luRVp2MUo2M2ZpYl8yY1daeFRhSWZBcWJDSE5jUG0?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.45,
+   "recent": 7,
+   "baseline": 151,
+   "mentions": 158,
+   "sources": 82,
+   "recentSources": 7,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    3,
+    6,
+    7,
+    1,
+    6,
+    2,
+    4,
+    6,
+    5,
+    5,
+    3,
+    3,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Thinking about creatine supplements? Try these foods first, says nutritionist",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldYZWwtTmRHeXhRenpKX205Vi1pZXRGdkdmOGNLeDc5bVZ2MW4zQktvSmY3enVDcGM3SGtSZ0Y1a1d4ZklNcUNCT2Iyd3o1RmV5TFBEcjg1cGFCYzNPRlVENFpmLUZaZUwySFlSOHB3SlE3VmNUSF9HZ0pSbmlzR1Z2QXNHRFBfVlF3cVFta2MwcFRkRlQ2UXhB?oc=5",
+     "source": "Men's Fitness (via Google News)"
+    },
+    {
+     "title": "Jeff Nippard Busts 12 Creatine Myths in 60 Seconds (The Timing One Surprised Even Experienced Lifters)",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWlWUFpBZkRRTmxyVDJQU2xnUnN1STFBaGk5UjlMSXdBVl96NDRJd3JqOHJ2RnBWdGVqTk96SzRvMUNGSl8wb3lqVGpKeGducVo0N2hoNmlLbmJROWp3Yi1od2xKNVR0T3FTRFZzcERYa2cwZlZGX1BvMldMalNtZlZB?oc=5",
+     "source": "BoxLife Magazine (via Google News)"
+    },
+    {
+     "title": "So, Your Teen Is Asking About Creatine. Is It Safe—or Necessary—for Young Athletes?",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDJPeXdDeFp3WXhhYlZ1QlpEdTVDbjZQM2pKZ2xhRVBvbEc1NVR2cTFzOVpYYk0yTVNXTEdpVThGOEE5WkI2TkZjbEt3VzhxREZ3SFpjbGk0eVNRXzJ1UC1CT1B4Z1Y2QmphQU1obFpLcjhOSGhJMHplbkFiY2J3LUpZaVpHcVk?oc=5",
+     "source": "Women's Health (via Google News)"
     }
    ]
   },
@@ -713,7 +707,6 @@
     "news"
    ],
    "spark": [
-    8,
     3,
     6,
     2,
@@ -726,7 +719,8 @@
     4,
     3,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -763,7 +757,6 @@
     "news"
    ],
    "spark": [
-    8,
     2,
     6,
     7,
@@ -776,6 +769,7 @@
     2,
     2,
     2,
+    0,
     0
    ],
    "examples": [
@@ -814,7 +808,6 @@
     "sa"
    ],
    "spark": [
-    1,
     9,
     5,
     2,
@@ -827,6 +820,7 @@
     1,
     1,
     2,
+    0,
     0
    ],
    "examples": [
@@ -865,7 +859,6 @@
     "sa"
    ],
    "spark": [
-    0,
     2,
     3,
     5,
@@ -878,6 +871,7 @@
     2,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -901,6 +895,18 @@
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "46017f8d",
+   "title": "Pro Collagen Ingredient Market To 2035: Premium Peptides and Clinical Claims Drive Forward Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFdmZER2YnBTUGcxdXNPaHR6NC0wRWZXd3FjVzRxbXZfYWhHZzFVOEg1dXVORzhrTUx6cDlBZEd4dVlEY1p3VXBPWDZSNzBaNTl4ZmZocjRnVVpIZGd0QlAyWFVwdlNHbDVrR3RtV0puT0ZlMXc0eWxqUjZXS1RoSUdIWWFPNldRT3VFbnZ4X245SkgxaDJtRGVSMkoxUDRWXzFYSGh0RFgyX3BLblIxT2hMMXFENXkxbVhkUGNWUlNuU1g2QTVIMVVNbDdmMnB1LTJBUWo5aE9tOVdfa0kxaDRrQWZWNkF5MmJsR3FXaTB1Zk5i?oc=5",
+   "date": "2026-11-29T20:26:06+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
   {
    "id": "14038ab5",
    "title": "UK watchdog bans Organised Nutrition ad that said it helped cure IBS",
@@ -932,6 +938,16 @@
    "topics": [
     "creatine"
    ]
+  },
+  {
+   "id": "3001270b",
+   "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlBicnRsU2dPVU9XMVQ1V05BanRTNVZzRnZaRldRTTRMd2d1aVhobDZURVBZdV95MTRCR2VLTS0tbVlqQ2ZwcHpUSnVPS2dWdU92U2hENkFQZWxkMjkxcklCNEM4S3B6dElsbld3SjFCX0Z1R3BMSmo4aUszZlFidWFId19uX2xYRWxhaDBXa0pabVN3U0M4dXcxdW8yR2VLSzNfSy1heHp2UnRJUTVlM1JSM0lnZnpyOU1qTFJrNlV0Rm8?oc=5",
+   "date": "2026-11-29T06:00:00+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "47670e4f",
@@ -2253,6 +2269,19 @@
    "summary": "",
    "topics": [
     "collagen"
+   ]
+  },
+  {
+   "id": "b01c726f",
+   "title": "Jennifer Aniston’s Morning Routine Isn’t Complete Without This Glow-Boosting Collagen Powder (On Sale!)",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmhRY01iR2V1SWhmVmFFVXJidk1DUkFzVkd2VVNIWVk5Mk9ULUlFMU5ySmdKVnB6N1N4Z1oyYnJGdUJ3dU12bkpaV0Z6eHVObTZMZmkySy13TElRMlVYVU96S1ZPbkhIN1QzOGUyU2huSndKeFB2TERBc0lVYkY5ZEN4aUZrWkFndGhQUGVSbTVjWHgtM3BtZXUtQVFfYkRDckNPbDE1VQ?oc=5",
+   "date": "2026-11-26T08:15:23+00:00",
+   "source": "Yahoo (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen",
+    "powders"
    ]
   },
   {
@@ -4260,46 +4289,9 @@
    "topics": [
     "probiotics"
    ]
-  },
-  {
-   "id": "a2cf41c1",
-   "title": "Observational Program Evaluates Yeast Postbiotic for Gastrointestinal and General Wellbeing",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNm9kckE1MEV1ZWJZTEV4THA3YWtEN085dlBrRUVwSU1zYmJ5d211VTFRdkphNnREbHM2QndCdHVJY1lrNEVBMlFxRmZ3blo3OFNCUlVmSEZpVEJDR3ltY3ZQaTNDZTBocEp0R2dqV3ZDem4wNTN3TUNKaXBwRTFtSmdna0I1cE1hUHNDdjI4UXZDT2JNN0UxdVAzaVM1eHJQNTQ0cGUzcUZZRks5eHB2UW15R3dRb3M?oc=5",
-   "date": "2026-11-24T03:17:02+00:00",
-   "source": "Bioengineer.org (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "61b65622",
-   "title": "Benefits Of Combining Probiotics And Digestive Enzymes For Gut Health And Weight Guide",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1dqYVJFbHg5aE9iTGd6ekFrSm1VVmJvVmZlMGN5N1VKREh4YWl4S01tZVRKQUVYQzNxS1pQUDVIb016VmN6VEVtMGhmRXFncjcwd01WWXpPTURKMjVhOU1qeFVnS3VQN2FMenhmMlhoblNuQjJySzNEaE9ES2FHMlg2YzFSVFNjcnBLcEwyUjc3T2dCUWRSY0wyZ2dCRlJ2cEx3a29talZKRTJTOGxpVWpoTXc?oc=5",
-   "date": "2026-11-24T03:16:33+00:00",
-   "source": "Derby - Diocese (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics",
-    "gut-health"
-   ]
-  },
-  {
-   "id": "5a8cb9bc",
-   "title": "How Singapore supplement brand Recogen develops its joint, bone and muscle health products",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR190R0ZJOTlwYndmX1FhTHZSMk03NVU3UnJXeVI0MGZyV2NBdHoxNWtvVDVtQUpSY3hGem9hMlA1eU13dmhCV0lOSm9LZFNFcWVSa2hndkFFTVZ2Z3FHd0ZDcDhGZ1ZidDE4NVRuUDROalZPUlRnb2ZCWTVfME9SSzVwYmlIMldPU00zbGlpT20waVhDNnZXS3k5S1dpVzZHNmVnNVlkX0h1MkdWRUpKYkc1WEsxakFjWktTd1JWa1FVUGMtMlY4Y1o4WFZxVzJRMGZsMUhOQjQ?oc=5",
-   "date": "2026-11-24T02:57:52+00:00",
-   "source": "CNA (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "sports"
-   ]
   }
  ],
- "itemCount": 2132,
+ "itemCount": 2133,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4346,31 +4338,31 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 20,
-   "new": 1
+   "items": 9,
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 84,
-   "new": 5
+   "items": 37,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
    "url": "https://news.google.com/rss/search?q=gut+health+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 58,
-   "new": 2
+   "items": 55,
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 55,
+   "items": 92,
    "new": 0
   },
   {
@@ -4378,16 +4370,16 @@
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 65,
-   "new": 8
+   "items": 31,
+   "new": 0
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 42,
-   "new": 1
+   "items": 89,
+   "new": 2
   },
   {
    "name": "Google News: GLP-1 supplements",
@@ -4395,7 +4387,7 @@
    "category": "news",
    "ok": true,
    "items": 33,
-   "new": 3
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4435,7 +4427,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 1
   },
   {
    "name": "FDA press releases",
@@ -4465,9 +4457,10 @@
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
-   "ok": true,
-   "items": 30,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Health-e News",
@@ -4526,7 +4519,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
