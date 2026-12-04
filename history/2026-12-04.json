@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T16:57:33.201479Z",
+ "generatedAt": "2026-12-04T23:53:17.787193Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
@@ -8,12 +8,12 @@
    "id": "sports",
    "label": "Sports nutrition",
    "group": "Health area",
-   "score": 98,
+   "score": 92,
    "direction": "up",
-   "growth": 1.69,
-   "recent": 15,
-   "baseline": 76,
-   "recentSources": 13,
+   "growth": 1.53,
+   "recent": 14,
+   "baseline": 79,
+   "recentSources": 12,
    "categories": [
     "news",
     "pharma",
@@ -72,15 +72,81 @@
    ]
   },
   {
+   "id": "womens-health",
+   "label": "Women's health",
+   "group": "Health area",
+   "score": 82,
+   "direction": "up",
+   "growth": 2.62,
+   "recent": 6,
+   "baseline": 15,
+   "recentSources": 5,
+   "categories": [
+    "news",
+    "pharma",
+    "sa"
+   ],
+   "articles": [
+    {
+     "title": "ADM Index Links Women's Health Priorities Across Sleep, Mood, Gut, and Hormones",
+     "link": "https://www.nutritionaloutlook.com/view/adm-index-links-womens-health-priorities-across-sleep-mood-gut-hormones",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-04T18:26:46+00:00",
+     "category": "news",
+     "summary": "ADM's report says cost and clinical validation weigh on women's choices at every life stage, and it points to foods and beverages as formats for health support."
+    },
+    {
+     "title": "High Potency Iron Supplement Market Forecast to 2035, Driven by Prenatal and Active-Lifestyle Demand",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUI4T3Z2RlRZU0F0SDBqSmtXUTd1amFxdmtsZVRwX0QxZXlvdHE5LVdqYW5oWmhnclEzdGl0LXdrX195Qy1oejlLazBoYko3cnZ2Rm56Ni1GWTQ1QzNwRGcwdTNvaF9SWTRVOWViWmtOVFVXa0tUUzNvbmxHaVhBaEhiOWJaVGFfOVJNRTg4WnFOelFxU3RpTWQzWllGWDN0b1c0RjNOSzV1UXk2Tm5mV1gzRkg4WjRueTJkdFg1aWlOcGJjNGtsSw?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-03T17:21:09+00:00",
+     "category": "sa",
+     "summary": ""
+    },
+    {
+     "title": "How Did Whitney Thore Lose Weight? Lessons from Her Real Journey with PCOS",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHhKbDM5ZnltUTdfU2xUX0F4X1NzbkNYM3Rneml4VXo1ZGNULS1SNmpJbFJKc0p5ZncyNzh3RUd3STVjT3NESHNnX29yeWVXQjZub1NaX0s0OHd5aThXQmFCZjIxNzF5ZU40akUzZ3pvcnV2NzFHTmJBQjBRb05FSXdhc0EwR2JxM3lvV2lmU3EzcG5sb000?oc=5",
+     "source": "NTNU (via Google News)",
+     "date": "2026-12-03T14:40:10+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source": "NutraIngredients",
+     "date": "2026-12-03T14:09:13+00:00",
+     "category": "news",
+     "summary": "Preliminary research presented at the Nutra Healthspan Summit in London by Dr Harry Jarrett of Heights linked the company’s Vitals multivitamin to improvements in brain activity, cerebral blood flow, mood and cognitive function in a..."
+    },
+    {
+     "title": "‘No herb can replace hormones’: Avea challenges menopause supplement marketing",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/",
+     "source": "NutraIngredients",
+     "date": "2026-12-03T11:35:59+00:00",
+     "category": "news",
+     "summary": "The supplements industry needs to move beyond promises of “hormone balancing” and focus on addressing the symptoms that matter most to women, according to Sophie Chabloz of Avea."
+    },
+    {
+     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
+     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
+     "source": "STAT",
+     "date": "2026-12-03T09:30:00+00:00",
+     "category": "pharma",
+     "summary": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years."
+    }
+   ]
+  },
+  {
    "id": "glp1",
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
-   "score": 73,
-   "direction": "flat",
-   "growth": 1.45,
-   "recent": 14,
-   "baseline": 84,
-   "recentSources": 9,
+   "score": 77,
+   "direction": "up",
+   "growth": 1.53,
+   "recent": 15,
+   "baseline": 85,
+   "recentSources": 10,
    "categories": [
     "news",
     "pharma"
@@ -127,10 +193,10 @@
      "summary": "Novo plans to roll out the newly approved 25mg dose of the Ozempic pill in January 2027. It has also opened an R&D centre in Massachusetts."
     },
     {
-     "title": "GLP-1 Companion Products Market to Reach USD 14.4 Billion by 2036",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnpmN2lOSVBsd2xqUHdwQnptS2ZBcUxNaVhIUHZ6bW83QXBoRzJuMVFOcW4zRTdzRTRaQm1wamljT05wY0JqcTVuNUJlUUVSZkluRnpkNTltWGIwamdUNlc0b1BPc1BzYXRYbi04bmNnSXo3Z2dVaHJrRy1wRG1qa0o0cm9acEpUZ2JDLUNoQkQyUnB0d3hCZnhPMVVQalVoTUY4?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-03T09:17:15+00:00",
+     "title": "The nutritional challenge of long-term GLP-1 therapy",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUdQNklTdXF2SVp5VWU0V3EzbGxGWTNEbkJlaDJCZzlXa29XRloyb3RrWm9FY1dmemtULWZEMG80YnRnWUJidTEwUnNBWVFFNnJtZjZGLUNDb3lDTEMzbXhMSkVZMDNzdFUzUDFRbkM2RWFFMElsVDNZRHZ2WWR6cDNEYUdjSmpUQjVSTDI2MEFmeFNySzd0SG13?oc=5",
+     "source": "Medical Republic (via Google News)",
+     "date": "2026-12-03T11:20:37+00:00",
      "category": "news",
      "summary": ""
     }
@@ -202,120 +268,6 @@
    ]
   },
   {
-   "id": "womens-health",
-   "label": "Women's health",
-   "group": "Health area",
-   "score": 57,
-   "direction": "up",
-   "growth": 1.87,
-   "recent": 4,
-   "baseline": 15,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma",
-    "sa"
-   ],
-   "articles": [
-    {
-     "title": "High Potency Iron Supplement Market Forecast to 2035, Driven by Prenatal and Active-Lifestyle Demand",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUI4T3Z2RlRZU0F0SDBqSmtXUTd1amFxdmtsZVRwX0QxZXlvdHE5LVdqYW5oWmhnclEzdGl0LXdrX195Qy1oejlLazBoYko3cnZ2Rm56Ni1GWTQ1QzNwRGcwdTNvaF9SWTRVOWViWmtOVFVXa0tUUzNvbmxHaVhBaEhiOWJaVGFfOVJNRTg4WnFOelFxU3RpTWQzWllGWDN0b1c0RjNOSzV1UXk2Tm5mV1gzRkg4WjRueTJkdFg1aWlOcGJjNGtsSw?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-03T17:21:09+00:00",
-     "category": "sa",
-     "summary": ""
-    },
-    {
-     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
-     "source": "NutraIngredients",
-     "date": "2026-12-03T14:09:13+00:00",
-     "category": "news",
-     "summary": "Preliminary research presented at the Nutra Healthspan Summit in London by Dr Harry Jarrett of Heights linked the company’s Vitals multivitamin to improvements in brain activity, cerebral blood flow, mood and cognitive function in a..."
-    },
-    {
-     "title": "‘No herb can replace hormones’: Avea challenges menopause supplement marketing",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/",
-     "source": "NutraIngredients",
-     "date": "2026-12-03T11:35:59+00:00",
-     "category": "news",
-     "summary": "The supplements industry needs to move beyond promises of “hormone balancing” and focus on addressing the symptoms that matter most to women, according to Sophie Chabloz of Avea."
-    },
-    {
-     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
-     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
-     "source": "STAT",
-     "date": "2026-12-03T09:30:00+00:00",
-     "category": "pharma",
-     "summary": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years."
-    }
-   ]
-  },
-  {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "score": 54,
-   "direction": "flat",
-   "growth": 0.98,
-   "recent": 17,
-   "baseline": 157,
-   "recentSources": 15,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Popular Fitness Supplement Creatine Has an Unexpected Link to Mania, Study Finds",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU1waktEbWcxTHBsU1dFU2pOTzBqVXNyRWkteDV0NTRtTFU0UGxtTW9CQW9IVi1adjdKUHRJRXFJQ1dmT0pTUW45bVlQMUxjb1pfNUs5YktDOVk2ZklnbVZBVzEwaDU0MVpyYjZocVpMR0NKOG9EdjJjUUU0YlJxLUFSTFkzOVFWekgwemNfS21Nb0gwS29hQk54UG9lUmF3bkxaRTFRZjQ0Mko4VjdTYU5rVHA?oc=5",
-     "source": "Men's Journal (via Google News)",
-     "date": "2026-12-04T12:29:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "13.5%: Creatine use nearly doubled among college students. What to know",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUJCbUxFcm5RX2s0X3N5RlN3RE5TTTJjS2N3QkU0b1ppbTJwcURZR1BIYldCTTlXejhzb3VKSkpvaEN4TVdHMHJjN1QzVVJLbjlIVENUdTlVcE1jZEFxNWNBbExzYnItWEJ0VkFQZjhVU3lBbGpCcU9CWW9xcTJVTjFpMFhSZVlSTjQ2WnpuME9OT3lXNjA1RWZrMWhXMzhVc2c?oc=5",
-     "source": "CT Insider (via Google News)",
-     "date": "2026-12-04T09:06:34+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine Beverages Market to Reach USD 297.3 Million by 2035 as",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkhaSGl2UGxqQUNWbm5VLU5XcWFBcTNhRVZXQzI4QThnQTBPSUhlVzhfZldsTXdEYmlDLTR0OV9wVTZUMG9sMFowcUR5RDBOR2NFQTZ6U19CV3MtdHdfZVdZTFBSbUs0UEVjZ1p5cWFSMTk1Wk44Vkp3XzJSSGJScklGZVJabi1BaG01TlRyVVFDQkFPUU9PZl9lV29aZWtZ?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-04T06:02:09+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Do creatine gummies actually contain the creatine on the label? What to know before you buy, according to experts",
-     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc1NLX3JSeEctdlcxQ1RGcEZGaDJoYmhRczVHZG9xcUlVdzZINHVTRWxJeW51UXVVanIySUZoZ2REZUl4U3RRMGVPMkx1VUFsbjhkVXRlQ0U5M2kyYnpzWFE3Ny1yVjBDS3d5V2U5WmNEZEhXcnhac0lmMDFtN1JOWWFOM2hoNnIxWFN4ZUM5NEc4emp6c1NMclU3TjhvMUZIT1I3dUNWWVFKZmdITEJvOGxnYV82LU5RN2VHZnhMc3lZV2JnT3BzT21LU2hiMXlRZE5tNHg2V21ETGFDdEpNVHQxbGlqMHZIMHlZUDdUZnJpcnJudTUzNElmQkZnRGF6MHFkQnNNcHd2WG54OW5pWDRLWmcwR0htd244aVIySGNCWDdGSGc?oc=5",
-     "source": "Yahoo Health (via Google News)",
-     "date": "2026-12-03T20:56:22+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine marketing: 5 tips brands need to know",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnZkYmxpR1FpTGpLeDlBY3p2LXFEOGJNcjJNTDNPYjF5bEtrMC0yWVozcUJXWEVyemsyb0RrYllqSld6VlNDY3BENHRNUEpVLXhmeDRjUU4ya1lYMzB4YkdBUDlEaTBjdzhKaHhxa2RyeHJvU3o0S1A4MVFOQkRUWi1odVJhUnN0QXAtSTcyM0E4WlBfQW9fTERoQ2t4Qmp0ZmdSalRndEZSbGRl?oc=5",
-     "source": "SupplySide Supplement Journal (via Google News)",
-     "date": "2026-12-03T16:36:07+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine communication conundrum: 5 things brands should know",
-     "link": "https://www.supplysidesj.com/branding-marketing/creatine-communication-conundrum-5-things-brands-should-know",
-     "source": "SupplySide Supplement Journal",
-     "date": "2026-12-03T16:19:23+00:00",
-     "category": "news",
-     "summary": "From inside the industry, creatine is everywhere, but the average consumer doesn’t understand its benefits. Here’s what brands should know when marketing products containing this powerhouse ingredient."
-    }
-   ]
-  },
-  {
    "id": "longevity",
    "label": "Longevity & healthy ageing",
    "group": "Health area",
@@ -381,6 +333,70 @@
    ]
   },
   {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "score": 49,
+   "direction": "flat",
+   "growth": 0.92,
+   "recent": 16,
+   "baseline": 157,
+   "recentSources": 14,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Popular Fitness Supplement Creatine Has an Unexpected Link to Mania, Study Finds",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU1waktEbWcxTHBsU1dFU2pOTzBqVXNyRWkteDV0NTRtTFU0UGxtTW9CQW9IVi1adjdKUHRJRXFJQ1dmT0pTUW45bVlQMUxjb1pfNUs5YktDOVk2ZklnbVZBVzEwaDU0MVpyYjZocVpMR0NKOG9EdjJjUUU0YlJxLUFSTFkzOVFWekgwemNfS21Nb0gwS29hQk54UG9lUmF3bkxaRTFRZjQ0Mko4VjdTYU5rVHA?oc=5",
+     "source": "Men's Journal (via Google News)",
+     "date": "2026-12-04T12:29:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "13.5%: Creatine use nearly doubled among college students. What to know",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUJCbUxFcm5RX2s0X3N5RlN3RE5TTTJjS2N3QkU0b1ppbTJwcURZR1BIYldCTTlXejhzb3VKSkpvaEN4TVdHMHJjN1QzVVJLbjlIVENUdTlVcE1jZEFxNWNBbExzYnItWEJ0VkFQZjhVU3lBbGpCcU9CWW9xcTJVTjFpMFhSZVlSTjQ2WnpuME9OT3lXNjA1RWZrMWhXMzhVc2c?oc=5",
+     "source": "CT Insider (via Google News)",
+     "date": "2026-12-04T09:06:34+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine Beverages Market to Reach USD 297.3 Million by 2035 as",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkhaSGl2UGxqQUNWbm5VLU5XcWFBcTNhRVZXQzI4QThnQTBPSUhlVzhfZldsTXdEYmlDLTR0OV9wVTZUMG9sMFowcUR5RDBOR2NFQTZ6U19CV3MtdHdfZVdZTFBSbUs0UEVjZ1p5cWFSMTk1Wk44Vkp3XzJSSGJScklGZVJabi1BaG01TlRyVVFDQkFPUU9PZl9lV29aZWtZ?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-04T06:02:09+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Do creatine gummies actually contain the creatine on the label? What to know before you buy, according to experts",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc1NLX3JSeEctdlcxQ1RGcEZGaDJoYmhRczVHZG9xcUlVdzZINHVTRWxJeW51UXVVanIySUZoZ2REZUl4U3RRMGVPMkx1VUFsbjhkVXRlQ0U5M2kyYnpzWFE3Ny1yVjBDS3d5V2U5WmNEZEhXcnhac0lmMDFtN1JOWWFOM2hoNnIxWFN4ZUM5NEc4emp6c1NMclU3TjhvMUZIT1I3dUNWWVFKZmdITEJvOGxnYV82LU5RN2VHZnhMc3lZV2JnT3BzT21LU2hiMXlRZE5tNHg2V21ETGFDdEpNVHQxbGlqMHZIMHlZUDdUZnJpcnJudTUzNElmQkZnRGF6MHFkQnNNcHd2WG54OW5pWDRLWmcwR0htd244aVIySGNCWDdGSGc?oc=5",
+     "source": "Yahoo Health (via Google News)",
+     "date": "2026-12-03T20:56:22+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine marketing: 5 tips brands need to know",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnZkYmxpR1FpTGpLeDlBY3p2LXFEOGJNcjJNTDNPYjF5bEtrMC0yWVozcUJXWEVyemsyb0RrYllqSld6VlNDY3BENHRNUEpVLXhmeDRjUU4ya1lYMzB4YkdBUDlEaTBjdzhKaHhxa2RyeHJvU3o0S1A4MVFOQkRUWi1odVJhUnN0QXAtSTcyM0E4WlBfQW9fTERoQ2t4Qmp0ZmdSalRndEZSbGRl?oc=5",
+     "source": "SupplySide Supplement Journal (via Google News)",
+     "date": "2026-12-03T16:36:07+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine communication conundrum: 5 things brands should know",
+     "link": "https://www.supplysidesj.com/branding-marketing/creatine-communication-conundrum-5-things-brands-should-know",
+     "source": "SupplySide Supplement Journal",
+     "date": "2026-12-03T16:19:23+00:00",
+     "category": "news",
+     "summary": "From inside the industry, creatine is everywhere, but the average consumer doesn’t understand its benefits. Here’s what brands should know when marketing products containing this powerhouse ingredient."
+    }
+   ]
+  },
+  {
    "id": "menopause",
    "label": "Menopause",
    "group": "Health area",
@@ -418,70 +434,6 @@
      "date": "2026-12-03T09:30:00+00:00",
      "category": "pharma",
      "summary": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years."
-    }
-   ]
-  },
-  {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "score": 47,
-   "direction": "flat",
-   "growth": 1.0,
-   "recent": 13,
-   "baseline": 117,
-   "recentSources": 9,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Kēpos launches immune supplement with human lactoferrin, HMOs & postbiotics",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONlVLT1FXSTlKOWNjNUdKbWljTWFDRGFGU0RHS3ktSGtSQXpfRXNJNnRZWE9oY2loa3pJeGxtN3l4TEJ0aUpzNTVSYkdUVUdfdkFJU18xbXRZazBTM05WRTVEWmI1enhXUDJ3enVRalpYSXNodFpoN29SMzlrbEJocExZR1kwYW9zLVpoUjlEbGNEZw?oc=5",
-     "source": "Nutrition Insight (via Google News)",
-     "date": "2026-12-04T15:40:46+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "What Happens to Your Brain When You Take Probiotics",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwQlNiWmdzZEVsYlVRSm9NS1pXTnZmQzN5TG15OXFURFJQdG9GUDZlUTZVU1ByN2ZmY3dJLWRncEV4X3VXY2Y3cDQzZm9pSDJhNUNzN2RPYmNnaVhvdk9xVE8wZ0E3em9YS203OTBQNy1ZQQ?oc=5",
-     "source": "EatingWell (via Google News)",
-     "date": "2026-12-04T09:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
-     "source": "Trend Hunter (via Google News)",
-     "date": "2026-12-04T07:09:33+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "The Rise of Probiotics in Skincare and What It Means for You",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY0J4TGIxLXBKTlltTDAxXzNVYUZId0VBQmZaSVVBRG11RmM2VEFDY0hUblNoUWRvdjNtOFFtbHVJckpod3NOQlI5UnRtS0M0SnVXaWxuRnNDWlZwcVUtNklwZW8wVDNnSk0waW1VbGlxNVJMMG9KZDVSTFg5dkNvMXJ6S3dfcW5CVzA5TkNPZ0tuYjM2dWtONFNKV25rcnc?oc=5",
-     "source": "Trend Hunter (via Google News)",
-     "date": "2026-12-04T04:49:05+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-03T21:41:09+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
-     "source": "NutraIngredients",
-     "date": "2026-12-03T15:11:25+00:00",
-     "category": "news",
-     "summary": "Verb Biotics has launched LX03, a next-generation probiotic targeting metabolic health by leveraging a novel bile salt hydrolase enzyme to improve gut-liver metabolic signaling, supporting lipid and glucose control. The company acquired..."
     }
    ]
   },
@@ -568,77 +520,13 @@
    ]
   },
   {
-   "id": "gut-health",
-   "label": "Gut health",
-   "group": "Health area",
-   "score": 36,
-   "direction": "flat",
-   "growth": 1.0,
-   "recent": 9,
-   "baseline": 81,
-   "recentSources": 7,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-03T21:41:09+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Find out why gut health deserves your attention in 2027",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUGkya2ppV1pDSDlLb0FLNWcwcjlHeHdianZIeWVzUktucDUzMXcyTGNlaVp1dE0zMGVERHhERXFodTJfSjQwSzNqeUtCSmgyTW5xM19TS1pFX1pjNV95ZUVfVEZMQi13Nmo2eVBhOGJvM29JUWxxVnJ4dU5UVkNZM2dWRlRhWllGM2p3R3RrbkowVURLUmk3VjFtWm9UQklQd0pzbS1seDFkMXo4cV9uV0wxUnRpTENNaDBSbEs3Z1ZtMlI5YmZvWUtTNS1TMlJW?oc=5",
-     "source": "The Providence Journal (via Google News)",
-     "date": "2026-12-03T16:48:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "The Digestive Health Supplements Market is Projected to Grow Rapidly, Reaching $32.41 Billion by 2030",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3pmMU43VFdKN1YtMldTeTNNSDRDMnFVS2R5d05qRjg0STlva1U5NlgzYk9NRlJRTW4zTVNRT2JxTExYcUU3bGlhRXVDQW5vQXh5NXdSRXpuQ3V2d05BSk9FOGVhUkJfd09qV1c1NnFHRjdKSzAzeW4xWGhibURBMkNNOVBOYlF3OEduQ3hCa2tPNkhNcGZVRVJOSjU1c2xnVlF5VklxREtJQUhLTXJSOU4tTVB5NWhQZ2NXTzVRSUFveUJoLVRhVUlwOVQ5b01yRXZ6TDZSLUxNcDdsbFU0?oc=5",
-     "source": "EIN Presswire (via Google News)",
-     "date": "2026-12-03T15:15:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Finding the Best ACV Gummies with \"The Mother\" for Gut Health",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDNYQlRONFdSQUhEdHduenphLW9xSEZTZWtuUnlFQllCNXRPb2MxazlaSmxsSWlZU1JNdDRWQmhhTVd4OWljc3RPY3NqRlQ2TnF6SEIzOVBRdWxtZGVBSVkyWDRfbVBORk1VWHhwMWZYZHFpOHJJWTE3ZHZLTmt6TTJXUHFwSG1jOUpYaXpOc2IwS2tNRndj?oc=5",
-     "source": "NTNU (via Google News)",
-     "date": "2026-12-03T13:40:30+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Probiotic Complex Supplement Market: Multi-Strain Formulations and Gut Health Innovation Shape Consumer Demand",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3BaaUxOaXAyekNxMFFFNUFuUjE0cmNwSmZ2WUk3WHFIY1RYVGdBOXNGODNtSVBJdl9mVGlLdnJuOGV6YV9SQmtsVXlsR3NxS0lmaHE1ZDR3QkUycmRoTnJfZkRCOG5BNEVYNUg4R2VWZHRXbGNVZy1iMWc5N0Mwd2R4d0s3WnkwVE1Feg?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-03T11:10:41+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "More Fibre May Not Help Unless Your Gut Microbiome Responds, Study Finds",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnRXVFFhMUxXNGF6TnVmR2V3RS1UQkNrQXZYRXFPa1QzX3Fvb0J5VnhWXzA3RFVKWDh4NndhRm1TWmxLdGszNGFHY05nREp3WXg5TF9GVWdiWDNvZWZXcWJwZW4ySm4xRGxsNUlNNGtKN2t4Qkl0aVVlNS1zWm1QVnZLZk50NGN0Sk1KZFZzVVp6TTZReDZ6dUtKejdNUmc0M29ZYWV3VVJKejd5bF9veWR6bzh4c04zQWgwUjF3?oc=5",
-     "source": "NDTV (via Google News)",
-     "date": "2026-12-03T05:14:02+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "stress-mood",
    "label": "Stress & mood",
    "group": "Health area",
-   "score": 35,
+   "score": 44,
    "direction": "flat",
-   "growth": 1.12,
-   "recent": 5,
+   "growth": 1.31,
+   "recent": 6,
    "baseline": 39,
    "recentSources": 5,
    "categories": [
@@ -646,6 +534,14 @@
     "pharma"
    ],
    "articles": [
+    {
+     "title": "ADM Index Links Women's Health Priorities Across Sleep, Mood, Gut, and Hormones",
+     "link": "https://www.nutritionaloutlook.com/view/adm-index-links-womens-health-priorities-across-sleep-mood-gut-hormones",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-04T18:26:46+00:00",
+     "category": "news",
+     "summary": "ADM's report says cost and clinical validation weigh on women's choices at every life stage, and it points to foods and beverages as formats for health support."
+    },
     {
      "title": "Lion's Mane Trial Finds Improvement on One Attention Task, Plus Sleep and Mood Gains",
      "link": "https://www.nutritionaloutlook.com/view/lion-s-mane-trial-finds-improvement-on-one-attention-task-plus-sleep-and-mood-gains",
@@ -689,34 +585,116 @@
    ]
   },
   {
-   "id": "colostrum",
-   "label": "Colostrum",
+   "id": "probiotics",
+   "label": "Probiotics",
    "group": "Ingredient",
-   "score": 35,
-   "direction": "up",
-   "growth": 1.93,
-   "recent": 2,
-   "baseline": 5,
-   "recentSources": 2,
+   "score": 41,
+   "direction": "flat",
+   "growth": 0.92,
+   "recent": 12,
+   "baseline": 118,
+   "recentSources": 8,
    "categories": [
     "news"
    ],
    "articles": [
     {
-     "title": "Supplement Shorts: Science proves social media spreads nutrition misinformation",
-     "link": "https://www.supplysidesj.com/branding-marketing/supplement-shorts-science-proves-social-media-spreads-nutrition-misinformation",
-     "source": "SupplySide Supplement Journal",
-     "date": "2026-12-04T13:55:08+00:00",
+     "title": "Kēpos launches immune supplement with human lactoferrin, HMOs & postbiotics",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONlVLT1FXSTlKOWNjNUdKbWljTWFDRGFGU0RHS3ktSGtSQXpfRXNJNnRZWE9oY2loa3pJeGxtN3l4TEJ0aUpzNTVSYkdUVUdfdkFJU18xbXRZazBTM05WRTVEWmI1enhXUDJ3enVRalpYSXNodFpoN29SMzlrbEJocExZR1kwYW9zLVpoUjlEbGNEZw?oc=5",
+     "source": "Nutrition Insight (via Google News)",
+     "date": "2026-12-04T15:40:46+00:00",
      "category": "news",
-     "summary": "This week in Supplement Shorts: scientists evaluate the prevalence of nutrition misinformation on social media; new ingredient research evaluates the benefits of red yeast rice, colostrum and white kidney bean extract; and new product..."
+     "summary": ""
     },
     {
-     "title": "Maolac Reports Gut Health Benefits for Precision Colostrum Ingredient in Placebo-Controlled Trial",
-     "link": "https://www.nutritionaloutlook.com/view/maolac-reports-gut-health-benefits-precision-colostrum-ingredient-in-placebo-controlled-trial",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-01T20:00:00+00:00",
+     "title": "What Happens to Your Brain When You Take Probiotics",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwQlNiWmdzZEVsYlVRSm9NS1pXTnZmQzN5TG15OXFURFJQdG9GUDZlUTZVU1ByN2ZmY3dJLWRncEV4X3VXY2Y3cDQzZm9pSDJhNUNzN2RPYmNnaVhvdk9xVE8wZ0E3em9YS203OTBQNy1ZQQ?oc=5",
+     "source": "EatingWell (via Google News)",
+     "date": "2026-12-04T09:00:00+00:00",
      "category": "news",
-     "summary": "The study found that a 500 mg daily dose of the colostrum supplement MaolactinGI improved digestive symptoms and quality of life versus placebo."
+     "summary": ""
+    },
+    {
+     "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
+     "source": "Trend Hunter (via Google News)",
+     "date": "2026-12-04T07:09:33+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "The Rise of Probiotics in Skincare and What It Means for You",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY0J4TGIxLXBKTlltTDAxXzNVYUZId0VBQmZaSVVBRG11RmM2VEFDY0hUblNoUWRvdjNtOFFtbHVJckpod3NOQlI5UnRtS0M0SnVXaWxuRnNDWlZwcVUtNklwZW8wVDNnSk0waW1VbGlxNVJMMG9KZDVSTFg5dkNvMXJ6S3dfcW5CVzA5TkNPZ0tuYjM2dWtONFNKV25rcnc?oc=5",
+     "source": "Trend Hunter (via Google News)",
+     "date": "2026-12-04T04:49:05+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-03T21:41:09+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+     "source": "NutraIngredients",
+     "date": "2026-12-03T15:11:25+00:00",
+     "category": "news",
+     "summary": "Verb Biotics has launched LX03, a next-generation probiotic targeting metabolic health by leveraging a novel bile salt hydrolase enzyme to improve gut-liver metabolic signaling, supporting lipid and glucose control. The company acquired..."
+    }
+   ]
+  },
+  {
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
+   "score": 40,
+   "direction": "flat",
+   "growth": 1.25,
+   "recent": 4,
+   "baseline": 27,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "regulatory",
+    "sa"
+   ],
+   "articles": [
+    {
+     "title": "Marine Clean Collagen Lemon Lime recalled in Ontario — and Health Canada doesn't know what's in it",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1BJdzdSYW1vTmgySmJqcHlNQm1fNmpFRENKNHZJTUJQSEdUdlR6VC03UDdLMWFSOGhsOGdnNFpFTU4yVlpOeENfX0p1SEt0UVYyZXNDRnkwZlNMcjJXc19ZVW1LM01OeXdscjZjMm9FWmFiZnJKbzE4OEszaG51d3laZDZ6czN4SW1KcVZzRE1ldnpYUFhTUkRzTlFHTjhyRkluREM2TjlWRndTRFNYYkhPSm1jZG5iS0FUS0ZaRk51WndXd2EyenJ0am8?oc=5",
+     "source": "Inside Halton (via Google News)",
+     "date": "2026-12-04T18:36:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "United Nutra pre-workout recalled after FDA finds stimulant that can cause heart attacks",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1B0S3lyVW1TcUgxcTZqSkhqbXZwSXlkZUZkUmhRdklTazZhdFpGdDFWNGVOVW45X2htUnd1RHZJXzFXb2VBcU05cmJPeUhlcU1CbVlWSFgxUG9HSmVpbVVoQmdBaDRPMW9URVFsVzI3R293M1BnaVVZeHgzV2Mxa0JLeEM0cTVjMGZ5LVJB?oc=5",
+     "source": "The Cool Down (via Google News)",
+     "date": "2026-12-04T00:29:00+00:00",
+     "category": "sa",
+     "summary": ""
+    },
+    {
+     "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+     "source": "FDA recalls",
+     "date": "2026-12-03T21:04:00+00:00",
+     "category": "regulatory",
+     "summary": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita..."
+    },
+    {
+     "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+     "source": "FDA recalls",
+     "date": "2026-12-03T05:00:00+00:00",
+     "category": "regulatory",
+     "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and..."
     }
    ]
   },
@@ -756,11 +734,11 @@
    "id": "protein",
    "label": "Protein",
    "group": "Ingredient",
-   "score": 33,
+   "score": 32,
    "direction": "flat",
-   "growth": 1.29,
+   "growth": 1.25,
    "recent": 4,
-   "baseline": 26,
+   "baseline": 27,
    "recentSources": 3,
    "categories": [
     "news",
@@ -800,7 +778,77 @@
      "summary": "Protein bar brands seeking to add fibre-rich ingredients to their formulations should beware alienating consumers who are complaining about digestive side effects, an analysis suggests."
     }
    ]
+  },
+  {
+   "id": "metabolic",
+   "label": "Blood sugar & metabolic",
+   "group": "Health area",
+   "score": 28,
+   "direction": "flat",
+   "growth": 0.91,
+   "recent": 6,
+   "baseline": 60,
+   "recentSources": 5,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "articles": [
+    {
+     "title": "Arrowhead details updated data for RNAi obesity drug",
+     "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+     "source": "BioPharma Dive",
+     "date": "2026-12-03T16:16:00+00:00",
+     "category": "pharma",
+     "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss."
+    },
+    {
+     "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+     "source": "NutraIngredients",
+     "date": "2026-12-03T15:11:25+00:00",
+     "category": "news",
+     "summary": "Verb Biotics has launched LX03, a next-generation probiotic targeting metabolic health by leveraging a novel bile salt hydrolase enzyme to improve gut-liver metabolic signaling, supporting lipid and glucose control. The company acquired..."
+    },
+    {
+     "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
+     "source": "Fierce Pharma (via Google News)",
+     "date": "2026-12-03T14:51:40+00:00",
+     "category": "pharma",
+     "summary": ""
+    },
+    {
+     "title": "Can Magnesium Reduce Blood Sugar Spikes in Type 2 Diabetes?",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlVwWVZzbDlaRXg1d055djIyY1ptX0wyLU1qQmhTQXIxTUkxTHNQX1lNbVdhQlVRb1ZYbTRoREJMNk9Ic1JZbmI0ZVN4aWVNWmI1WFVrcThaT2M3T1lFS2EzaXJXeHFDOEVaS1hQNkRfLTdtbGNvS2ZwbUowM0dSaXNIbTBnZWl2YVNFT1IwUm5mZ2RPWVVwWWlncTJ6Tm1janFfeWtNWlY?oc=5",
+     "source": "Everyday Health (via Google News)",
+     "date": "2026-12-03T08:00:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Preserving Muscle on GLP-1 Medications: Lean Mass, Creatine, and HMB",
+     "link": "https://www.nutritionaloutlook.com/view/preserving-muscle-on-glp-1-medications-lean-mass-creatine-and-hmb",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-02T17:59:16+00:00",
+     "category": "news",
+     "summary": "Irfan Qureshi, ND, and Alice Hirschel, PhD, ask where nutrition earns its place when a medication is already moving weight, blood sugar, and liver health."
+    },
+    {
+     "title": "Metabolic and Liver Health During Rapid Weight Loss",
+     "link": "https://www.nutritionaloutlook.com/view/metabolic-and-liver-health-during-rapid-weight-loss",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-02T17:57:47+00:00",
+     "category": "news",
+     "summary": "Irfan Qureshi, ND, and Alice Hirschel, PhD, ask where nutrition earns its place when a medication is already moving weight, blood sugar, and liver health."
+    }
+   ]
   }
  ],
- "phrases": []
+ "phrases": [
+  {
+   "label": "glp-1 era",
+   "score": 60
+  }
+ ]
 }
