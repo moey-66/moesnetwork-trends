@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:29:27.244312Z",
+ "generatedAt": "2026-12-04T07:52:32.494317Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -71,21 +71,21 @@
    "label": "Sports nutrition",
    "group": "Health area",
    "kind": "topic",
-   "score": 76,
-   "direction": "flat",
-   "growth": 1.41,
-   "recent": 12,
-   "baseline": 74,
-   "mentions": 86,
-   "sources": 44,
-   "recentSources": 10,
+   "score": 94,
+   "direction": "up",
+   "growth": 1.61,
+   "recent": 14,
+   "baseline": 75,
+   "mentions": 89,
+   "sources": 45,
+   "recentSources": 13,
    "categories": [
     "news",
     "pharma",
-    "sa"
+    "sa",
+    "social"
    ],
    "spark": [
-    4,
     0,
     1,
     4,
@@ -98,74 +98,24 @@
     1,
     2,
     8,
-    1
+    4,
+    0
    ],
    "examples": [
+    {
+     "title": "7 Supplements That May Help Support Muscle Recovery",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVW1NdF8zYzM3QldqU2JzQVJSTmFQVXZ0Y1czNFdHOFRKV3BwQTEtdFhJTHJOQzlVOEdudDNoTjhrbHh3QjNHN05ibWVYTUZyMlQzRFJOc0N1UmVkLVVFTVdKNTJLcVVJMDhhamRhdUVaZ2g1Uzdz?oc=5",
+     "source": "Health.com (via Google News)"
+    },
+    {
+     "title": "GLP-1s Can Reduce Muscle Mass, but Can Protein Help?",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5",
+     "source": "Medscape (via Google News)"
+    },
     {
      "title": "Science in Sport challenges gender differences in endurance nutrition",
      "link": "https://www.nutraingredients.com/Article/2026/12/03/elite-male-and-female-runners-show-similar-carbohydrate-capacity/",
      "source": "NutraIngredients"
-    },
-    {
-     "title": "Preserving Muscle on GLP-1 Medications: Lean Mass, Creatine, and HMB",
-     "link": "https://www.nutritionaloutlook.com/view/preserving-muscle-on-glp-1-medications-lean-mass-creatine-and-hmb",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "TSI Group reports HMB findings on muscle preservation during weight loss",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSS1jSnhiZ2tzRmsxY0RDZzBKWk1rMDB4U3J3UFN2Ykp1UzNYMzhjSkg2MEVBWF8wcG9la1cyd211TFQ4enJLV3JkemNhODNNbDE1V2g1Ym1nNFBZOEhySWNWTS1HWjEzeGpkdXQ5OHhBOHBTcHotODVFUGZRWk9NZzFNejVodlV4SFFuekxR?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 72,
-   "direction": "flat",
-   "growth": 1.29,
-   "recent": 16,
-   "baseline": 110,
-   "mentions": 126,
-   "sources": 56,
-   "recentSources": 13,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "spark": [
-    5,
-    0,
-    1,
-    7,
-    16,
-    3,
-    0,
-    6,
-    1,
-    2,
-    9,
-    4,
-    4,
-    2
-   ],
-   "examples": [
-    {
-     "title": "Chewing gum containing ADM’s probiotic strain may improve abdominal fat distribution",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/probiotic-gum-may-help-improve-metabolic-health/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Probiotic Complex Supplement Market: Multi-Strain Formulations and Gut Health Innovation Shape Consumer Demand",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3BaaUxOaXAyekNxMFFFNUFuUjE0cmNwSmZ2WUk3WHFIY1RYVGdBOXNGODNtSVBJdl9mVGlLdnJuOGV6YV9SQmtsVXlsR3NxS0lmaHE1ZDR3QkUycmRoTnJfZkRCOG5BNEVYNUg4R2VWZHRXbGNVZy1iMWc5N0Mwd2R4d0s3WnkwVE1Feg?oc=5",
-     "source": "openPR.com (via Google News)"
-    },
-    {
-     "title": "Bloating after festive meals and what is known about probiotics",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlJZSW1lSmw1VkdqWUN5Qm1HT0pNQVJ3YVN5dXJ4Q2JWcDRUQ21uY3NiM00wZ3hJZUE3QURPeVBrLWtYNDRYZHg0RnZDQjRlanV0R0lSSExmVGJTUEpCWUxuMW5hdGxPZXAtVnZ0VW14d01vLVp2ZUlMOEdqeHMyWE0zbHNERnMydGpCSmFrcm9rbktBWHk5ZlREcUZPQQ?oc=5",
-     "source": "Gazeta Express (via Google News)"
     }
    ]
   },
@@ -174,19 +124,19 @@
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
    "kind": "topic",
-   "score": 60,
-   "direction": "flat",
-   "growth": 1.34,
-   "recent": 13,
-   "baseline": 85,
-   "mentions": 98,
-   "sources": 48,
-   "recentSources": 8,
+   "score": 83,
+   "direction": "up",
+   "growth": 1.65,
+   "recent": 16,
+   "baseline": 84,
+   "mentions": 100,
+   "sources": 45,
+   "recentSources": 10,
    "categories": [
-    "news"
+    "news",
+    "pharma"
    ],
    "spark": [
-    7,
     1,
     2,
     3,
@@ -199,23 +149,126 @@
     4,
     3,
     7,
+    6,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Wegovy recommended to treat liver disease",
+     "link": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/",
+     "source": "FoodNavigator"
+    },
+    {
+     "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
+     "source": "Fierce Pharma (via Google News)"
+    },
+    {
+     "title": "Obvi files for bankruptcy, blaming GLP-1 drugs and retail expansion for decreased sales",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmRndHVFY3dnMDVFNTc4Q3BZUXhpbEJoOVhqaHJqNGkxc0FBQUpxUEE4akF1LW9tTFk1Tk94V1VqZTVEM0VJRXlnRmdNVE5jSTlhTjhSTVc4SmZRTDZPNURFbm5yNTc3ZVZTSHBxc1FETk1CSi1qQXg4OW1tR093UlprN0hDTG5kNE1Zcw?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "longevity",
+   "label": "Longevity & healthy ageing",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 67,
+   "direction": "up",
+   "growth": 1.87,
+   "recent": 10,
+   "baseline": 44,
+   "mentions": 54,
+   "sources": 25,
+   "recentSources": 5,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    2,
+    6,
+    3,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
     1
    ],
    "examples": [
     {
-     "title": "GLP-1 Companion Products Market to Reach USD 14.4 Billion by 2036",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnpmN2lOSVBsd2xqUHdwQnptS2ZBcUxNaVhIUHZ6bW83QXBoRzJuMVFOcW4zRTdzRTRaQm1wamljT05wY0JqcTVuNUJlUUVSZkluRnpkNTltWGIwamdUNlc0b1BPc1BzYXRYbi04bmNnSXo3Z2dVaHJrRy1wRG1qa0o0cm9acEpUZ2JDLUNoQkQyUnB0d3hCZnhPMVVQalVoTUY4?oc=5",
-     "source": "openPR.com (via Google News)"
+     "title": "Regulatory review: FSSAI crackdown, NMN legal challenge, longevity claims",
+     "link": "https://www.nutraingredients.com/Article/2026/12/04/fssai-crackdown-nmn-legal-challenge-longevity-claims-in-regulatory-news-round-up/",
+     "source": "NutraIngredients"
     },
     {
-     "title": "The Clinical Science Behind Bioavailable OEA and Natural GLP-1 Support",
-     "link": "https://www.nutritionaloutlook.com/view/the-clinical-science-behind-bioavailable-oea-and-natural-glp-1-support",
-     "source": "Nutritional Outlook"
+     "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+     "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+     "source": "STAT"
     },
     {
-     "title": "Defining Healthy Aging and Longevity in the GLP-1 Era",
-     "link": "https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era",
-     "source": "Nutritional Outlook"
+     "title": "Beyond the buzz: ‘Longevity is not a bubble’ as prevention gains ground",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/beyond-the-buzz-longevity-is-not-a-bubble-as-prevention-gains-ground/",
+     "source": "NutraIngredients"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight management",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 64,
+   "direction": "flat",
+   "growth": 1.48,
+   "recent": 9,
+   "baseline": 52,
+   "mentions": 61,
+   "sources": 25,
+   "recentSources": 8,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    1,
+    9,
+    6,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    3,
+    6,
+    0
+   ],
+   "examples": [
+    {
+     "title": "OTC FDA Approved Weight Loss: What Actually Makes a Difference",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeU5iR3JVUHdaVUlwVHRZaHA5X1paZEhjaEZyeFlFVnBaeWlFX240Q3Exc0RDekd5OFZ1aFdFb1o2V29JTldmbmcyczZ6dUIxNWlFdVRpVzhRamJoVWQyclNjNmpOajFucGVrOVo3bkN3ZWp3QnRYRjQ0NEJfTHg4NWU4SXhLMzJKWWlzNm9pOENNT2xwTzU4?oc=5",
+     "source": "NTNU (via Google News)"
+    },
+    {
+     "title": "Arrowhead details updated data for RNAi obesity drug",
+     "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+     "source": "BioPharma Dive"
+    },
+    {
+     "title": "Wegovy recommended to treat liver disease",
+     "link": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/",
+     "source": "FoodNavigator"
     }
    ]
   },
@@ -242,12 +295,12 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
     0,
     3,
+    0,
     0,
     0
    ],
@@ -270,206 +323,104 @@
    ]
   },
   {
-   "id": "heart",
-   "label": "Heart health",
+   "id": "womens-health",
+   "label": "Women's health",
    "group": "Health area",
    "kind": "topic",
    "score": 57,
    "direction": "up",
-   "growth": 1.86,
-   "recent": 5,
-   "baseline": 20,
-   "mentions": 25,
-   "sources": 18,
-   "recentSources": 5,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    1,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    3,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "If I'm already taking blood pressure medication, is it beneficial to take magnesium supplements?",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5",
-     "source": "Vietnam.vn (via Google News)"
-    },
-    {
-     "title": "How Taking Creatine Every Day Can Affect Your Blood Pressure",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YRndPMFFEc25aMVhNT0M4ckxVOEY4eVI1dHMwRldqMUN0UlVSVDVUM29GOFcxMWtNcjFZWnNWUmdodF9XcklZZmNnQlUxbHRNSllvYlNpdGNZcWN3S21HTWg3YnZPUW9ldHdkNFl1NzBpWE9nclE?oc=5",
-     "source": "Verywell Health (via Google News)"
-    },
-    {
-     "title": "What We Don't Know About Cholesterol: Why It's Important to Focus on Your Overall Health, Not Your Test Results",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmZ5NDlJdkJQUDJ6bnJWVzhIR3VIVzZQT1dvNGNsbVBkdE9BZUZ4bENMVmhqMjZvUzY0LWR0Y2NKMkJjc18tbTZQdHZMN1FxcEVmNzJSMEZGTFotczdITzY2eHhDWnNyeEVTVlJMNWxNSG9yUXFkenl6RGZDdnJRVHEwSmxkTHJHcm1ISlplb0RSNi1qanBqczM5SGd5WmxOOE5HYTQtVXJJLWN6b2NhVktiVFZNZUpNYkJSWlJsTjlDb3pIdVd5THoySWNaMGMzWVVfSldXcnVEZw?oc=5",
-     "source": "ForumDaily New York (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 46,
-   "direction": "flat",
-   "growth": 1.45,
+   "growth": 1.87,
    "recent": 4,
-   "baseline": 22,
-   "mentions": 26,
-   "sources": 8,
+   "baseline": 15,
+   "mentions": 19,
+   "sources": 11,
    "recentSources": 3,
    "categories": [
     "news",
-    "regulatory",
-    "social"
+    "pharma",
+    "sa"
    ],
    "spark": [
+    0,
+    0,
+    0,
     1,
     0,
-    0,
+    1,
     2,
-    1,
+    0,
+    0,
     1,
     0,
-    2,
-    1,
     0,
-    3,
-    1,
-    0,
+    4,
     0
    ],
    "examples": [
     {
-     "title": "Food tech scales up as CPG giants reshape for growth",
-     "link": "https://www.foodnavigator.com/Article/2026/11/30/food-tech-scales-up-recalls-face-scrutiny-and-cpg-giants-restructure/",
-     "source": "FoodNavigator"
+     "title": "High Potency Iron Supplement Market Forecast to 2035, Driven by Prenatal and Active-Lifestyle Demand",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUI4T3Z2RlRZU0F0SDBqSmtXUTd1amFxdmtsZVRwX0QxZXlvdHE5LVdqYW5oWmhnclEzdGl0LXdrX195Qy1oejlLazBoYko3cnZ2Rm56Ni1GWTQ1QzNwRGcwdTNvaF9SWTRVOWViWmtOVFVXa0tUUzNvbmxHaVhBaEhiOWJaVGFfOVJNRTg4WnFOelFxU3RpTWQzWllGWDN0b1c0RjNOSzV1UXk2Tm5mV1gzRkg4WjRueTJkdFg1aWlOcGJjNGtsSw?oc=5",
+     "source": "IndexBox (via Google News)"
     },
     {
-     "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-     "source": "FDA recalls"
+     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source": "NutraIngredients"
     },
     {
-     "title": "How Hormonal Contraception Changes Your Memory | Dr. Larry Cahill",
-     "link": "https://www.youtube.com/shorts/ZXWTTacxvJc",
-     "source": "YouTube: Andrew Huberman (example channel)"
+     "title": "‘No herb can replace hormones’: Avea challenges menopause supplement marketing",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/",
+     "source": "NutraIngredients"
     }
    ]
   },
   {
-   "id": "creatine",
-   "label": "Creatine",
+   "id": "probiotics",
+   "label": "Probiotics",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 45,
+   "score": 53,
    "direction": "flat",
-   "growth": 0.86,
-   "recent": 15,
-   "baseline": 158,
-   "mentions": 173,
-   "sources": 92,
-   "recentSources": 13,
+   "growth": 1.09,
+   "recent": 14,
+   "baseline": 115,
+   "mentions": 129,
+   "sources": 56,
+   "recentSources": 9,
    "categories": [
     "news"
    ],
    "spark": [
+    0,
     1,
-    6,
-    2,
-    4,
-    6,
-    5,
-    5,
+    7,
+    16,
     3,
-    4,
+    0,
+    6,
     1,
-    8,
     2,
-    8,
-    1
+    10,
+    4,
+    4,
+    4,
+    2
    ],
    "examples": [
     {
-     "title": "I Took Creatine Every Day for 3 Months—And Saw These 4 Changes in My Body",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV3J4WmNJX0p6R1ltSEU2d0ZYeUE0RUNjSTlRU2JFNGhLY0tCVFNGQU94R3k1dmxhajJ1cUZ5aFNXNGprOEJ4RnlkWEMxUTQ5UG92TUtPS0ZkTmxuTjNST1FBNWQ?oc=5",
-     "source": "Health.com (via Google News)"
+     "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
+     "source": "Trend Hunter (via Google News)"
     },
     {
-     "title": "Creatine supplement retailer warned by regulator",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWd5MFplZHd3blJMa28zLU80TU1La0xYZkpRWWRSZU1kd3VYSklReF84Q29IcHdqc2xGM29vamMtM3dxUXNvZ213YVFmcGFDSEFkOTZnSFhJMER5dGJmeC0yUi1MQnR1LUtkaWxldGY0cmZpUjlxM2E4WHFVa19hb3hXR2RpOGNvdTBWQ2JhMFFjcG11OGJmQUd1YkhfaWc1bUNXcHFsdnJuWXdBal8tZzhMMnh6bndVUjFkeW1TbmhRcGFNcmx4bm9aZ0tnVVFKc0FITVMtaFQ5Z3VROXBCSXlDNll5azhwNTJGWmtwVTJ6UQ?oc=5",
-     "source": "NZ Herald (via Google News)"
+     "title": "The Rise of Probiotics in Skincare and What It Means for You",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY0J4TGIxLXBKTlltTDAxXzNVYUZId0VBQmZaSVVBRG11RmM2VEFDY0hUblNoUWRvdjNtOFFtbHVJckpod3NOQlI5UnRtS0M0SnVXaWxuRnNDWlZwcVUtNklwZW8wVDNnSk0waW1VbGlxNVJMMG9KZDVSTFg5dkNvMXJ6S3dfcW5CVzA5TkNPZ0tuYjM2dWtONFNKV25rcnc?oc=5",
+     "source": "Trend Hunter (via Google News)"
     },
     {
-     "title": "Why women over the age of 40 should consider taking creatine",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWlVYzZTTVlhR2ZmdlE3S2dCRGU5TWtKaWk5bFNVYVZDV3l4aERIVW5SaGtZUnM2YzJaaUpFZ3g3c0d4ang4T0VTdDVORzRpR3ZOMHFVbDZMNUgwYVU0WUpkT0JzZWZPZG9uQzMtRTUyM2Z6dkMtTFB4dXJyYWZ5cW44RkhpOURxaW9fdm9IOXRIYmo4b0x5bjM2RUVrc0VBc0VQNWdpbjgxQQ?oc=5",
-     "source": "New Scientist (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "supplement-reg",
-   "label": "Supplement regulation",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 41,
-   "direction": "up",
-   "growth": 1.64,
-   "recent": 3,
-   "baseline": 13,
-   "mentions": 16,
-   "sources": 14,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "spark": [
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Nestlé completes billion-dollar supplements sale",
-     "link": "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/",
-     "source": "FoodNavigator"
-    },
-    {
-     "title": "Belgium outlines health claim rules that could classify supplements as medicines",
-     "link": "https://www.nutraingredients.com/Article/2026/12/01/belgium-outlines-prohibited-health-claims-for-food-supplements/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb0JTZzBJeDRiZnkzSnQ5bFpURGl4TFdXaS0xdl9xcFhlaTVtSzJvV3FyQUdEZjZnLThCaFVYVDRPc3RBRlIwSmZCZ2s3c3lIMHRaaS1CMU0zbkRJYnlxdFhZVjVkMEdLQ1Iza1FMcV9GWnZvNTFEbDhwbEZPT3lFZ0NlemwxbmJSYWttbmZlNnNKQmdiQXpsR3M1SEVCc21uQ3BQeG5fd1o4cHVoU3p4VGNBSTZURUZrdzU2Q0s4V1FEa2xnTXBSWms0emV4WmwzR1hjRXNOSTJOWGpNejhqTGZrVk8?oc=5",
-     "source": "PR Newswire (via Google News)"
+     "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
+     "source": "IndexBox (via Google News)"
     }
    ]
   },
@@ -478,19 +429,18 @@
    "label": "Gut health",
    "group": "Health area",
    "kind": "topic",
-   "score": 39,
+   "score": 51,
    "direction": "flat",
-   "growth": 1.01,
-   "recent": 9,
-   "baseline": 80,
-   "mentions": 89,
+   "growth": 1.2,
+   "recent": 11,
+   "baseline": 81,
+   "mentions": 92,
    "sources": 48,
-   "recentSources": 8,
+   "recentSources": 9,
    "categories": [
     "news"
    ],
    "spark": [
-    2,
     2,
     0,
     6,
@@ -503,74 +453,24 @@
     2,
     4,
     1,
-    3
+    7,
+    0
    ],
    "examples": [
     {
-     "title": "Probiotic Complex Supplement Market: Multi-Strain Formulations and Gut Health Innovation Shape Consumer Demand",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3BaaUxOaXAyekNxMFFFNUFuUjE0cmNwSmZ2WUk3WHFIY1RYVGdBOXNGODNtSVBJdl9mVGlLdnJuOGV6YV9SQmtsVXlsR3NxS0lmaHE1ZDR3QkUycmRoTnJfZkRCOG5BNEVYNUg4R2VWZHRXbGNVZy1iMWc5N0Mwd2R4d0s3WnkwVE1Feg?oc=5",
-     "source": "openPR.com (via Google News)"
-    },
-    {
-     "title": "More Fibre May Not Help Unless Your Gut Microbiome Responds, Study Finds",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnRXVFFhMUxXNGF6TnVmR2V3RS1UQkNrQXZYRXFPa1QzX3Fvb0J5VnhWXzA3RFVKWDh4NndhRm1TWmxLdGszNGFHY05nREp3WXg5TF9GVWdiWDNvZWZXcWJwZW4ySm4xRGxsNUlNNGtKN2t4Qkl0aVVlNS1zWm1QVnZLZk50NGN0Sk1KZFZzVVp6TTZReDZ6dUtKejdNUmc0M29ZYWV3VVJKejd5bF9veWR6bzh4c04zQWgwUjF3?oc=5",
-     "source": "NDTV (via Google News)"
-    },
-    {
-     "title": "Fructooligosaccharide Prebiotic Market To 2035: Gut Health Demand Supports 6.5–8.5% CAGR - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXJoUHFxcFpGYjZXVFdJWFRRZ3RhOTlIMWVwZzd1MGcyRzltTDZCX3NETjZaemhCTkJyZnJnVW10ZkJtNGRNOHVHbHhHblZONUUyY2Q3b2dMUWtJZnQ5eFBNd3l5YTN6ZHZzQVBmWTlUdUcwMkpEQjhaRU80OTJDNEQ3OGd6d0xOM3V0VkxSYndHcU9GRmZscUNSRGRVMXZxbjlEeENFNGgyUUlDZE1Gb0x2Tm9Cbm5HVVdHbFpIMXo?oc=5",
+     "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
      "source": "IndexBox (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "longevity",
-   "label": "Longevity & healthy ageing",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 39,
-   "direction": "flat",
-   "growth": 1.19,
-   "recent": 6,
-   "baseline": 44,
-   "mentions": 50,
-   "sources": 25,
-   "recentSources": 5,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    4,
-    0,
-    2,
-    6,
-    3,
-    1,
-    2,
-    1,
-    0,
-    0,
-    1,
-    2,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
-     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
-     "source": "STAT"
     },
     {
-     "title": "As Longevity Becomes Wellness’ Biggest Obsession, Here’s What to Know Before Investing in Supplements",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmJ5R3BkdGRpR3lJUXQ3VTBxNzc3RTNvNVgtWXVLRDdJVlRMR3p4OXVIVWJqZGp0dlZIdmtRYy1aTnByT1pKb0ZRMG9hX05zaC1tTDc3VkpYM2prY291aXJacXlpYmFzUTgwRTBUdDlzbnMtNUwyd3YxMmxESXl1eDZibW9zYmJqRlhRZnFuREY5V29DTjhnMFJjbFBYSjA?oc=5",
-     "source": "WWD (via Google News)"
+     "title": "Find out why gut health deserves your attention in 2027",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUGkya2ppV1pDSDlLb0FLNWcwcjlHeHdianZIeWVzUktucDUzMXcyTGNlaVp1dE0zMGVERHhERXFodTJfSjQwSzNqeUtCSmgyTW5xM19TS1pFX1pjNV95ZUVfVEZMQi13Nmo2eVBhOGJvM29JUWxxVnJ4dU5UVkNZM2dWRlRhWllGM2p3R3RrbkowVURLUmk3VjFtWm9UQklQd0pzbS1seDFkMXo4cV9uV0wxUnRpTENNaDBSbEs3Z1ZtMlI5YmZvWUtTNS1TMlJW?oc=5",
+     "source": "The Providence Journal (via Google News)"
     },
     {
-     "title": "Defining Healthy Aging and Longevity in the GLP-1 Era",
-     "link": "https://www.nutritionaloutlook.com/view/defining-healthy-aging-and-longevity-in-the-glp-1-era",
-     "source": "Nutritional Outlook"
+     "title": "The Digestive Health Supplements Market is Projected to Grow Rapidly, Reaching $32.41 Billion by 2030",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3pmMU43VFdKN1YtMldTeTNNSDRDMnFVS2R5d05qRjg0STlva1U5NlgzYk9NRlJRTW4zTVNRT2JxTExYcUU3bGlhRXVDQW5vQXh5NXdSRXpuQ3V2d05BSk9FOGVhUkJfd09qV1c1NnFHRjdKSzAzeW4xWGhibURBMkNNOVBOYlF3OEduQ3hCa2tPNkhNcGZVRVJOSjU1c2xnVlF5VklxREtJQUhLTXJSOU4tTVB5NWhQZ2NXTzVRSUFveUJoLVRhVUlwOVQ5b01yRXZ6TDZSLUxNcDdsbFU0?oc=5",
+     "source": "EIN Presswire (via Google News)"
     }
    ]
   },
@@ -579,13 +479,13 @@
    "label": "Menopause",
    "group": "Health area",
    "kind": "topic",
-   "score": 35,
+   "score": 49,
    "direction": "up",
-   "growth": 1.59,
-   "recent": 2,
+   "growth": 2.12,
+   "recent": 3,
    "baseline": 8,
-   "mentions": 10,
-   "sources": 8,
+   "mentions": 11,
+   "sources": 7,
    "recentSources": 2,
    "categories": [
     "news",
@@ -595,13 +495,452 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
     1,
     0,
     0,
+    1,
+    0,
+    0,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "‘No herb can replace hormones’: Avea challenges menopause supplement marketing",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
+     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
+     "source": "STAT"
+    }
+   ]
+  },
+  {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 44,
+   "direction": "flat",
+   "growth": 0.85,
+   "recent": 15,
+   "baseline": 161,
+   "mentions": 176,
+   "sources": 91,
+   "recentSources": 13,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    6,
+    2,
+    4,
+    6,
+    5,
+    5,
+    3,
+    5,
+    1,
+    8,
+    2,
+    8,
+    4,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Creatine Beverages Market to Reach USD 297.3 Million by 2035 as",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkhaSGl2UGxqQUNWbm5VLU5XcWFBcTNhRVZXQzI4QThnQTBPSUhlVzhfZldsTXdEYmlDLTR0OV9wVTZUMG9sMFowcUR5RDBOR2NFQTZ6U19CV3MtdHdfZVdZTFBSbUs0UEVjZ1p5cWFSMTk1Wk44Vkp3XzJSSGJScklGZVJabi1BaG01TlRyVVFDQkFPUU9PZl9lV29aZWtZ?oc=5",
+     "source": "openPR.com (via Google News)"
+    },
+    {
+     "title": "Do creatine gummies actually contain the creatine on the label? What to know before you buy, according to experts",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc1NLX3JSeEctdlcxQ1RGcEZGaDJoYmhRczVHZG9xcUlVdzZINHVTRWxJeW51UXVVanIySUZoZ2REZUl4U3RRMGVPMkx1VUFsbjhkVXRlQ0U5M2kyYnpzWFE3Ny1yVjBDS3d5V2U5WmNEZEhXcnhac0lmMDFtN1JOWWFOM2hoNnIxWFN4ZUM5NEc4emp6c1NMclU3TjhvMUZIT1I3dUNWWVFKZmdITEJvOGxnYV82LU5RN2VHZnhMc3lZV2JnT3BzT21LU2hiMXlRZE5tNHg2V21ETGFDdEpNVHQxbGlqMHZIMHlZUDdUZnJpcnJudTUzNElmQkZnRGF6MHFkQnNNcHd2WG54OW5pWDRLWmcwR0htd244aVIySGNCWDdGSGc?oc=5",
+     "source": "Yahoo Health (via Google News)"
+    },
+    {
+     "title": "Creatine marketing: 5 tips brands need to know",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnZkYmxpR1FpTGpLeDlBY3p2LXFEOGJNcjJNTDNPYjF5bEtrMC0yWVozcUJXWEVyemsyb0RrYllqSld6VlNDY3BENHRNUEpVLXhmeDRjUU4ya1lYMzB4YkdBUDlEaTBjdzhKaHhxa2RyeHJvU3o0S1A4MVFOQkRUWi1odVJhUnN0QXAtSTcyM0E4WlBfQW9fTERoQ2t4Qmp0ZmdSalRndEZSbGRl?oc=5",
+     "source": "SupplySide Supplement Journal (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "m-and-a",
+   "label": "Deals & acquisitions",
+   "group": "Market",
+   "kind": "topic",
+   "score": 42,
+   "direction": "up",
+   "growth": 2.25,
+   "recent": 2,
+   "baseline": 3,
+   "mentions": 5,
+   "sources": 2,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "Balchem Corporation Announces Acquisition of Everwell Health and Innophos Holdings' Nutraceuticals Business",
+     "link": "https://www.nutritionaloutlook.com/view/balchem-corporation-acquires-everwell-health-and-innophos-holdings-nutraceuticals-business",
+     "source": "Nutritional Outlook"
+    }
+   ]
+  },
+  {
+   "id": "stress-mood",
+   "label": "Stress & mood",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 34,
+   "direction": "flat",
+   "growth": 1.1,
+   "recent": 5,
+   "baseline": 40,
+   "mentions": 45,
+   "sources": 15,
+   "recentSources": 5,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Lion's Mane Trial Finds Improvement on One Attention Task, Plus Sleep and Mood Gains",
+     "link": "https://www.nutritionaloutlook.com/view/lion-s-mane-trial-finds-improvement-on-one-attention-task-plus-sleep-and-mood-gains",
+     "source": "Nutritional Outlook"
+    },
+    {
+     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "Ginsenoside Saponin Extract Market To 2035: Adaptogenic Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1dvenhMOG9rdkpQeVNNaVEyWGVvRi1aOFRXRUNsWHozRUgzR3lEc2otRWNNemNrZnJaVzF0WFlsYl9oNm1fNWZ6RFFna1lkMHZsZFMyVFE0QmN5ckpId09vWjltUDhEVkJWZDZZRDNmSW95UWdQalFFWUpMTjlxSEU3TlNiMkoySS1TNUpqN1V6WHJCamFoekRzUmhfeDhqSXNMYzVpTHJoM3o1VDhxVlE1R3RZWU01SDlwNW9CQzFfSi1hRExPaE0xVQ?oc=5",
+     "source": "IndexBox (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "gummies",
+   "label": "Gummies",
+   "group": "Format",
+   "kind": "topic",
+   "score": 32,
+   "direction": "flat",
+   "growth": 1.18,
+   "recent": 4,
+   "baseline": 29,
+   "mentions": 33,
+   "sources": 19,
+   "recentSources": 4,
+   "categories": [
+    "news",
+    "regulatory"
+   ],
+   "spark": [
+    0,
+    0,
+    5,
+    4,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    2,
+    0,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+     "source": "FDA recalls"
+    },
+    {
+     "title": "Do creatine gummies actually contain the creatine on the label? What to know before you buy, according to experts",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc1NLX3JSeEctdlcxQ1RGcEZGaDJoYmhRczVHZG9xcUlVdzZINHVTRWxJeW51UXVVanIySUZoZ2REZUl4U3RRMGVPMkx1VUFsbjhkVXRlQ0U5M2kyYnpzWFE3Ny1yVjBDS3d5V2U5WmNEZEhXcnhac0lmMDFtN1JOWWFOM2hoNnIxWFN4ZUM5NEc4emp6c1NMclU3TjhvMUZIT1I3dUNWWVFKZmdITEJvOGxnYV82LU5RN2VHZnhMc3lZV2JnT3BzT21LU2hiMXlRZE5tNHg2V21ETGFDdEpNVHQxbGlqMHZIMHlZUDdUZnJpcnJudTUzNElmQkZnRGF6MHFkQnNNcHd2WG54OW5pWDRLWmcwR0htd244aVIySGNCWDdGSGc?oc=5",
+     "source": "Yahoo Health (via Google News)"
+    },
+    {
+     "title": "Finding the Best ACV Gummies with \"The Mother\" for Gut Health",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDNYQlRONFdSQUhEdHduenphLW9xSEZTZWtuUnlFQllCNXRPb2MxazlaSmxsSWlZU1JNdDRWQmhhTVd4OWljc3RPY3NqRlQ2TnF6SEIzOVBRdWxtZGVBSVkyWDRfbVBORk1VWHhwMWZYZHFpOHJJWTE3ZHZLTmt6TTJXUHFwSG1jOUpYaXpOc2IwS2tNRndj?oc=5",
+     "source": "NTNU (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "prebiotics",
+   "label": "Prebiotics & fibre",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 32,
+   "direction": "flat",
+   "growth": 1.33,
+   "recent": 3,
+   "baseline": 18,
+   "mentions": 21,
+   "sources": 13,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "sa"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    },
+    {
+     "title": "Reliance Consumer Products enters India’s prebiotic soda market with Campa POP",
+     "link": "https://www.foodbusinessmea.com/reliance-consumer-products-enters-indias-prebiotic-soda-market-with-campa-pop/",
+     "source": "Food Business Africa"
+    },
+    {
+     "title": "Fructooligosaccharide Prebiotic Market To 2035: Gut Health Demand Supports 6.5–8.5% CAGR - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXJoUHFxcFpGYjZXVFdJWFRRZ3RhOTlIMWVwZzd1MGcyRzltTDZCX3NETjZaemhCTkJyZnJnVW10ZkJtNGRNOHVHbHhHblZONUUyY2Q3b2dMUWtJZnQ5eFBNd3l5YTN6ZHZzQVBmWTlUdUcwMkpEQjhaRU80OTJDNEQ3OGd6d0xOM3V0VkxSYndHcU9GRmZscUNSRGRVMXZxbjlEeENFNGgyUUlDZE1Gb0x2Tm9Cbm5HVVdHbFpIMXo?oc=5",
+     "source": "IndexBox (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "melatonin",
+   "label": "Melatonin",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 20,
+   "direction": "flat",
+   "growth": 1.35,
+   "recent": 2,
+   "baseline": 11,
+   "mentions": 13,
+   "sources": 12,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Melatonin vs Magnesium, Which Is Better for Sleep?",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3RzMGFtTmZucDI3aUFqaVJRZVFpY0hENGtDSmFsU0o1X3dadWVBWTZ3VHJTM1BHOUtpdXozbjJpRzIxbmc3YThiSUthQVoya0RSUGUzNmhkQ1UyWjkzT0VVd1JsWS1Ual9SMjJaMTE4NGlvWVk2Vi1hMVlBNHQ4N2poaFllSHdBcW14U2JBM0RPNjNmQThMVkpBX3RfbEFHYllsTHZRVDBkNk1mU3ZER2tveFV3V2ExcVl2enJfMXIyV1V3MVBQYmZ3?oc=5",
+     "source": "Greater Milwaukee Today (via Google News)"
+    },
+    {
+     "title": "New Life Extension® Sleep Supplement Promotes Next-Day Alertness without Melatonin",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObS1fdEhfNi1xVFQ3NUdCYjN1Z3NFNE1HZTdOYllKYTJGaFV5WjgwZFdRZE5WSU1TZkxEb2xkS2ZnWUp3Qm45OTFUYUI1QnRMSUR5OENOVGc3VkxzZElaYTRRc29fYUhiRWpXN3lTUTNqOFE0S25YRngxaXU0aV83OHdmYndJX1FURmw5ckRyNkxpdDFPV0V3QloteE12T0tuTnpuMGhVZEJGNFRZUHpvdFBLU0tGdDA?oc=5",
+     "source": "Carroll County Mirror-Democrat (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "metabolic",
+   "label": "Blood sugar & metabolic",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 16,
+   "direction": "flat",
+   "growth": 0.78,
+   "recent": 5,
+   "baseline": 60,
+   "mentions": 65,
+   "sources": 23,
+   "recentSources": 4,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    2,
+    3,
+    5,
+    3,
+    3,
+    3,
+    6,
+    4,
+    2,
+    0,
+    2,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Arrowhead details updated data for RNAi obesity drug",
+     "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+     "source": "BioPharma Dive"
+    },
+    {
+     "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
+     "source": "Fierce Pharma (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "supplement-reg",
+   "label": "Supplement regulation",
+   "group": "Regulatory",
+   "kind": "topic",
+   "score": 14,
+   "direction": "flat",
+   "growth": 1.17,
+   "recent": 2,
+   "baseline": 14,
+   "mentions": 16,
+   "sources": 14,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Nestlé completes billion-dollar supplements sale",
+     "link": "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/",
+     "source": "FoodNavigator"
+    },
+    {
+     "title": "Belgium outlines health claim rules that could classify supplements as medicines",
+     "link": "https://www.nutraingredients.com/Article/2026/12/01/belgium-outlines-prohibited-health-claims-for-food-supplements/",
+     "source": "NutraIngredients"
+    }
+   ]
+  },
+  {
+   "id": "nad",
+   "label": "NAD+ / NMN",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 11,
+   "direction": "up",
+   "growth": 1.5,
+   "recent": 2,
+   "baseline": 9,
+   "mentions": 11,
+   "sources": 6,
+   "recentSources": 1,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
     1,
     0,
     0,
@@ -609,14 +948,14 @@
    ],
    "examples": [
     {
-     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
-     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
-     "source": "STAT"
+     "title": "Regulatory review: FSSAI crackdown, NMN legal challenge, longevity claims",
+     "link": "https://www.nutraingredients.com/Article/2026/12/04/fssai-crackdown-nmn-legal-challenge-longevity-claims-in-regulatory-news-round-up/",
+     "source": "NutraIngredients"
     },
     {
-     "title": "A menopause probiotic showed modest benefits in a 245-woman trial—but it did not ease hot flashes more than placebo",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSW04dDRaT1ZyMVQ0djVtdWxOTFVWdGpNYzUwdEkwR0JYWFJ0VXNDNkR6YjNjbmxZOXZaLXRuLUNTYUt4cG9ENDVGLU5wXzdhcTNBcW1meU80R1dzdDJvVXh4ZDA5YmtMclFYZ1J3SkpzcUZSRm1JWVhOUWJIX3JUbnRMdXRGZDVU?oc=5",
-     "source": "Medical Daily (via Google News)"
+     "title": "Niagen lawsuit challenges FDA’s reversal on NMN, with broader DSHEA implications",
+     "link": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
+     "source": "NutraIngredients"
     }
    ]
   },
@@ -625,19 +964,18 @@
    "label": "Protein",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 27,
+   "score": 10,
    "direction": "flat",
-   "growth": 1.36,
-   "recent": 4,
-   "baseline": 24,
-   "mentions": 28,
-   "sources": 15,
-   "recentSources": 3,
+   "growth": 1.03,
+   "recent": 3,
+   "baseline": 26,
+   "mentions": 29,
+   "sources": 16,
+   "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
-    1,
     0,
     0,
     2,
@@ -647,10 +985,11 @@
     1,
     0,
     1,
-    1,
+    2,
     0,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -671,234 +1010,203 @@
    ]
   },
   {
-   "id": "nad",
-   "label": "NAD+ / NMN",
+   "id": "collagen",
+   "label": "Collagen",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 27,
-   "direction": "up",
-   "growth": 1.59,
-   "recent": 2,
-   "baseline": 8,
-   "mentions": 10,
-   "sources": 6,
-   "recentSources": 2,
+   "score": 9,
+   "direction": "down",
+   "growth": 0.66,
+   "recent": 6,
+   "baseline": 87,
+   "mentions": 93,
+   "sources": 66,
+   "recentSources": 6,
    "categories": [
     "news"
    ],
    "spark": [
-    0,
-    0,
+    1,
     0,
     3,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    4,
+    2,
+    6,
+    7,
     1,
+    2,
+    2,
+    2,
+    3,
     1,
-    0,
     0
    ],
    "examples": [
     {
-     "title": "Niagen lawsuit challenges FDA’s reversal on NMN, with broader DSHEA implications",
-     "link": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
-     "source": "NutraIngredients"
+     "title": "Collagen and Curcumin Formula Slows Osteoarthritis Progression in Mouse Model",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOC1iam1oMzNneWg0N09qd3NBSDhjZjJoY1hCUW01OWRFanNINklfQ3lLU2Z6NTNPNkdITkZPWlNhSTBiNENjZjNjUEkweV83a3l3QzZGWXNrQUhzelFRekhEdm16THZzdXlyZHRUVXZuOXd2aXI4bGhQUlZpaEhhUnFKbkhnQk5jUzlid0stMEJNVjhfek1McUVVd0ZHQW9McEZLZg?oc=5",
+     "source": "Bioengineer.org (via Google News)"
     },
     {
-     "title": "NAD+ Support in Focus: Why Formulation Science Will Define the Next NMN Market",
-     "link": "https://www.nutritionaloutlook.com/view/nad-support-in-focus-why-formulation-science-will-define-the-next-nmn-market",
-     "source": "Nutritional Outlook"
+     "title": "Finding a Collagen Supplement That Fits Your Routine",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc19iSS16R1BYUzZwTHJrN0Y0NkoyclFxc0wzVjNoZ0JQVUlFOVdlNklURk9CNXl5bEhCb2VPbzJNMVZxWU91QzJZbVZxOTROZzM0RW9pQVp2VUlpWGxIVzNHSlpNT1Q4bGJUUE5qRy16blNJZ1FPZF9LUUVpbFEtbmVzZGRtbTJia2FxZFdobHNfUWRIYzdhRV9GRjg?oc=5",
+     "source": "The Hype Magazine (via Google News)"
+    },
+    {
+     "title": "Semicarbazide in food: EFSA cannot rule out risk",
+     "link": "https://www.foodnavigator.com/Article/2026/12/02/semicarbazide-in-food-efsa-cannot-rule-out-risk/",
+     "source": "FoodNavigator"
     }
    ]
   },
   {
-   "id": "mens-health",
-   "label": "Men's health",
+   "id": "sleep",
+   "label": "Sleep",
    "group": "Health area",
    "kind": "topic",
-   "score": 22,
+   "score": 9,
    "direction": "flat",
-   "growth": 1.42,
-   "recent": 2,
-   "baseline": 10,
-   "mentions": 12,
-   "sources": 7,
-   "recentSources": 2,
-   "categories": [
-    "pharma"
-   ],
-   "spark": [
-    1,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
-     "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/",
-     "source": "STAT"
-    },
-    {
-     "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFVXazhySXhTVHVsM3dsd2tUcENoRWF0cGRGYlFKM2EzTkg0SmYxSGZhMVdPbWZ0bVJISVpNU2VwRTd5WGNlQ3dJeXFDQS0tNk1qdUdPdkMtNEFkQ1RKaTlVdFEtdGRQN1drMXdGQjdUcWlFWkhCTzI2UVI1djhOT2VFN1BDQWlLR1dFWHBUMDJZQ09YNS1lTllBeS1UWkUzbWRYT2ZIYw?oc=5",
-     "source": "Fierce Biotech (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "womens-health",
-   "label": "Women's health",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 20,
-   "direction": "flat",
-   "growth": 1.12,
-   "recent": 2,
-   "baseline": 15,
-   "mentions": 17,
-   "sources": 12,
-   "recentSources": 2,
+   "growth": 0.69,
+   "recent": 4,
+   "baseline": 56,
+   "mentions": 60,
+   "sources": 32,
+   "recentSources": 4,
    "categories": [
     "news",
     "pharma"
    ],
    "spark": [
+    0,
+    0,
     1,
     0,
-    0,
-    0,
+    2,
     1,
-    0,
+    3,
+    1,
     1,
     2,
-    0,
-    0,
     1,
-    0,
-    0,
-    1
+    1,
+    2,
+    0
    ],
    "examples": [
     {
-     "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
-     "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
-     "source": "STAT"
+     "title": "Melatonin vs Magnesium, Which Is Better for Sleep?",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3RzMGFtTmZucDI3aUFqaVJRZVFpY0hENGtDSmFsU0o1X3dadWVBWTZ3VHJTM1BHOUtpdXozbjJpRzIxbmc3YThiSUthQVoya0RSUGUzNmhkQ1UyWjkzT0VVd1JsWS1Ual9SMjJaMTE4NGlvWVk2Vi1hMVlBNHQ4N2poaFllSHdBcW14U2JBM0RPNjNmQThMVkpBX3RfbEFHYllsTHZRVDBkNk1mU3ZER2tveFV3V2ExcVl2enJfMXIyV1V3MVBQYmZ3?oc=5",
+     "source": "Greater Milwaukee Today (via Google News)"
     },
     {
-     "title": "A menopause probiotic showed modest benefits in a 245-woman trial—but it did not ease hot flashes more than placebo",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSW04dDRaT1ZyMVQ0djVtdWxOTFVWdGpNYzUwdEkwR0JYWFJ0VXNDNkR6YjNjbmxZOXZaLXRuLUNTYUt4cG9ENDVGLU5wXzdhcTNBcW1meU80R1dzdDJvVXh4ZDA5YmtMclFYZ1J3SkpzcUZSRm1JWVhOUWJIX3JUbnRMdXRGZDVU?oc=5",
-     "source": "Medical Daily (via Google News)"
+     "title": "Lion's Mane Trial Finds Improvement on One Attention Task, Plus Sleep and Mood Gains",
+     "link": "https://www.nutritionaloutlook.com/view/lion-s-mane-trial-finds-improvement-on-one-attention-task-plus-sleep-and-mood-gains",
+     "source": "Nutritional Outlook"
+    },
+    {
+     "title": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQck5sVUlzWExCd01EREdmSFZzNFNhTEZ2VnRJVXp1eXhhYXZGQnhuRjdFM1pNM29PRmhPWWlHTmpnS01qOWZFQTlYVU9ORjE5ZEFuekR4dl9kZ0pXQ1FaSXRBQjZMNEZvMEpsX3JHcDJfb3cxRHN3N2ktWG9wQWJzcFNlaFdmdm14QzRxZWI0b3RkTWJsa0RqX3UtWXFXZm5NbVhJcERGZmtZR1Exb1hsaVRPRQ?oc=5",
+     "source": "Fierce Pharma (via Google News)"
     }
    ]
   },
   {
-   "id": "prebiotics",
-   "label": "Prebiotics & fibre",
+   "id": "magnesium",
+   "label": "Magnesium",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 9,
-   "direction": "flat",
-   "growth": 1.04,
-   "recent": 2,
-   "baseline": 17,
-   "mentions": 19,
-   "sources": 12,
-   "recentSources": 2,
+   "score": 4,
+   "direction": "down",
+   "growth": 0.59,
+   "recent": 6,
+   "baseline": 97,
+   "mentions": 103,
+   "sources": 52,
+   "recentSources": 6,
    "categories": [
     "news"
    ],
    "spark": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
+    5,
+    2,
+    4,
+    3,
     1,
     2,
-    0,
-    0,
+    4,
     1,
-    0,
-    0,
+    1,
+    3,
     1
    ],
    "examples": [
     {
-     "title": "Fructooligosaccharide Prebiotic Market To 2035: Gut Health Demand Supports 6.5–8.5% CAGR - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXJoUHFxcFpGYjZXVFdJWFRRZ3RhOTlIMWVwZzd1MGcyRzltTDZCX3NETjZaemhCTkJyZnJnVW10ZkJtNGRNOHVHbHhHblZONUUyY2Q3b2dMUWtJZnQ5eFBNd3l5YTN6ZHZzQVBmWTlUdUcwMkpEQjhaRU80OTJDNEQ3OGd6d0xOM3V0VkxSYndHcU9GRmZscUNSRGRVMXZxbjlEeENFNGgyUUlDZE1Gb0x2Tm9Cbm5HVVdHbFpIMXo?oc=5",
-     "source": "IndexBox (via Google News)"
+     "title": "Scarlett Johansson’s Nightly Magnesium Routine Is Having a Moment. The Science Is Still Catching Up",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUNfRzE0cm9qZXNJRXpsSnZLanpsbFA0dkRRZk9yOW9qWkNPYWRFU0VPWmNiemdQcEcyVUtSSkVwTDdKV2xhdERYRFlka3M3SnZyQzFlQ2FEcm1QbEZaSzVqR0Y4MjlyNXc1V3p4N3ZBYWdIR0tyN0NQNnVfNlJfU3M3eVRwZ1dHcUVHaHAxZm5jcVBGTDZvdXcwUzdtVGU3?oc=5",
+     "source": "Trend Hunter (via Google News)"
     },
     {
-     "title": "Prebiotics vs. Probiotics: Which Is More Important for Gut Health?",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVc4RHRFd3FId296Ym9ZLUhHSzdMR0V2VFQ4dW9RZlVQTFBLeHZhT0xoZnI2Vmlua0dSMlFETVNyd1J3Wk9VdlpwUHp4X0R2cV9MVC1oZm1oejY0cHZGRnV0aHIwZzZ5Q2RiWWFOQm9TQS1rTkxrR0FVNDFmVEFQeQ?oc=5",
+     "title": "Melatonin vs Magnesium, Which Is Better for Sleep?",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3RzMGFtTmZucDI3aUFqaVJRZVFpY0hENGtDSmFsU0o1X3dadWVBWTZ3VHJTM1BHOUtpdXozbjJpRzIxbmc3YThiSUthQVoya0RSUGUzNmhkQ1UyWjkzT0VVd1JsWS1Ual9SMjJaMTE4NGlvWVk2Vi1hMVlBNHQ4N2poaFllSHdBcW14U2JBM0RPNjNmQThMVkpBX3RfbEFHYllsTHZRVDBkNk1mU3ZER2tveFV3V2ExcVl2enJfMXIyV1V3MVBQYmZ3?oc=5",
+     "source": "Greater Milwaukee Today (via Google News)"
+    },
+    {
+     "title": "6 Early Symptoms of Low Magnesium Women over 40 Should Know, According to Nutrition Experts",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HRTZRcC1DSWJmbmx4Y3RCUFd1Wk53bjl5aEd3eDVYa3JDbjNIZVQwOW96LW11VVdibkpIVmNJTmFUUlJGWFJrZjJybUxoeTd4YWZRai0wSk9UY0ZzZGE4NnFYTGNtZVgzaGd3MlhtSXd3LWNlTmc?oc=5",
      "source": "EatingWell (via Google News)"
     }
    ]
   },
   {
-   "id": "stress-mood",
-   "label": "Stress & mood",
+   "id": "cognitive",
+   "label": "Brain & cognition",
    "group": "Health area",
    "kind": "topic",
-   "score": 7,
+   "score": 0,
    "direction": "flat",
-   "growth": 0.73,
+   "growth": 0.77,
    "recent": 3,
-   "baseline": 40,
-   "mentions": 43,
-   "sources": 13,
+   "baseline": 38,
+   "mentions": 41,
+   "sources": 17,
    "recentSources": 3,
    "categories": [
-    "news",
-    "pharma"
+    "news"
    ],
    "spark": [
-    1,
-    0,
-    0,
     0,
     1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
     0,
     2,
-    1
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    2,
+    0
    ],
    "examples": [
     {
-     "title": "Ginsenoside Saponin Extract Market To 2035: Adaptogenic Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1dvenhMOG9rdkpQeVNNaVEyWGVvRi1aOFRXRUNsWHozRUgzR3lEc2otRWNNemNrZnJaVzF0WFlsYl9oNm1fNWZ6RFFna1lkMHZsZFMyVFE0QmN5ckpId09vWjltUDhEVkJWZDZZRDNmSW95UWdQalFFWUpMTjlxSEU3TlNiMkoySS1TNUpqN1V6WHJCamFoekRzUmhfeDhqSXNMYzVpTHJoM3o1VDhxVlE1R3RZWU01SDlwNW9CQzFfSi1hRExPaE0xVQ?oc=5",
-     "source": "IndexBox (via Google News)"
+     "title": "Lion's Mane Trial Finds Improvement on One Attention Task, Plus Sleep and Mood Gains",
+     "link": "https://www.nutritionaloutlook.com/view/lion-s-mane-trial-finds-improvement-on-one-attention-task-plus-sleep-and-mood-gains",
+     "source": "Nutritional Outlook"
     },
     {
-     "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-     "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/",
-     "source": "STAT"
+     "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+     "source": "NutraIngredients"
     },
     {
-     "title": "Ashwagandha for athletes: Study shows extract enhances pre-season training",
-     "link": "https://www.vitafoodsinsights.com/sports-nutrition/ashwagandha-for-athletes-study-shows-extract-enhances-pre-season-training",
-     "source": "Vitafoods Insights"
+     "title": "10 Best Nootropics of 2026: Expert Reviewed Supplements",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03Z3BwdmZzbWpRNzhldlNLeGJPRllJM09Pd3ZJR3RRRjFkU1FfYy1ETWVfVktLa1hPc3RDVllsYnZSSGFyUmhyLUpHSktVUGx4VHZOSTUzRQ?oc=5",
+     "source": "Fortune (via Google News)"
     }
    ]
   },
@@ -907,19 +1215,18 @@
    "label": "Powders & drink mixes",
    "group": "Format",
    "kind": "topic",
-   "score": 6,
-   "direction": "flat",
-   "growth": 0.83,
-   "recent": 4,
-   "baseline": 45,
-   "mentions": 49,
-   "sources": 30,
-   "recentSources": 3,
+   "score": 0,
+   "direction": "down",
+   "growth": 0.64,
+   "recent": 3,
+   "baseline": 47,
+   "mentions": 50,
+   "sources": 31,
+   "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
-    1,
     0,
     0,
     3,
@@ -929,10 +1236,11 @@
     3,
     1,
     1,
-    2,
+    3,
     0,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -951,307 +1259,817 @@
      "source": "NutraIngredients"
     }
    ]
-  },
-  {
-   "id": "metabolic",
-   "label": "Blood sugar & metabolic",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 5,
-   "direction": "flat",
-   "growth": 0.67,
-   "recent": 4,
-   "baseline": 58,
-   "mentions": 62,
-   "sources": 22,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "spark": [
-    2,
-    0,
-    2,
-    3,
-    5,
-    3,
-    3,
-    3,
-    6,
-    4,
-    2,
-    0,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Preserving Muscle on GLP-1 Medications: Lean Mass, Creatine, and HMB",
-     "link": "https://www.nutritionaloutlook.com/view/preserving-muscle-on-glp-1-medications-lean-mass-creatine-and-hmb",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Metabolic and Liver Health During Rapid Weight Loss",
-     "link": "https://www.nutritionaloutlook.com/view/metabolic-and-liver-health-during-rapid-weight-loss",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Managing Low Blood Sugar with Ozempic: Practical Strategies and Supplement Options",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR01QWXgyQkp6LUFsWnViUVoteDNyTFRwY042NUdtNXJTRjJBYzF3VTVwX0MzeGVkWFduZmp5MXR3VldORWpOTWdkOGVLb2trc0dSZTR0NnAtRG84WHhHbkdISkFkaWpkWjA1MkRNa3FTUS1aMlVuY3lYYWhRN21OZ0xXUDcyWnVKa1dsdmQ3dmYxUDM1QjFNZXdiTmZfelIyUDgxUFRIUHlmTzh4QjFoYVlKUGhMeUh1SGI2VzBnTi1HVE5xblNhZUlyWmVPTUhSaVFEMXJB?oc=5",
-     "source": "AMEQ en ligne (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "collagen",
-   "label": "Collagen",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.56,
-   "recent": 5,
-   "baseline": 88,
-   "mentions": 93,
-   "sources": 66,
-   "recentSources": 5,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    1,
-    0,
-    3,
-    4,
-    2,
-    6,
-    7,
-    1,
-    2,
-    2,
-    2,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Finding a Collagen Supplement That Fits Your Routine",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc19iSS16R1BYUzZwTHJrN0Y0NkoyclFxc0wzVjNoZ0JQVUlFOVdlNklURk9CNXl5bEhCb2VPbzJNMVZxWU91QzJZbVZxOTROZzM0RW9pQVp2VUlpWGxIVzNHSlpNT1Q4bGJUUE5qRy16blNJZ1FPZF9LUUVpbFEtbmVzZGRtbTJia2FxZFdobHNfUWRIYzdhRV9GRjg?oc=5",
-     "source": "The Hype Magazine (via Google News)"
-    },
-    {
-     "title": "Semicarbazide in food: EFSA cannot rule out risk",
-     "link": "https://www.foodnavigator.com/Article/2026/12/02/semicarbazide-in-food-efsa-cannot-rule-out-risk/",
-     "source": "FoodNavigator"
-    },
-    {
-     "title": "Collagen Brand Files for Chapter 11 Bankruptcy",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWlxa0FUVHpycDdoeWlqUkFVdVhhUFRfVUtjeGY1MzF4Sk9iVk5qNmxJZTFOTnNseDFabWxqdGFjemdPTlBUUXVqcy1tR2NJaGFWZDhtNE11bVFUWlM4blI0eGNySW1neFhnYUQ0eVlLek1YN1ZsVzVoR0FlNHh3dDZUQ1pDdkVMeUxWOHY3YXpSSWdyQUFDcnEwVQ?oc=5",
-     "source": "Wisevoter (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "weight",
-   "label": "Weight management",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "flat",
-   "growth": 0.73,
-   "recent": 4,
-   "baseline": 53,
-   "mentions": 57,
-   "sources": 23,
-   "recentSources": 3,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    0,
-    1,
-    9,
-    6,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "Chewing gum containing ADM’s probiotic strain may improve abdominal fat distribution",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/probiotic-gum-may-help-improve-metabolic-health/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Metabolic and Liver Health During Rapid Weight Loss",
-     "link": "https://www.nutritionaloutlook.com/view/metabolic-and-liver-health-during-rapid-weight-loss",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Prioritizing Nutrient Gaps in the GLP-1 Era",
-     "link": "https://www.nutritionaloutlook.com/view/prioritizing-nutrient-gaps-in-the-glp-1-era",
-     "source": "Nutritional Outlook"
-    }
-   ]
-  },
-  {
-   "id": "sleep",
-   "label": "Sleep",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.56,
-   "recent": 3,
-   "baseline": 55,
-   "mentions": 58,
-   "sources": 30,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    2,
-    1,
-    3,
-    1,
-    1,
-    2,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQck5sVUlzWExCd01EREdmSFZzNFNhTEZ2VnRJVXp1eXhhYXZGQnhuRjdFM1pNM29PRmhPWWlHTmpnS01qOWZFQTlYVU9ORjE5ZEFuekR4dl9kZ0pXQ1FaSXRBQjZMNEZvMEpsX3JHcDJfb3cxRHN3N2ktWG9wQWJzcFNlaFdmdm14QzRxZWI0b3RkTWJsa0RqX3UtWXFXZm5NbVhJcERGZmtZR1Exb1hsaVRPRQ?oc=5",
-     "source": "Fierce Pharma (via Google News)"
-    },
-    {
-     "title": "New Life Extension® Sleep Supplement Promotes Next-Day Alertness without Melatonin",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObS1fdEhfNi1xVFQ3NUdCYjN1Z3NFNE1HZTdOYllKYTJGaFV5WjgwZFdRZE5WSU1TZkxEb2xkS2ZnWUp3Qm45OTFUYUI1QnRMSUR5OENOVGc3VkxzZElaYTRRc29fYUhiRWpXN3lTUTNqOFE0S25YRngxaXU0aV83OHdmYndJX1FURmw5ckRyNkxpdDFPV0V3QloteE12T0tuTnpuMGhVZEJGNFRZUHpvdFBLU0tGdDA?oc=5",
-     "source": "Carroll County Mirror-Democrat (via Google News)"
-    },
-    {
-     "title": "The sleep and magnesium supplements that support my Run Club journey",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWxlMUdwOGRETkQyblBZbUlwRHFTUGVhV3l5MTRqOGEybTZLV0lzVTZGcmpZc0NCako5dG13Qms3eEpoOUQzQ0ZPdXlTLU9taGFnS0hKRkhrQnJ2RDliTmdaeTRiQjg2TDhQeHZvd3JMd3hIcF9uSHFWWWNRQXVncEpxMVIzSE5nUUMzOHFDTWUyR2RZZDZIV2hUWVNIRXVnaFVSbA?oc=5",
-     "source": "IMAGE Magazine (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.35,
-   "recent": 3,
-   "baseline": 95,
-   "mentions": 98,
-   "sources": 48,
-   "recentSources": 3,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    0,
-    1,
-    1,
-    4,
-    2,
-    4,
-    3,
-    1,
-    2,
-    3,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "If I'm already taking blood pressure medication, is it beneficial to take magnesium supplements?",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5",
-     "source": "Vietnam.vn (via Google News)"
-    },
-    {
-     "title": "What Taking Magnesium Supplements Every Day Can Do for Your Body",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXhPOE5ybmh6TkYtYWtzU0dJVl8teVZPdVBCRE85V1NQcm9WdTVmc292YlBCTFpkOGNESFhHZWw4Q1Ytb1REeENFTHZqV01wQy1kblJCaENqZXdvNmtlQjNlNngwNXZvVDB3UXg1ZUVyRm5yMU1mdmItSVRIRUdxcGt1aGROOGs?oc=5",
-     "source": "Verywell Health (via Google News)"
-    },
-    {
-     "title": "The sleep and magnesium supplements that support my Run Club journey",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWxlMUdwOGRETkQyblBZbUlwRHFTUGVhV3l5MTRqOGEybTZLV0lzVTZGcmpZc0NCako5dG13Qms3eEpoOUQzQ0ZPdXlTLU9taGFnS0hKRkhrQnJ2RDliTmdaeTRiQjg2TDhQeHZvd3JMd3hIcF9uSHFWWWNRQXVncEpxMVIzSE5nUUMzOHFDTWUyR2RZZDZIV2hUWVNIRXVnaFVSbA?oc=5",
-     "source": "IMAGE Magazine (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "gummies",
-   "label": "Gummies",
-   "group": "Format",
-   "kind": "topic",
-   "score": 0,
-   "direction": "flat",
-   "growth": 0.71,
-   "recent": 2,
-   "baseline": 29,
-   "mentions": 31,
-   "sources": 17,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    0,
-    0,
-    5,
-    4,
-    1,
-    0,
-    1,
-    0,
-    2,
-    1,
-    2,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "‘Every client wants third-party testing’: Gummy brands put trust center stage",
-     "link": "https://www.nutraingredients.com/Article/2026/12/01/every-client-wants-third-party-testing-gummy-brands-put-trust-center-stage/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Japan food innovation: 5 wacky products found at JFEX 2026",
-     "link": "https://www.foodnavigator.com/Article/2026/12/01/5-wacky-products-found-at-jfex-2026/",
-     "source": "FoodNavigator"
-    }
-   ]
   }
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "409a3d3b",
+   "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
+   "date": "2026-12-04T07:09:33+00:00",
+   "source": "Trend Hunter (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "probiotics",
+    "prebiotics"
+   ]
+  },
+  {
+   "id": "dd279d94",
+   "title": "Creatine Beverages Market to Reach USD 297.3 Million by 2035 as",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkhaSGl2UGxqQUNWbm5VLU5XcWFBcTNhRVZXQzI4QThnQTBPSUhlVzhfZldsTXdEYmlDLTR0OV9wVTZUMG9sMFowcUR5RDBOR2NFQTZ6U19CV3MtdHdfZVdZTFBSbUs0UEVjZ1p5cWFSMTk1Wk44Vkp3XzJSSGJScklGZVJabi1BaG01TlRyVVFDQkFPUU9PZl9lV29aZWtZ?oc=5",
+   "date": "2026-12-04T06:02:09+00:00",
+   "source": "openPR.com (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine"
+   ]
+  },
+  {
+   "id": "ee9e928c",
+   "title": "Regulatory review: FSSAI crackdown, NMN legal challenge, longevity claims",
+   "link": "https://www.nutraingredients.com/Article/2026/12/04/fssai-crackdown-nmn-legal-challenge-longevity-claims-in-regulatory-news-round-up/",
+   "date": "2026-12-04T05:06:25+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "Food Safety and Standards Authority of India’s (FSSAI) heightened regulatory enforcement on nutraceutical companies and a legal challenge to marketing nicotinamide mononucleotide (NMN) as dietary supplements in the U.S. are some of the...",
+   "topics": [
+    "nad",
+    "longevity"
+   ]
+  },
+  {
+   "id": "b2c32392",
+   "title": "Pathways to promoting mental health ingredients",
+   "link": "https://www.vitafoodsinsights.com/cognitive-mental-health/pathways-to-promoting-mental-health-ingredients",
+   "date": "2026-12-04T05:00:00+00:00",
+   "source": "Vitafoods Insights",
+   "category": "news",
+   "summary": "Meta-analyses, systematic reviews, and randomised clinical trials are the gold standard when it comes to building science behind mental health ingredients.",
+   "topics": []
+  },
+  {
+   "id": "923793ec",
+   "title": "The Rise of Probiotics in Skincare and What It Means for You",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY0J4TGIxLXBKTlltTDAxXzNVYUZId0VBQmZaSVVBRG11RmM2VEFDY0hUblNoUWRvdjNtOFFtbHVJckpod3NOQlI5UnRtS0M0SnVXaWxuRnNDWlZwcVUtNklwZW8wVDNnSk0waW1VbGlxNVJMMG9KZDVSTFg5dkNvMXJ6S3dfcW5CVzA5TkNPZ0tuYjM2dWtONFNKV25rcnc?oc=5",
+   "date": "2026-12-04T04:49:05+00:00",
+   "source": "Trend Hunter (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "probiotics"
+   ]
+  },
+  {
+   "id": "023246f2",
+   "title": "Rugby fuel for school and club players",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qZjFySVd5Sk5PM19iclFpdk9ldkh6QlRSQTZrY0ZMVGwwa3M1a2lxWXFMY2t2alo2NFotd0N2WHlHYXpEcmFDWmRwRXNzRnltMmJTS3FWWDRZQTcyZlFhQVZMZFhRX3MyU1JsRmZzY09uOXhZdVNN?oc=5",
+   "date": "2026-12-04T03:30:14+00:00",
+   "source": "SA Rugby magazine (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "f619c81b",
+   "title": "Online Marketplaces Would Verify Supplement Sellers and Supply Chains Under New Dingell Bill",
+   "link": "https://www.nutritionaloutlook.com/view/online-marketplaces-would-verify-supplement-sellers-supply-chains-under-new-dingell-bill",
+   "date": "2026-12-04T00:30:36+00:00",
+   "source": "Nutritional Outlook",
+   "category": "news",
+   "summary": "The Consumer Health and Marketplace Safety Act, which is supported by the Consumer Healthcare Products Association, would require marketplaces to verify sellers' bank, product, and chain-of-custody information.",
+   "topics": []
+  },
+  {
+   "id": "e854d45f",
+   "title": "Scarlett Johansson’s Nightly Magnesium Routine Is Having a Moment. The Science Is Still Catching Up",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUNfRzE0cm9qZXNJRXpsSnZLanpsbFA0dkRRZk9yOW9qWkNPYWRFU0VPWmNiemdQcEcyVUtSSkVwTDdKV2xhdERYRFlka3M3SnZyQzFlQ2FEcm1QbEZaSzVqR0Y4MjlyNXc1V3p4N3ZBYWdIR0tyN0NQNnVfNlJfU3M3eVRwZ1dHcUVHaHAxZm5jcVBGTDZvdXcwUzdtVGU3?oc=5",
+   "date": "2026-12-04T00:29:27+00:00",
+   "source": "Trend Hunter (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "magnesium"
+   ]
+  },
+  {
+   "id": "4ba9cdfc",
+   "title": "Maracuja Oil Market To 2035: Clean-Label Skincare Demand Drives Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXNXUXhjdHdnS2RCcE5GWGIybDZVOWppTjlvYWlpREFpSjVJN0dHV2RHOUZ5elIzeFZwNC1LUFoxMXBuTDMzeVNCQ1dqZTRuRDJnZ1J1c3lLY1o0YW1SZFpDbk9nQVFzaHJvUWU3TVhvM291MlZpZ25Da3NSZzl1cDRzblhQcTNlM3E3U1ZTX0tyd0RvNkNuN1FtRE12QUkxZV9QWnJWOW9RNWhQTjN0R0tYNjM?oc=5",
+   "date": "2026-12-03T23:31:07+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "7929131f",
+   "title": "Alethio advances novel ET antibody programme",
+   "link": "https://pharmatimes.com/news/alethio-advances-novel-et-antibody-programme/",
+   "date": "2026-12-03T22:49:00+00:00",
+   "source": "PharmaTimes",
+   "category": "pharma",
+   "summary": "ASH spotlight for first-in-class candidate",
+   "topics": []
+  },
+  {
+   "id": "f55bcec2",
+   "title": "Melatonin vs Magnesium, Which Is Better for Sleep?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3RzMGFtTmZucDI3aUFqaVJRZVFpY0hENGtDSmFsU0o1X3dadWVBWTZ3VHJTM1BHOUtpdXozbjJpRzIxbmc3YThiSUthQVoya0RSUGUzNmhkQ1UyWjkzT0VVd1JsWS1Ual9SMjJaMTE4NGlvWVk2Vi1hMVlBNHQ4N2poaFllSHdBcW14U2JBM0RPNjNmQThMVkpBX3RfbEFHYllsTHZRVDBkNk1mU3ZER2tveFV3V2ExcVl2enJfMXIyV1V3MVBQYmZ3?oc=5",
+   "date": "2026-12-03T22:25:00+00:00",
+   "source": "Greater Milwaukee Today (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "magnesium",
+    "melatonin",
+    "sleep"
+   ]
+  },
+  {
+   "id": "7cf4abea",
+   "title": "Lion's Mane Trial Finds Improvement on One Attention Task, Plus Sleep and Mood Gains",
+   "link": "https://www.nutritionaloutlook.com/view/lion-s-mane-trial-finds-improvement-on-one-attention-task-plus-sleep-and-mood-gains",
+   "date": "2026-12-03T21:48:12+00:00",
+   "source": "Nutritional Outlook",
+   "category": "news",
+   "summary": "M2 Ingredients funded the 8-week placebo-controlled remote study of a fruiting body and mycelial biomass blend in adults with self-reported cognitive concerns.",
+   "topics": [
+    "mushrooms",
+    "sleep",
+    "cognitive",
+    "stress-mood"
+   ]
+  },
+  {
+   "id": "d9b4ebb0",
+   "title": "Collagen and Curcumin Formula Slows Osteoarthritis Progression in Mouse Model",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOC1iam1oMzNneWg0N09qd3NBSDhjZjJoY1hCUW01OWRFanNINklfQ3lLU2Z6NTNPNkdITkZPWlNhSTBiNENjZjNjUEkweV83a3l3QzZGWXNrQUhzelFRekhEdm16THZzdXlyZHRUVXZuOXd2aXI4bGhQUlZpaEhhUnFKbkhnQk5jUzlid0stMEJNVjhfek1McUVVd0ZHQW9McEZLZg?oc=5",
+   "date": "2026-12-03T21:47:18+00:00",
+   "source": "Bioengineer.org (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen",
+    "curcumin"
+   ]
+  },
+  {
+   "id": "fd49ce01",
+   "title": "Children's Probiotics Market To 2035: Growth Driven by Immunity and Digestive Health Demand - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejh3c2FTT2pCRG5YbjJjS1VpYlBoQ2NNS20yTm13cFRfbXk5SlJqM0xQeTdpR0dXaTZWdFhVODhIald5QVFoWTVSZ3B5cWRDb1gwV2dWVjNiT0ladnR3TE5hVzFXUnRhOEg1Z2NVQnJkaVNtUlk1bE5fRTBBcEktck05SkRVS3ZQM0Y3cDNhTXlTMnF3SzhybVJDN21vMjl1QWpkcklFcFhqVFhmdGpCM0RIX0tMOWpHS01rbDJHTGYyTTJYNmlJRnh1MWV6dw?oc=5",
+   "date": "2026-12-03T21:41:09+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "probiotics",
+    "gut-health",
+    "immunity",
+    "kids"
+   ]
+  },
+  {
+   "id": "2331c735",
+   "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "date": "2026-12-03T21:04:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita...",
+   "topics": [
+    "gummies",
+    "recalls"
+   ]
+  },
+  {
+   "id": "0768683b",
+   "title": "Do creatine gummies actually contain the creatine on the label? What to know before you buy, according to experts",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc1NLX3JSeEctdlcxQ1RGcEZGaDJoYmhRczVHZG9xcUlVdzZINHVTRWxJeW51UXVVanIySUZoZ2REZUl4U3RRMGVPMkx1VUFsbjhkVXRlQ0U5M2kyYnpzWFE3Ny1yVjBDS3d5V2U5WmNEZEhXcnhac0lmMDFtN1JOWWFOM2hoNnIxWFN4ZUM5NEc4emp6c1NMclU3TjhvMUZIT1I3dUNWWVFKZmdITEJvOGxnYV82LU5RN2VHZnhMc3lZV2JnT3BzT21LU2hiMXlRZE5tNHg2V21ETGFDdEpNVHQxbGlqMHZIMHlZUDdUZnJpcnJudTUzNElmQkZnRGF6MHFkQnNNcHd2WG54OW5pWDRLWmcwR0htd244aVIySGNCWDdGSGc?oc=5",
+   "date": "2026-12-03T20:56:22+00:00",
+   "source": "Yahoo Health (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine",
+    "gummies"
+   ]
+  },
+  {
+   "id": "2b273989",
+   "title": "J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5",
+   "date": "2026-12-03T19:58:57+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "6c004b99",
+   "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+   "link": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+   "date": "2026-12-03T19:38:50+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
+   "topics": []
+  },
+  {
+   "id": "4c98ccb8",
+   "title": "Tariff threats help RFI fix upon new U.S. supply chain for cranberry ingredient",
+   "link": "https://www.supplysidesj.com/business-resources/tariff-threats-help-rfi-fix-upon-new-u-s-supply-chain-for-cranberry-ingredient",
+   "date": "2026-12-03T19:29:24+00:00",
+   "source": "SupplySide Supplement Journal",
+   "category": "news",
+   "summary": "The capricious nature of President Trump’s trade war with Canada has driven one supplier to create a U.S.-based supply chain for its line of cranberry ingredients.",
+   "topics": []
+  },
+  {
+   "id": "43c38e47",
+   "title": "Sports Medicine Doctor Shares the One Supplement She Loves",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zc2tONk9MeHcxek1yNG1TRTFyczJGQlR4by1haTJjUGtGQnc1TnNUZnRwVWVGU3RDZ2t5UlFlMWptOTZ3bWxoYV9xYTNlamRfWHJmejhTbTZoRVFGZ0JlVG8wczV6UnlabnI1X2E1dzZUZlVUcTJhcA?oc=5",
+   "date": "2026-12-03T19:25:00+00:00",
+   "source": "Parade Magazine (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "107c51cc",
+   "title": "OTC FDA Approved Weight Loss: What Actually Makes a Difference",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeU5iR3JVUHdaVUlwVHRZaHA5X1paZEhjaEZyeFlFVnBaeWlFX240Q3Exc0RDekd5OFZ1aFdFb1o2V29JTldmbmcyczZ6dUIxNWlFdVRpVzhRamJoVWQyclNjNmpOajFucGVrOVo3bkN3ZWp3QnRYRjQ0NEJfTHg4NWU4SXhLMzJKWWlzNm9pOENNT2xwTzU4?oc=5",
+   "date": "2026-12-03T18:24:34+00:00",
+   "source": "NTNU (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "weight"
+   ]
+  },
+  {
+   "id": "d41094cd",
+   "title": "High Potency Iron Supplement Market Forecast to 2035, Driven by Prenatal and Active-Lifestyle Demand",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUI4T3Z2RlRZU0F0SDBqSmtXUTd1amFxdmtsZVRwX0QxZXlvdHE5LVdqYW5oWmhnclEzdGl0LXdrX195Qy1oejlLazBoYko3cnZ2Rm56Ni1GWTQ1QzNwRGcwdTNvaF9SWTRVOWViWmtOVFVXa0tUUzNvbmxHaVhBaEhiOWJaVGFfOVJNRTg4WnFOelFxU3RpTWQzWllGWDN0b1c0RjNOSzV1UXk2Tm5mV1gzRkg4WjRueTJkdFg1aWlOcGJjNGtsSw?oc=5",
+   "date": "2026-12-03T17:21:09+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": [
+    "iron",
+    "womens-health"
+   ]
+  },
+  {
+   "id": "9b4229d6",
+   "title": "7 Supplements That May Help Support Muscle Recovery",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVW1NdF8zYzM3QldqU2JzQVJSTmFQVXZ0Y1czNFdHOFRKV3BwQTEtdFhJTHJOQzlVOEdudDNoTjhrbHh3QjNHN05ibWVYTUZyMlQzRFJOc0N1UmVkLVVFTVdKNTJLcVVJMDhhamRhdUVaZ2g1Uzdz?oc=5",
+   "date": "2026-12-03T17:06:26+00:00",
+   "source": "Health.com (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "b6deb511",
+   "title": "Find out why gut health deserves your attention in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUGkya2ppV1pDSDlLb0FLNWcwcjlHeHdianZIeWVzUktucDUzMXcyTGNlaVp1dE0zMGVERHhERXFodTJfSjQwSzNqeUtCSmgyTW5xM19TS1pFX1pjNV95ZUVfVEZMQi13Nmo2eVBhOGJvM29JUWxxVnJ4dU5UVkNZM2dWRlRhWllGM2p3R3RrbkowVURLUmk3VjFtWm9UQklQd0pzbS1seDFkMXo4cV9uV0wxUnRpTENNaDBSbEs3Z1ZtMlI5YmZvWUtTNS1TMlJW?oc=5",
+   "date": "2026-12-03T16:48:00+00:00",
+   "source": "The Providence Journal (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "gut-health"
+   ]
+  },
+  {
+   "id": "83bb0fbf",
+   "title": "Creatine marketing: 5 tips brands need to know",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnZkYmxpR1FpTGpLeDlBY3p2LXFEOGJNcjJNTDNPYjF5bEtrMC0yWVozcUJXWEVyemsyb0RrYllqSld6VlNDY3BENHRNUEpVLXhmeDRjUU4ya1lYMzB4YkdBUDlEaTBjdzhKaHhxa2RyeHJvU3o0S1A4MVFOQkRUWi1odVJhUnN0QXAtSTcyM0E4WlBfQW9fTERoQ2t4Qmp0ZmdSalRndEZSbGRl?oc=5",
+   "date": "2026-12-03T16:36:07+00:00",
+   "source": "SupplySide Supplement Journal (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine"
+   ]
+  },
+  {
+   "id": "05993f34",
+   "title": "Before You Buy Another Supplement, Here’s What a Nutrition Scientist Wants You to Know",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHakUxRmxYaHFqNG5rTzFYQkx1ZXJBV1FDN3I1RGN2cGNTM0ZYQm5ZMjJJZ3JWaDlneEpEQVF6UU8xUXZ1MDEtdjVISHJFMjQ0MDFWSHdoRkdEQ3FDUnFMaDQzZ3JNa21YNENWM1BB?oc=5",
+   "date": "2026-12-03T16:34:16+00:00",
+   "source": "Grit Daily News (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "9dcba0c9",
+   "title": "Creating Better-Tasting Supplements",
+   "link": "https://www.nutritionaloutlook.com/view/creating-better-tasting-supplements",
+   "date": "2026-12-03T16:27:18+00:00",
+   "source": "Nutritional Outlook",
+   "category": "news",
+   "summary": "Adam Ishaq, Sales Manager of GMP Laboratories of America, Inc., shares why the dosage form, not just the flavor, can decide how good a supplement tastes.",
+   "topics": []
+  },
+  {
+   "id": "0c6145f8",
+   "title": "STAT+: Hospital use of generative AI explodes, data show",
+   "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+   "date": "2026-12-03T16:25:47+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+   "topics": []
+  },
+  {
+   "id": "d9e423b6",
+   "title": "Maharashtra FDA crackdown seizes Rs 108.45 crore stock",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdTQyZF9PQmVmRGlSbUI0MWE0MFZsekhTS2tFMG00NVRmTmtCMWxHRjI4bGNCVkFwSUZ0RmJldXNWdWxydks1STQwVjlHckRVcG15bTRXcW85bHVfTlNOaXNVSDAwODdXOXFSSnBRLUp3QWJzX3o1cTFn?oc=5",
+   "date": "2026-12-03T16:21:26+00:00",
+   "source": "Urban Acres (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "35241ff5",
+   "title": "GSK launches phase 3 to get to the bottom of Shingrix's heart attack, stroke prevention potential",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFUwRnZIbTJOclZFcjQyOG5lbDlFY0ZNdHBHYTFHS2pua1dmVFpOdzd2TTFRalY0R1pubFhVM1NEb2ozSzJYbWlGckZxQXdyNUpoVVFBSjhuc3U0cUwwcjM0aUlsV0hQODZFd1gxdWtUV1JidGZYS05KeTRCMnZkR1dfNU9yRmNGYVltQU9nbHpMOUwtSkh4bFVjbGV2RTA?oc=5",
+   "date": "2026-12-03T16:21:00+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "8dbb2b0c",
+   "title": "Creatine communication conundrum: 5 things brands should know",
+   "link": "https://www.supplysidesj.com/branding-marketing/creatine-communication-conundrum-5-things-brands-should-know",
+   "date": "2026-12-03T16:19:23+00:00",
+   "source": "SupplySide Supplement Journal",
+   "category": "news",
+   "summary": "From inside the industry, creatine is everywhere, but the average consumer doesn’t understand its benefits. Here’s what brands should know when marketing products containing this powerhouse ingredient.",
+   "topics": [
+    "creatine"
+   ]
+  },
+  {
+   "id": "92c0b792",
+   "title": "Arrowhead details updated data for RNAi obesity drug",
+   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+   "date": "2026-12-03T16:16:00+00:00",
+   "source": "BioPharma Dive",
+   "category": "pharma",
+   "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
+   "topics": [
+    "weight",
+    "metabolic"
+   ]
+  },
+  {
+   "id": "f0341b9c",
+   "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+   "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+   "date": "2026-12-03T16:00:00+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
+   "topics": [
+    "longevity"
+   ]
+  },
+  {
+   "id": "c8d9c748",
+   "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+   "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+   "date": "2026-12-03T15:57:00+00:00",
+   "source": "BioPharma Dive",
+   "category": "pharma",
+   "summary": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market.",
+   "topics": []
+  },
+  {
+   "id": "3008183c",
+   "title": "Incyte, after 1st povorcitinib nod in Europe, takes ph. 3 prurigo nodularis win to FDA",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHlveXhCTHhLVDYzSzdnVXF4R1ZxMThvWmZhS3liM3h0QWxNZmhzei1KSkg2Y3VqR0t2N1lUZWd1cWVfeTZlZ1ExT1FIdFhjaC1uMVBQaDYxVGJscnhvSFlKaFQyZFBZVVdCVTFGTTdyZjJ1MG43cklzNHM2T3R4ZXNEOGEzLUJ0N3NpMmJZdWp2Tl9VdkJhUWd5dkhJWUxmdm5XQzZjVW5lWmNtSVkxMmViZw?oc=5",
+   "date": "2026-12-03T15:47:35+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "375f9bef",
+   "title": "5 pharma policy fights to watch in the next Congress",
+   "link": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+   "date": "2026-12-03T15:39:00+00:00",
+   "source": "BioPharma Dive",
+   "category": "pharma",
+   "summary": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the new majority’s legislative efforts.",
+   "topics": []
+  },
+  {
+   "id": "83039210",
+   "title": "Wegovy recommended to treat liver disease",
+   "link": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/",
+   "date": "2026-12-03T15:38:15+00:00",
+   "source": "FoodNavigator",
+   "category": "news",
+   "summary": "Wegovy has been recommended by NICE as a treatment for the liver disease MASH, extending the GLP-1 drug’s reach beyond weight management",
+   "topics": [
+    "glp1",
+    "weight"
+   ]
+  },
+  {
+   "id": "4d3d551e",
+   "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
+   "link": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/",
+   "date": "2026-12-03T15:37:17+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…",
+   "topics": []
+  },
+  {
+   "id": "53288b45",
+   "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
+   "link": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/",
+   "date": "2026-12-03T15:35:51+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
+   "topics": []
+  },
+  {
+   "id": "ca50cd60",
+   "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGU3dTJyVlRvSGF3YkVGb1B4c2c0c2ZRbllXeXJodlR1Nm1PWFM5WTM2QUVYQnBDS2czVU1naHl1S0Z3MklFTmRidExxMWEwZzBxRVhBS0pUSU9tcFNlajRRUEFHTWRFNkZ5TlVtMms2OS1pTVhGU3hNSnpyWTRmNGZnb1hoS1hTdVFHWmtwQnA?oc=5",
+   "date": "2026-12-03T15:30:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "8799acee",
+   "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnNCQU03V1JrX3lodFVtQ0Z1MFZQNFRPa0xWNTU5d1JfU3lCUl84bTNoUUt0TTZRRi1GMXBHaHBNYkdnMWpBMzlwVDRUTzMxM25uY1RoaW1ZalhJOGFBbGoyeWcxNnVjTWRMdk95cGJSd3NmcU5mallHQ0JuR0lzQ0FMdURFbjYzUE80S25Rc0RkVEtwY1MyMDZhaEZZTWl2ZEFjWG9acw?oc=5",
+   "date": "2026-12-03T15:24:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "4fd019bd",
+   "title": "Coffee fruit patent dispute: Attorney outlines lessons for ingredient suppliers and brands",
+   "link": "https://www.nutraingredients.com/Article/2026/12/03/coffee-fruit-patent-dispute-attorney-outlines-lessons-for-ingredient-suppliers-and-brands/",
+   "date": "2026-12-03T15:20:37+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "Aura’s acknowledgment of FutureCeuticals’ intellectual property was part of a settlement rather than a court ruling, and legal experts emphasize the need for ingredient suppliers and brands to secure appropriate licensing or...",
+   "topics": []
+  },
+  {
+   "id": "c3c69ae2",
+   "title": "The Digestive Health Supplements Market is Projected to Grow Rapidly, Reaching $32.41 Billion by 2030",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3pmMU43VFdKN1YtMldTeTNNSDRDMnFVS2R5d05qRjg0STlva1U5NlgzYk9NRlJRTW4zTVNRT2JxTExYcUU3bGlhRXVDQW5vQXh5NXdSRXpuQ3V2d05BSk9FOGVhUkJfd09qV1c1NnFHRjdKSzAzeW4xWGhibURBMkNNOVBOYlF3OEduQ3hCa2tPNkhNcGZVRVJOSjU1c2xnVlF5VklxREtJQUhLTXJSOU4tTVB5NWhQZ2NXTzVRSUFveUJoLVRhVUlwOVQ5b01yRXZ6TDZSLUxNcDdsbFU0?oc=5",
+   "date": "2026-12-03T15:15:00+00:00",
+   "source": "EIN Presswire (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "gut-health"
+   ]
+  },
+  {
+   "id": "b1533b32",
+   "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+   "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+   "date": "2026-12-03T15:11:25+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "Verb Biotics has launched LX03, a next-generation probiotic targeting metabolic health by leveraging a novel bile salt hydrolase enzyme to improve gut-liver metabolic signaling, supporting lipid and glucose control. The company acquired...",
+   "topics": [
+    "probiotics",
+    "metabolic",
+    "m-and-a"
+   ]
+  },
+  {
+   "id": "2db38558",
+   "title": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTR4Umx6eWY0azZIX0lUNlcteXRITmtKQTgzTUo1bnZSTDdDRjFiTHdaQmUzS2hFODZKWEh3VjlsSzJiVTh3cFFXdkkyYlUxQ09vaXpSNTlzazlSb2pSSnAwbUszQ3ZrNlRBZUYzcjJrMVF2cERaUVZYTGdkbjdmQ1J0M3ZjVU1yd0pETXBkbE5FSDhLOVE?oc=5",
+   "date": "2026-12-03T15:08:54+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "396f157a",
+   "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWw5X2QzY1ZBNklDX0FMcVl6OGJTcVlTN1JKNmVvQWY4YUowc3l1aFZGUG1wSVF2elFlemRRTlRhNGZRTjFWd0NvUjV2Vk5fNDkzelRwWmg0RHczMm9OSXVTY1NIZHowWG1ObUxnc1AxT1ZTVHhzUmRjMmszVTFrVUQ5YWdjLUxzbmZSdmF3TTZRMURiRWtyYnRvZUhnbmJLN2E2eDh3?oc=5",
+   "date": "2026-12-03T14:51:40+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": [
+    "glp1",
+    "metabolic"
+   ]
+  },
+  {
+   "id": "af36c4fe",
+   "title": "The Docosahexaenoic Acid (DHA) Supplements Market is projected to grow to $3.43 billion by 2030",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0h4SnhDRW00QXRVMV9MRmNhZGRiRDYtd0lVNngzTFVUR2REQ1I3UzdGX1lpUktjRWhsaGZFX01aQjY2VlJnU0E4STl0NHBGRkdQM2FyOWdCLU9kMkR0dXIxUEdPMVEwU2psb3VrUFZZTXNvQm13MFYzNTdRc0JiOUphSGdlVGFaaU9TUXJUV3hRa014YUxqWFcydlJvWWxOamdreW15a25oS1RpT293NXRGTVpRdFp1RUR5TDd4cmJLMHFIVjZHVkJzcElDVzQ?oc=5",
+   "date": "2026-12-03T14:45:00+00:00",
+   "source": "EIN News (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "84dae5f6",
+   "title": "Beyond the buzz: ‘Longevity is not a bubble’ as prevention gains ground",
+   "link": "https://www.nutraingredients.com/Article/2026/12/03/beyond-the-buzz-longevity-is-not-a-bubble-as-prevention-gains-ground/",
+   "date": "2026-12-03T14:43:34+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "Investment is moving towards premium dietary supplements as prevention gains ground over treatment in the longevity market, but brands need credible evidence to sustain specific claims and higher prices.",
+   "topics": [
+    "longevity"
+   ]
+  },
+  {
+   "id": "488dcb00",
+   "title": "The evolving clinical trial landscape: Five key areas of oncology research",
+   "link": "https://www.pharmaceutical-technology.com/sponsored/the-evolving-clinical-trial-landscape-five-key-areas-of-oncology-research/",
+   "date": "2026-12-03T14:25:01+00:00",
+   "source": "Pharmaceutical Technology",
+   "category": "pharma",
+   "summary": "Oncology dominates global clinical trials, driven by advances in precision medicine, cell therapies and AI-enabled screening.",
+   "topics": []
+  },
+  {
+   "id": "deb605a6",
+   "title": "Obvi files for bankruptcy, blaming GLP-1 drugs and retail expansion for decreased sales",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmRndHVFY3dnMDVFNTc4Q3BZUXhpbEJoOVhqaHJqNGkxc0FBQUpxUEE4akF1LW9tTFk1Tk94V1VqZTVEM0VJRXlnRmdNVE5jSTlhTjhSTVc4SmZRTDZPNURFbm5yNTc3ZVZTSHBxc1FETk1CSi1qQXg4OW1tR093UlprN0hDTG5kNE1Zcw?oc=5",
+   "date": "2026-12-03T14:23:21+00:00",
+   "source": "Nutraceutical Business Review (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "glp1"
+   ]
+  },
+  {
+   "id": "79457c3b",
+   "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
+   "link": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/",
+   "date": "2026-12-03T14:19:30+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an immunology drug seen as one of its most important growth drivers",
+   "topics": [
+    "glp1"
+   ]
+  },
+  {
+   "id": "a26e5d23",
+   "title": "Punica Granatum Pomegranate Seed Oil Market To 2035: Clean-Label Nutraceutical Demand Supports Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEg3TFE1SnJZcTQ0X3E4amdYOHdBOUtETUZFN0M0dzk3cy00SnU3QndiTVhfdWU4REJxbEFvTVVTV1JtSVZ4Tk1KM2RVSEdGNDAtamVLc0sxZmNqZTVRZFNobGZWX294WEowbTN5UTJmU1V5WC1JMFBGRXloWGZlcG1BVlZEc2ZBbVZfTmRSa2FmbzhvNW5FWGxLUTl2ZHg4X3p5ZXdkc3FrZ2hUWnl0T21acEJBX2kyemJPcmdVaDN3anBfdUNUcklzUS1EalEyaU1fc3Z4M29RbzNmMkE?oc=5",
+   "date": "2026-12-03T14:11:06+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "clean-label"
+   ]
+  },
+  {
+   "id": "f4bbb2ff",
+   "title": "Preliminary results show Heights multivitamin improves brain activity during menopause",
+   "link": "https://www.nutraingredients.com/Article/2026/12/03/heights-multivitamin-linked-to-improved-brain-health-in-menopause/",
+   "date": "2026-12-03T14:09:13+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "Preliminary research presented at the Nutra Healthspan Summit in London by Dr Harry Jarrett of Heights linked the company’s Vitals multivitamin to improvements in brain activity, cerebral blood flow, mood and cognitive function in a...",
+   "topics": [
+    "womens-health",
+    "longevity",
+    "cognitive",
+    "stress-mood",
+    "menopause"
+   ]
+  },
+  {
+   "id": "791c52b7",
+   "title": "6 Early Symptoms of Low Magnesium Women over 40 Should Know, According to Nutrition Experts",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HRTZRcC1DSWJmbmx4Y3RCUFd1Wk53bjl5aEd3eDVYa3JDbjNIZVQwOW96LW11VVdibkpIVmNJTmFUUlJGWFJrZjJybUxoeTd4YWZRai0wSk9UY0ZzZGE4NnFYTGNtZVgzaGd3MlhtSXd3LWNlTmc?oc=5",
+   "date": "2026-12-03T14:00:00+00:00",
+   "source": "EatingWell (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "magnesium"
+   ]
+  },
+  {
+   "id": "13f7066a",
+   "title": "Alnylam nabs Biogen alum to lead commercial operations one month after Tanguler exit",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDJaQnZTYnZacWpiRW9BdWJTTDFZbDRVY0xXMWlISnd1eWp6dk1XeE5TRXdlYVNOaktxREF1eHhXbGVhR2ppT0puc2s5ekNBdklIMm16eENXN245b0x2U1FkWEMtMXVuLWF0ckNMVmIxSjB4NEQxSDVNX21zcXFDMzlWV2I5d1FZZWVQcGJKcWRyRldUNGoyT1l2UEFxWGZIUHFRU3JJWk9zRXNDZUdvTGRVVkJETkk?oc=5",
+   "date": "2026-12-03T13:45:46+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "ad468c7b",
+   "title": "Finding the Best ACV Gummies with \"The Mother\" for Gut Health",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDNYQlRONFdSQUhEdHduenphLW9xSEZTZWtuUnlFQllCNXRPb2MxazlaSmxsSWlZU1JNdDRWQmhhTVd4OWljc3RPY3NqRlQ2TnF6SEIzOVBRdWxtZGVBSVkyWDRfbVBORk1VWHhwMWZYZHFpOHJJWTE3ZHZLTmt6TTJXUHFwSG1jOUpYaXpOc2IwS2tNRndj?oc=5",
+   "date": "2026-12-03T13:40:30+00:00",
+   "source": "NTNU (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "gummies",
+    "gut-health"
+   ]
+  },
+  {
+   "id": "77300500",
+   "title": "UniCredit S.p.A. supplements request to convene an extraordinary general meeting with agenda items on withdrawing confidence in all seven members of Commerzbank’s Board",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQckpqUlpZUzdyMFBiUlhRbTNhMW1qRFVmbzhfSHFOWEV1LS0xMWo0LTZXYWxaOElXV0hwMGhLOTBiRVNYYUMtZEN3Z3JselJsS29CV29zUmVyUklFZTl6RktneXVReXF6bExybGVwNG5xU1E0RDU4aE1nRF9vWGZ3dzdIRWZpM29CaG1ZZUlsMjh2QTIwV1JtVDhwLTdOdVN4U1o5SWxlaHUwTkc5M0VUaVlaOU01LXlvYnUyc1JSdngxSTMxNmtHd1pDc2FrMFdzbjE1ekFsS2JkeE00WE9iRWRoelpheWM?oc=5",
+   "date": "2026-12-03T13:32:03+00:00",
+   "source": "www.marketscreener.com (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "471a5bd5",
+   "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjJWTmp0c0RzZjg0OXpjRGtNQVZhUDEyOER0QTBPQzctNmhhQklwTTY3d2g4dG1lOFA5dG43VElmZlBlM0lEdlFtUHcyUE1zR3VEdk1sbkZsZWFkb3YxZ1Q3U1JvLWdQLVdaUXdWUFEwS2hTWE5TcFIwLVl5YVE3TFRMb1gtLVNGeW1CeDBTaVg1bjJZQ0VmdzN3WmsyUkJYcnVYS0FhTQ?oc=5",
+   "date": "2026-12-03T13:30:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "3d479498",
+   "title": "Alora Medical’s Daminda Senekal-Griessel on SAHPRA approval, winning shelf space and why access beats funding",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzByWF9rTU1VMVdVZVZKTHBTbUVrcFZPcnFibFN0ZThjT1hhVzhuaU56ci04UEFKVndkT0hxYmNYUlVMaC1UMHVnOEFEblhyV05pRVFPYWFQaDlxOGN1c0l6blR5OXpmcm05aFdDT2hfZTNwaW0zdlJFNEFBaU9YNDRTU2JjRzFoRG1kNEJGZGotdW1jcUJJZk9Ba3J1MTBVWXhwTU1UVTBrdmNicXdfUXFMWkxCQkF0djVNQnllbEtfRlpMRldETUhXM20zU3A0LV9oYzg1SFJFSThYTDZIQ1I0RHQ5YW5q?oc=5",
+   "date": "2026-12-03T13:19:45+00:00",
+   "source": "businessnewssouthafrica.co.za (via Google News)",
+   "category": "regulatory",
+   "summary": "",
+   "topics": [
+    "sahpra"
+   ]
+  },
+  {
+   "id": "cc2c5e68",
+   "title": "Woman says people ‘ask if I’ve had Botox’ after using 82p-a-day drink",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEpBRWktR3FfWjhUc01hWXV1RExhTFhyTGpONlFJUzJobmFLT0E0RW1KSmxmUTlzYlZraElLbDV6cDIwYk9SdFY4S3RnOVBOVmF2b2RMX3BwaVdvUFJZR2lYcENpWHpxOEREOFNyWWJwakVTOV9lVVFkUk1JTmZKblJiaU1HTWNhMjFzQTYwSGtBY1RPOHh30gGcAUFVX3lxTFBXWkJTTFA2SDMyVUlMck9KRllyaUliN1BLQzM2WmpxME93cUxHNmk1dUFNVjdvaG1QV1R6ZU4tSjlrZTVrQ1NpN3dUXzB3Z005OUtIUHZHZ0lXRk5BNkszSzVHNnJRSXEzVW9jTTFBQ1huQnU3UzgtLXYyNlY3UnE4SHh6RkVMWUdqbTdPckEyazNJTWNmQnNzQjhSag?oc=5",
+   "date": "2026-12-03T13:17:00+00:00",
+   "source": "Liverpool Echo (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "247bd45b",
+   "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+   "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+   "date": "2026-12-03T13:15:43+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke.",
+   "topics": []
+  },
+  {
+   "id": "9deef578",
+   "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSS14SHRlTG9VOWhYNFZseUhMUGZwc0t6c09FUFFMX25yclF1RGxFamZ3MlRKY01yaEltWmJzZWNrN0FBUFdQQTdvLW1YN3k0ZXdrbXlWZ2l6UzVlbzhhLS1jRVkzMkJjcnZkMHE2c0U1UTFjRl9DSUZWV1ByTWN0OEgwaWtzbVVjd1VkOFVYTGdKam12dmp0SDgxZnQ4OTkzZm1Ka1J3?oc=5",
+   "date": "2026-12-03T13:08:03+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "d610b0ad",
+   "title": "Rising health care costs are not affecting states equally",
+   "link": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/",
+   "date": "2026-12-03T13:05:02+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
+   "topics": []
+  },
+  {
+   "id": "d2d5bfc3",
+   "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+   "link": "https://www.youtube.com/watch?v=69dViygYEyI",
+   "date": "2026-12-03T13:00:27+00:00",
+   "source": "YouTube: Andrew Huberman (example channel)",
+   "category": "social",
+   "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss...",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "2b57d4a0",
+   "title": "US life sciences real estate rebounds due to early-stage biotech, manufacturing: report",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZ0OFFCYm1rck8wbG1ObjZsODIyeVZCYU44ZC0xMWg4cDdEMDlGTTRIRVphRWYzYi1iTDdCRkdSZ2FtSTZOcUtYSzJRUWVfcWJJVGpRcUdxU0pYYWp1VVFfZmZVek9PcDBSeFduRVdydWMxeUlQeEotelYzM0xQbnN6OXM1RGtnbFBTblZSWlRxWHowZlpNWmstYmZkOFd3VE1fWjhrZEwyVXcwTldPOC16YjZCS0xaWUlPd1hR?oc=5",
+   "date": "2026-12-03T13:00:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "308c18ee",
+   "title": "Reliance Consumer Products enters India’s prebiotic soda market with Campa POP",
+   "link": "https://www.foodbusinessmea.com/reliance-consumer-products-enters-indias-prebiotic-soda-market-with-campa-pop/",
+   "date": "2026-12-03T12:43:49+00:00",
+   "source": "Food Business Africa",
+   "category": "sa",
+   "summary": "The launch adds two Indian-inspired flavours to Campa’s portfolio as RCPL reports strong revenue growth and expands its beverage manufacturing capacity.",
+   "topics": [
+    "prebiotics"
+   ]
+  },
+  {
+   "id": "d0326caa",
+   "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+   "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/",
+   "date": "2026-12-03T11:55:00+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
+   "topics": []
+  },
+  {
+   "id": "78b84ac3",
+   "title": "GLP-1s Can Reduce Muscle Mass, but Can Protein Help?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5",
+   "date": "2026-12-03T11:40:27+00:00",
+   "source": "Medscape (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "938c6c56",
+   "title": "‘No herb can replace hormones’: Avea challenges menopause supplement marketing",
+   "link": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/",
+   "date": "2026-12-03T11:35:59+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "The supplements industry needs to move beyond promises of “hormone balancing” and focus on addressing the symptoms that matter most to women, according to Sophie Chabloz of Avea.",
+   "topics": [
+    "womens-health",
+    "menopause"
+   ]
+  },
+  {
+   "id": "99de0d0c",
+   "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+   "link": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/",
+   "date": "2026-12-03T11:30:00+00:00",
+   "source": "STAT",
+   "category": "pharma",
+   "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
+   "topics": []
+  },
+  {
+   "id": "c1861c4f",
+   "title": "Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab",
+   "link": "https://www.pharmaceutical-technology.com/news/novo-ozempic-pill-fda-approval-massachusetts-randd-lab/",
+   "date": "2026-12-03T11:29:53+00:00",
+   "source": "Pharmaceutical Technology",
+   "category": "pharma",
+   "summary": "Novo plans to roll out the newly approved 25mg dose of the Ozempic pill in January 2027. It has also opened an R&D centre in Massachusetts.",
+   "topics": [
+    "glp1"
+   ]
+  },
   {
    "id": "c574e4d2",
    "title": "Chewing gum containing ADM’s probiotic strain may improve abdominal fat distribution",
@@ -1323,6 +2141,28 @@
    "topics": []
   },
   {
+   "id": "d1c95863",
+   "title": "Podcast: What’s next for the obesity sector in 2027?",
+   "link": "https://www.pharmaceutical-technology.com/features/podcast-whats-next-for-the-obesity-sector-in-2027/",
+   "date": "2026-12-03T10:36:56+00:00",
+   "source": "Pharmaceutical Technology",
+   "category": "pharma",
+   "summary": "The editorial team welcomes on analysts and cardiometabolic executives, who share their forecast for the obesity space in 2027.",
+   "topics": [
+    "weight"
+   ]
+  },
+  {
+   "id": "76a7789f",
+   "title": "CatalYm closes $153m Series E round to advance visugromab",
+   "link": "https://www.pharmaceutical-technology.com/news/catalym-153m-series-e-round-visugromab/",
+   "date": "2026-12-03T10:35:04+00:00",
+   "source": "Pharmaceutical Technology",
+   "category": "pharma",
+   "summary": "CatalYm has raised $153m in a Series E financing round to support the late-stage clinical evaluation of its monoclonal antibody, visugromab.",
+   "topics": []
+  },
+  {
    "id": "1ca0f461",
    "title": "Protein fatigue: Could 2027 be the year it hits?",
    "link": "https://www.foodnavigator.com/Article/2026/12/03/protein-fatigue-could-2027-be-the-year-it-hits/",
@@ -1333,6 +2173,16 @@
    "topics": [
     "protein"
    ]
+  },
+  {
+   "id": "6a9476c4",
+   "title": "SA health authority cracks down on fake weight-loss drugs",
+   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQYUtmYVM3aEdNYkZPbmxENGdXSHhoR3lFSjBTWDc1cHVuRnE5NU51clNtQ09ONXdCT0dpUlU5bHlwUEdVaFR3ZkxuV1VNSGhMQm1MRzZzWkI5Y05mWUxrSVJYaVVYcy0tYzNFSXA3bmtyT2RxdGlGWUlQRHpSeUxOTzhnWC1mRE8yeURyUFBDMnl5ZlNPajZPTWxtczhrT1pQLUkzYTF0dFQ4YVF2N3A0QnJFZ1JuVmhIUnhkRFBHWE56SkxpeGFCVzZFS1lGaFd0ZGFNOUlTWVFMVU91emtPajVadVV2bEdYbnN2RG9xa3pSM1Q2MkllRVlVd0VNaWxiWWhPYjM3YVFKLV9kVldhX0lkYnM5dTJXeVk4OGl6alZPZmpkMm54cndIVXg0T2JUYjdRS3Q0LTMwb25qSVpoVFQ2d3NYRW5IS1lhU2s0RERDcUN6UHRGMDdOd0diWWFtM1FGSUZtUUw?oc=5",
+   "date": "2026-12-03T10:12:49+00:00",
+   "source": "EWN (via Google News)",
+   "category": "regulatory",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "014e4a37",
@@ -1443,6 +2293,16 @@
    ]
   },
   {
+   "id": "02c28c83",
+   "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1IyUC02TmVocHBJME5iaUxuamNhVkplUDNOWEViempWelhKWHZJU0tfN05TbHFzVFNwUlF6VlVuNkZGcGo0bm1MNTVUblhaaEZnMVVrbGxsRVplcWtTMC1URlZzekk4WGxITFB4N2ZhZ21GRFBia2tMWHNjVTloTzFremJiWkZ4dTV3TlFGaVpEc0JMOElXUW13Uk9HNDRza2I3c0xOTUo2VlE?oc=5",
+   "date": "2026-12-03T07:47:21+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "6fe0c0e6",
    "title": "Fitness: Forget the 10-Step skincare routine! Could the next beauty breakthrough be something you drink?",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMC1mNUlYejAtYWdTdXVvYnhIYUd1YmVhY0FYZVZlMzJUNlpWclVYR2ZfUEliZWc0Y1JfS1E4X1E4Z2U1SXpJYWNteWtXU0xGNXg3bXhWSExnTDdnbzEzODAzaEkyc0dFRDlDZDN5QlpnLU5DVHNTeklGaDJfajZ4bzMwZDhrNEZfc1BfWE5md2pVXzFQaS1UQWhndVZJOXZJdF8wcmJRUFNBbkx4Qk4zc3pMcHZkNEI2QjNIY2kwU2xXTU1JU1o4X0pTbw?oc=5",
@@ -1524,6 +2384,31 @@
    "topics": [
     "prebiotics",
     "gut-health"
+   ]
+  },
+  {
+   "id": "7048d02a",
+   "title": "Can Magnesium Supplements Help You Lose Weight?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WY2xrQzROd0dOemhmOF9DOVREVC1IR1dXanNqQmx5cXo2Q0dzYVhKS1U2UHZKRFB2dmI0VmFyUTNoSEg2aE9BSU1vMEhjRU53aWloTExvbVd4S3dYTjVfVEtVUTlGbDQ0MFpGNFVPcFlLTFpjS0E?oc=5",
+   "date": "2026-12-03T04:32:32+00:00",
+   "source": "GoodRx (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "magnesium"
+   ]
+  },
+  {
+   "id": "57ea9cf1",
+   "title": "Can You Take Berberine and Metformin Together for Weight Loss?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXBqU19LaDJtQnZpa2JiX1NNS28zaU1tWEsxNlJoNHA1WUNPSm1USmpCV0RzdTVTU2pKY3JCY2dUZjZFOFNkdGFERnJQZGVqc3FKa1FGYmpBczNEMDl1eVc0bGVBYi1OSVMtU3hSdEFOdGZwb09GWTh5UHFEOXpXTHdpZ1Y0c3pBUVVPRGlRT1IxbEU1bVE?oc=5",
+   "date": "2026-12-03T01:09:38+00:00",
+   "source": "GoodRx (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "berberine",
+    "weight"
    ]
   },
   {
@@ -1982,6 +2867,18 @@
    ]
   },
   {
+   "id": "9fc37e14",
+   "title": "Bone Broth vs. Collagen Supplements: Does It Really Relieve Joint Pain?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXVVSEZseDB3VUVxTFpnUW5rUUJ5bFlPV2YtZGtxczkzeVY1VXJka29zeDFQS215MlVSU1AwVG1rcVh4RDB4NFhKXzVSU3NWcDFWM2hXeDRweW9BdGxZVmNYZV81bzZSWTdpbUxZRU1lSWVWc1NSMUtJSzNfREQ4RGxoUHgtSG4yaFdwR0FwSlhiN3RDODQwZTZyX0V3Wm5qZzV2WGd3?oc=5",
+   "date": "2026-12-02T14:42:00+00:00",
+   "source": "www.unian.info (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
+  {
    "id": "4e79691a",
    "title": "Gilead adds targets to Genesis AI pact in expanded $1.3B deal",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFRDTVQ1eU9QdGNPdWhTTDhtU18zWXRVZFhSbVZLeUJKTVhnU2JTNnhmM0V6dE5TLWYtRzNUeklRWGVMcUYxQ3lxWGVvaDIxd0FTWW9vYTdNT0RyVG52QWk3bm9WYlJZUUV6aXFlcU4tX1Nlc0ctOTkxMGJMVnNyVkluRnktOFBCNUdFejNfamUyMFVHdTF2NFZHbw?oc=5",
@@ -2371,6 +3268,16 @@
    "topics": []
   },
   {
+   "id": "3375031a",
+   "title": "We tested 20 fiber supplements — these are the best options for 2027, backed by dietitians",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtsNnlYZXNYT3h4eGRCdEZJaExrZmVMeGRLZ2RkR0U3cnltd1c1cmhldWtEdG1wWGZjZXktMDAzaGlGb1d6cDZGYlFzY0g0TDNwdTVjU1ROTGlwV0NSbHN4S1NncThKZzJJNmxfb3RRZzNiRUJzVWUxSHlVZ01NUzlzazV2TlNiZG1LZ2dnNHFINjlaWjl3U0JvaGQtZU1LQ3hFd1JJX0ZSeFZuU1E?oc=5",
+   "date": "2026-12-02T04:29:00+00:00",
+   "source": "Yahoo Health (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "fc9acd87",
    "title": "Doctor recommends 4 natural sleeping aids: Kiwis have more benefits than you think",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmlWZkRsalVwbHYxTHJ5NmRLMENFZ016aEZFVmd6Mi1Tc0dWOWYyYW1maVdfWUtjTXRYaWRya0NtWUNjX29aOUtYVWt3Z3pPeV9QM1FwLTlxcXpwM0VMa29PQndtN21nNXJMcUpsMDFOZ3ltdlB2R1hTSFJpVzhubnpBdzJlMDljeXRhT1NwbHVkT0pQWGhsQ2xHU29nNDM1ZjJhSnpZRjRuNlNCV3lpVGVsZVBrMkp0b0dWZFNVUDF1N0Z6YV8xUm1mb0x6b3VVYnc?oc=5",
@@ -2524,6 +3431,18 @@
    "topics": []
   },
   {
+   "id": "3d674291",
+   "title": "10 Best Nootropics of 2026: Expert Reviewed Supplements",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03Z3BwdmZzbWpRNzhldlNLeGJPRllJM09Pd3ZJR3RRRjFkU1FfYy1ETWVfVktLa1hPc3RDVllsYnZSSGFyUmhyLUpHSktVUGx4VHZOSTUzRQ?oc=5",
+   "date": "2026-12-01T19:49:00+00:00",
+   "source": "Fortune (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "cognitive"
+   ]
+  },
+  {
    "id": "33a6435d",
    "title": "GLP-1 trends in 2027 — SupplySide Education Series webinar",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTFBOXhBc2pPR2RYc1ZRZjgyaExDQUdxSzlUOTNOZXlNVTdMbmh4QUhyNUQxNVNLV00xNlYzWXEzX2EtdFQ0OXItYjlBdW4yOV84b2Ezemp1cWdVYThCTEE1R3dPdEh2TkRmY1RZYXNSeEhSOW9wMWRGOXZ3OTdOVTNwMDZnaUpMaDBGZ3c3a2Z2dTRMY1Q1SmtIRzZzZEdBczRRU2g5akV1V2tn?oc=5",
@@ -2603,6 +3522,16 @@
    "source": "BioPharma Dive",
    "category": "pharma",
    "summary": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term.",
+   "topics": []
+  },
+  {
+   "id": "77fc8e27",
+   "title": "The 10 Best Multivitamins of 2026: Approved by Experts",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UENmV1dXd2E3dVNVQ183MjN1SjcybDhMN2t4anVlLTBDWk1hVXJsblFWUXIxbFFyTXFoaHRIUE5TV29pYjlRaEV2dkZzYmNqZkF2Z19IYVZ1bGc?oc=5",
+   "date": "2026-12-01T16:21:00+00:00",
+   "source": "Fortune (via Google News)",
+   "category": "news",
+   "summary": "",
    "topics": []
   },
   {
@@ -3161,6 +4090,26 @@
    ]
   },
   {
+   "id": "ae2a7710",
+   "title": "Our Picks for the Best L-Glutamine Supplements",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGU3c2RkpWc2JKRDdOUlc0NVBoSFVSR2dMcFJOZVhEVmFCX0dvai1kZUVYQjVtd0syTmFFd0tqMDdGVjl1YUw3ZFZxdWdOVjJKSGZsemQyMkhQVkxBOGhLcGMzU2xVS2lzajhhTVVEcUJtdw?oc=5",
+   "date": "2026-12-01T08:00:00+00:00",
+   "source": "Healthline (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "e71493fa",
+   "title": "Alginate Supplements Review & Top Picks",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa095YndRVWcxZkE5ZXp3RUJNTUlPNXN2azZGdTBuZEt0Q3NKZkc0bUJQSkc5TU9BLUkxakM2RVdfSmwzeFN0SUJNSkRBX2xlTk5hQWkydWFlQThRSVFfWnRpQjBFSS1TTG5nWmZJZ2VWRG45ZlVVdU5GY05JUDNwWU1nWQ?oc=5",
+   "date": "2026-12-01T08:00:00+00:00",
+   "source": "ConsumerLab.com (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "4c38b22d",
    "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3ZPNFRTUUZ4VWZNR0hROE5OblBQTHowSEJEMTZISlp2MjBUSW5kM3F3a1h0NVJzR1lsdWJpUXl4NmlKZC1uOFdKNkdLNEFDVFNsRlN1YkhVekc0dkNXZk04ekQxYlB1Uzl5V01tcVByWnNCd255NzFhSUlxWWNJbWdDNXdlTFQzT3ZoQ3A0Vjd3cFgtQjdVNW1pNGROWEg2STc5enlyLTgwQXM?oc=5",
@@ -3326,6 +4275,16 @@
     "glp1",
     "metabolic"
    ]
+  },
+  {
+   "id": "8adc6de6",
+   "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
+   "date": "2026-11-30T20:46:22+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "bc6b6872",
@@ -3581,6 +4540,19 @@
    "topics": []
   },
   {
+   "id": "1ed3deb6",
+   "title": "The 6 Best Protein Powders for Women, According to a Registered Dietitian",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUhTaVZlaXM5TFRBb2FXZF9Lc3Mybms0RnM5LWlKQ2Q3VFJjR3N1QjNYUVRnemRKTWN2NU5OMklZbGNVZUJyR19GNWlNUHdpRWktTDdOdDJwSHhNQ0Zpd091VjJCV1V2TDV0T204MHVZdktuOEJRRm9XRE41RlBVSHQzc0VkVG4x?oc=5",
+   "date": "2026-11-30T15:11:00+00:00",
+   "source": "Women's Health (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "protein",
+    "powders"
+   ]
+  },
+  {
    "id": "a88b918f",
    "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
    "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/",
@@ -3619,971 +4591,9 @@
    "category": "pharma",
    "summary": "",
    "topics": []
-  },
-  {
-   "id": "eaff25e1",
-   "title": "STAT+: Particle accelerator sales on the rise",
-   "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/",
-   "date": "2026-11-30T14:41:07+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:",
-   "topics": []
-  },
-  {
-   "id": "269f62dc",
-   "title": "Novartis' Rhapsido sales hopes tempered by mixed readouts in skin disease dominated by Bimzelx, Cosentyx",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUURlbTRjM1B6b3VGN1U5MDdjcHNyOFN4bm5JbmNOclBjWi0zSFBGX09BRXFuN24yQlpvZ0JBWTEybWtCdXgzMGpiT2NPWk9EZHFoX3JtZll6WFBhcmlCMEVBOXJXbEFTa0dmeWpQUGdKQm5Ca24za0hJeWc3bjRmT3ZJWW5lVGtSN1o4eHM0dTdjdnZ0OE1CWTJ6MWo2RnJ3V1FRX2dWeXlTLURJbUdZN3JCeE0wZFpxS2FzQw?oc=5",
-   "date": "2026-11-30T14:37:58+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "620730cb",
-   "title": "STAT+: Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more",
-   "link": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/",
-   "date": "2026-11-30T14:30:26+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Drugmakers are taking seriously the possibility that President Trump and Democrats might agree on requiring them to lower prices",
-   "topics": []
-  },
-  {
-   "id": "9ad5058a",
-   "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFVXazhySXhTVHVsM3dsd2tUcENoRWF0cGRGYlFKM2EzTkg0SmYxSGZhMVdPbWZ0bVJISVpNU2VwRTd5WGNlQ3dJeXFDQS0tNk1qdUdPdkMtNEFkQ1RKaTlVdFEtdGRQN1drMXdGQjdUcWlFWkhCTzI2UVI1djhOT2VFN1BDQWlLR1dFWHBUMDJZQ09YNS1lTllBeS1UWkUzbWRYT2ZIYw?oc=5",
-   "date": "2026-11-30T14:20:19+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": [
-    "mens-health"
-   ]
-  },
-  {
-   "id": "4e4e0931",
-   "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlJydlFHYXZQbWJsamEwMmF0dGdNeEpsMzBMY2ZWemlNdjVhZ2NhZkI5MmFJNG5NaXdYdjFSOXdPbkNNa3lGczF4UkJuTV85dy1LQ1BNWVAxakhySUhNM0VfbjZQZTJLeXViMnRmV01KaWFoQUhiLWlfalc0T3hzZWU2b3B6OVJpbWd6bXdTaWdUZjd1MXpxNXRmNE1fVjYwTDJvMFpn?oc=5",
-   "date": "2026-11-30T14:15:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "c497b593",
-   "title": "Food tech scales up as CPG giants reshape for growth",
-   "link": "https://www.foodnavigator.com/Article/2026/11/30/food-tech-scales-up-recalls-face-scrutiny-and-cpg-giants-restructure/",
-   "date": "2026-11-30T14:12:35+00:00",
-   "source": "FoodNavigator",
-   "category": "news",
-   "summary": "This month’s top stories take a look at the food tech companies advancing commercialization efforts, how a high-profile recall sparked questions about consumer trust and what big CPG’s reorganization and investment strategies signal...",
-   "topics": [
-    "recalls"
-   ]
-  },
-  {
-   "id": "8be2c118",
-   "title": "Strength Starts Within: Pure Encapsulations Launches Creatine in Canada",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTdtakkxV3FCaWRMTXllcTFBbFREMEZMcUlRRTd1OHgwRGFFRU1Ka3hpRVc5WkxtVkJZMFNteTVHcFFadWhSQXpiYlBjU2w3aEtjZGdQaVkwLVFETkMxVVVLY0FLUjN3aFhCVVc3UUpjZnZMcUJTdnVFTHJXT0VhME1qaUNWZnRzNFVFcmpCMnM2U0s1a0NWeGlTeXNpLUJIVWdTanh3eWlUX0dMUnVrSnVsM0hPVW1LUVZnWE9VNTRWYXc1Ync?oc=5",
-   "date": "2026-11-30T14:00:00+00:00",
-   "source": "Business Wire (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "acc1359a",
-   "title": "Ferring Pharmaceuticals launches first DTC campaign for bladder cancer drug Adstiladrin",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelVDSkFnYkFGQnRqRjAyaWVXMzU5TzhvZnNSZXFLaW4xZlhwR0tlUjBseWoxUFQ3eDdqc0ZraU9CU3pVMHdDa2xmdnZWaW54b0JoRExTZ1JpcmtVVENWa0M1S3liaGRYemhPeENYQUFSTllJbFlPQUxxVkhLSEVLaGNLSmJuUExKR2tmMGZMalhQTkhZUUkydjlhU2RzYS1TRTc1eEx1d0szMzJJLTJYeDkzNE9NVEVu?oc=5",
-   "date": "2026-11-30T13:47:01+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "6ed18a08",
-   "title": "Wecare Probiotics on BC99 food applications after award win",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWdibURMSVByU0dlZnBpWWJXaHJnRmVwaEVUQjZBaEJ4cnNFQXEyUzhTdjJZMHZDeF9VWmc1LXdLaE5fcmZ6em0tQ1BUMWRXQ0VhRW9wN1A1ek5HZlIyYVd1Rl9aQW9JWkRuOV83LXhBT05kdkRBNm91MFNzVHVJWXBWeEZlS1AxeTFNb3kzT3lsRWM4T2J4UDBZRndPd3o4?oc=5",
-   "date": "2026-11-30T13:35:27+00:00",
-   "source": "Nutrition Insight (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "004405fd",
-   "title": "Why it’s harder than ever to see a primary care doctor",
-   "link": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/",
-   "date": "2026-11-30T13:18:30+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
-   "topics": []
-  },
-  {
-   "id": "6817a81c",
-   "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-   "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
-   "date": "2026-11-30T13:05:02+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
-   "topics": []
-  },
-  {
-   "id": "11e9de5c",
-   "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
-   "link": "https://www.youtube.com/watch?v=MqVTEJSLqr0",
-   "date": "2026-11-30T13:00:34+00:00",
-   "source": "YouTube: Andrew Huberman (example channel)",
-   "category": "social",
-   "summary": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in...",
-   "topics": [
-    "recalls"
-   ]
-  },
-  {
-   "id": "1305c7ec",
-   "title": "Prebiotics vs. Probiotics: Which Is More Important for Gut Health?",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVc4RHRFd3FId296Ym9ZLUhHSzdMR0V2VFQ4dW9RZlVQTFBLeHZhT0xoZnI2Vmlua0dSMlFETVNyd1J3Wk9VdlpwUHp4X0R2cV9MVC1oZm1oejY0cHZGRnV0aHIwZzZ5Q2RiWWFOQm9TQS1rTkxrR0FVNDFmVEFQeQ?oc=5",
-   "date": "2026-11-30T13:00:00+00:00",
-   "source": "EatingWell (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics",
-    "prebiotics",
-    "gut-health"
-   ]
-  },
-  {
-   "id": "b086e279",
-   "title": "How subcutaneous delivery is reshaping biologic treatment",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGNfUlF0NmZoZmVXeTRHaXpkVUhlZGFINm55Y2NfY2RLUWFxNDY1c1VWRXVPWTJieEZYaXN5WlBDZGR0dkdKLTlvQkpGZWNpVFFZNktCbjhxMmxJNXgwN25ZaHk0a2ZEUm1McllMRVFydllGUnpPQTBPZk9JZWNFQTVpNkxkQXNfYmIwM1hEMXF0a1YzbEV4MA?oc=5",
-   "date": "2026-11-30T13:00:00+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "5aed3b99",
-   "title": "AI in life sciences: Why pilots stall and how to turn experiments into impact",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdms5VmVJczhlUnh2R1FVMVJRM3RxbHpsRWx5Z2tqUUw1M3ZPLTRjcHdwSExRZU9BcG1XOG15RnNfa0tOZGxGWGZPM0doZnFZclp4LXI2aWVoc0laMFI2OGc1ZXJaX0pDOV9yUzZubXN4UmZ5ajRFUGZ3RndaWEpMS0dQeG5tNDJtOWFQZW9TQTRMQUQxZExqMTFSaVZkLVRmSXFmd19fTQ?oc=5",
-   "date": "2026-11-30T13:00:00+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "dc88aa7c",
-   "title": "Building a More Resilient Biomanufacturing Supply Network",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTk2LW8wUmUyQUNxRVp4bUVRaTJmY2dicDJjdmgxVVdYUHl1S0tmbHZWTDlrcEdhLUlna09GWFNvN1NwQnJaMlVTYU5ZYzlPSTVucmU5X1JMb3drVWRZV0JIOHJvallYNDNWLUN1QVdWcXZNSG14b0VnUXJiMFc2NWJ4SnBVSkI1TEYwbUx6bXdtbmR4RkpzMU94MA?oc=5",
-   "date": "2026-11-30T13:00:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "14f8713c",
-   "title": "MHRA clears cholesterol combination therapy",
-   "link": "https://pharmatimes.com/news/mhra-clears-cholesterol-combination-therapy/",
-   "date": "2026-11-30T12:50:50+00:00",
-   "source": "PharmaTimes",
-   "category": "pharma",
-   "summary": "Single tablet option for difficult-to-control cholesterol",
-   "topics": [
-    "heart"
-   ]
-  },
-  {
-   "id": "083c8178",
-   "title": "Do Probiotics Cure Nail Fungus? A Consumer Health Review - View vPQch4hI2",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb2xXRVpoc1ByazdkYkNjd3NCM3c5LVZ0Y2JIWUdUNU8wb2NBWUxPYjY1OGR3X19xR0xXMEVEblphbF9FVHdlelE5WVJRYnhRZjlKLXFCTkNfbVh3YjR4VTNLb195T2thTzdET1VySTZwakhkc0dtckJCbkY4cGZMYUFCVHo0REYzMWdCdktJMjJGN09nUXhhSG5fMnJwbWE3OFVieHhObUFnSUlwWWpSbGxXaE5KMDMwdWZKNFhVM1ZpXzZUZVA4V09WT0FjR3FnNU9uck52d3pOUUtoRDRzNXN1blJ0RXlacld3?oc=5",
-   "date": "2026-11-30T12:50:16+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "c5280dc9",
-   "title": "Priority review for lung cancer combination",
-   "link": "https://pharmatimes.com/news/priority-review-for-lung-cancer-combination/",
-   "date": "2026-11-30T12:39:48+00:00",
-   "source": "PharmaTimes",
-   "category": "pharma",
-   "summary": "Regulators assess ORPATHYS and TAGRISSO combination",
-   "topics": []
-  },
-  {
-   "id": "4b977ff6",
-   "title": "GLP-1 disruption of consumer spending accelerating",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ2cHd2S1pRZVBlelRNWnJST1RDMnV4Mk9SczNUblJqZUxxMXZiSU9xTUJvM0ZZMXhVOS1jaEJ0WjEzODI5RmJHNldaNEVpZGxsVlNXZWU0RWRPTE5ZMTFhVngxTTVNVFFpOFhfV0hoZ19XcUwzdkNaRzJHSkUyVnhTc1pENmVOUTNrSE80eWpfV0NpRWV4ZndzcnIzdTA?oc=5",
-   "date": "2026-11-30T12:30:00+00:00",
-   "source": "Food Business News (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "glp1"
-   ]
-  },
-  {
-   "id": "9e2aee43",
-   "title": "The sleep and magnesium supplements that support my Run Club journey",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWxlMUdwOGRETkQyblBZbUlwRHFTUGVhV3l5MTRqOGEybTZLV0lzVTZGcmpZc0NCako5dG13Qms3eEpoOUQzQ0ZPdXlTLU9taGFnS0hKRkhrQnJ2RDliTmdaeTRiQjg2TDhQeHZvd3JMd3hIcF9uSHFWWWNRQXVncEpxMVIzSE5nUUMzOHFDTWUyR2RZZDZIV2hUWVNIRXVnaFVSbA?oc=5",
-   "date": "2026-11-30T12:29:56+00:00",
-   "source": "IMAGE Magazine (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "magnesium",
-    "sleep"
-   ]
-  },
-  {
-   "id": "72c27001",
-   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-   "date": "2026-11-30T12:20:00+00:00",
-   "source": "FDA recalls",
-   "category": "regulatory",
-   "summary": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of...",
-   "topics": [
-    "recalls"
-   ]
-  },
-  {
-   "id": "04c5bc3f",
-   "title": "Driving women’s health through community insights: The secret to success?",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/driving-innovation-through-community-insights-the-secret-to-success/",
-   "date": "2026-11-30T11:56:32+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Women’s health supplement brands are increasingly using their consumer base to inform product development and ensure new formulations appeal to their target demographic and address key need states.",
-   "topics": []
-  },
-  {
-   "id": "57dd666a",
-   "title": "Zen Nutrients Highlights PeptideVite for Adults Taking GLP-1 Medications",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDBUYkVPZjVBMEJnN2ExZFFXNzZLb3p5WVhRSGRtQUNDcmxVTi1XOVREcXhKZl9vdlhhOW16ZWVLTV82NnVDc0tHM3RjSGZtUUIteHVSVUIwVTg5VGZqVWNuN3dDLVlZRFFydjBHUzdQTE5ZdGlkcEFWb1B4MEVfV09Tcy1zdVd2bFFhWm81ZE5KRldCdlhkV2xZRURmeFJLWGtwa3AzUHhHcTd2V2VfZF9NcXFOd3ZaalB2d2E0MVBRdw?oc=5",
-   "date": "2026-11-30T11:19:04+00:00",
-   "source": "USA Today (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "glp1"
-   ]
-  },
-  {
-   "id": "1ddaecbc",
-   "title": "Putting machine learning to use in drug discovery: How to build a Virtual Assay",
-   "link": "https://www.pharmaceutical-technology.com/sponsored/putting-machine-learning-to-use-in-drug-discovery-how-to-build-a-virtual-assay/",
-   "date": "2026-11-30T11:17:27+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "A new whitepaper from Turbine explains exactly how Virtual Assays are built and trained from the ground truth upwards.",
-   "topics": []
-  },
-  {
-   "id": "46626b68",
-   "title": "Nestlé adds seventh HMO and second probiotic to NAN infant formula",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2djRDBjWXZnaVZQeDg2cy1majFwTjBRcXRKTGduQk40UDY1Q3FPZXIwQ0ZXS0hWbFJQaVBIWEc4MXNaaU5LVU1fYnVNRHU3UDd6QU1pTFVEcjNYSXZGbzdKSFNaVmlzajlDaW1lMkExWFNoTnZSZE5vX1UzNFBGRTlTNzBES21aS3BCRTBSQTVBc2t4dnc?oc=5",
-   "date": "2026-11-30T11:01:47+00:00",
-   "source": "Nutraceutical Business Review (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics",
-    "kids"
-   ]
-  },
-  {
-   "id": "f957ca5c",
-   "title": "Mushroom Magic, Minus the Trip: Inside Hifas da Terra’s New Range",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHBESzcxTk9LSzNVb1gyd01ZMFQyS3l3TkdxZktnTkdYeHpTRDRkbEpBQVdhWU9Sc09MTWxQX2EwLWtpaHBUbnpsbGkyZ2xGcUlaSEtySmpCWV81LTFzMVhDNVBWQkZmV21Tc2JVZFotV2lpQm5od0E1MEFLUnZ5SA?oc=5",
-   "date": "2026-11-30T10:54:13+00:00",
-   "source": "Sustain Health Magazine (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "174469ee",
-   "title": "Jennifer Aniston puts this anti-aging beauty collagen powder in her coffee — so I tried it",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkVpNFh3T3E0eUliZENBaHFZYjJpNjU0NHVWVVFORUd4dl8za3FkSEp1aHZxWHJnSVVmYl8tUjFvd2hPWFBOenJLT1cwSFI0T1hTZ1dCdko2cjdyQVVQWWJHek80UE9NOFBxcXZicHJzaTJRdkZGT0pjTjl5d29tbmpWLWVRZnc5anFCc2c3bkVJNnVlMWxqOFF1M1dPYTMzVFVzTlhkSG41Ty13?oc=5",
-   "date": "2026-11-30T10:45:23+00:00",
-   "source": "HELLO! (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "collagen",
-    "powders",
-    "longevity",
-    "skin-beauty"
-   ]
-  },
-  {
-   "id": "f6af156f",
-   "title": "Pfizer rebuked over COVID-19 vaccine ad after being ‘let down’ by publisher",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVC1sSFZ3c0pjZVZBcTIzUEFQMzhZNHJsdnhodkJoQWNGSVUwWkpqc2FFSlZvUTZlTjBfS1hET2U3c2o4OXprTWVlWm1GQnZCY2VOQi14Y2l0Y083aHhYTF90VDhLMjRvWHRubVdKQlJCbExDUjBFOEpPcWMxY2RsLWdCUms4cmVDdEE5LVRyMmNyZ2hBVjVNZUFVMDI2NjFaYVF2SGxfRl9aVGhMVkE?oc=5",
-   "date": "2026-11-30T10:41:41+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "2a7f9105",
-   "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNRVU1RGZoRVZ5SlJLVXRmT3JqSGlvTC1od3N2cXo1RVdWRmR5TzJxU2VPeUdwYjc0am9oay1VUXRsQjNqd00zSXcwYkVIUnJpS3dZbEhXV2lwYk11NjhKOWs2R293S0tXU2tNRkRncjJOdVY0VEZ6a29wdmJ5V0VEdy1GMVNZZ0VtSVE0Mlp2aDRTYnl5SzhXTVFBSEw3QWc?oc=5",
-   "date": "2026-11-30T10:30:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "23a1312b",
-   "title": "Across the Nutraverse: Haleon’s APAC investment, SIS & Nike, and CA labeling exemption",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/this-weeks-nutraverse-haleons-apac-rd-sis-nike-and-ca-labeling/",
-   "date": "2026-11-30T10:26:04+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Haleon is investing over US$80 million in research and innovation across Asia-Pacific, focusing on local health needs and leveraging partnerships in Singapore to develop regionally tailored products. Science in Sport and Nike have...",
-   "topics": [
-    "claims"
-   ]
-  },
-  {
-   "id": "4e8a593b",
-   "title": "Probiota 2027: Early Bird tickets closing soon",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/probiota-2027-early-bird-tickets-closing-soon/",
-   "date": "2026-11-30T10:25:30+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "The annual Probiota conference will return to Berlin from Feb. 9–11, 2027, with discounted early bird tickets available until next Wednesday (Dec. 9).",
-   "topics": []
-  },
-  {
-   "id": "8f0fa05a",
-   "title": "Wichtige Unternehmen auf dem Markt für GLP-1-Nahrungsergänzungsmittel : Nestlé Health Science, Abbott, Herbali",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTlVkVnlJN2ltdW9rdWdla09sb0pFT1Vqa2diZTBRUFBzSnZZLVkyWm9CcVdnNVJxMmhzTXBQd2syN241MXJ5SUlPa0R3aERJcFJqa0VmUzc5enlVcjVlaDRaYnRvbHpaRWRyWWEwVy01Y0lKZURWQWlFZ19BVWpxdDZRTXplQUFxcERaN2pQMnU5dWdsS3F5T3loSlVJUURoQkd0aWs2UW91ZGhkeUQtNUhGV0Z3VW5ydjkxSFMxaHM5TWJ6YkF3UjY5NW95d2tkX0ZISm9KWFQ?oc=5",
-   "date": "2026-11-30T10:24:13+00:00",
-   "source": "Presseportal fair-NEWS (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "glp1"
-   ]
-  },
-  {
-   "id": "7bdc7859",
-   "title": "November NPD launchpad: Energy, convenience and active nutrition",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/november-npd-launchpad-energy-and-gut-health-in-focus/",
-   "date": "2026-11-30T10:23:54+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "NPD launches in the past month highlight trends for physical and mental energy support, with convenience and gut health remaining key priorities.",
-   "topics": [
-    "gut-health"
-   ]
-  },
-  {
-   "id": "05b36387",
-   "title": "China’s NMPA clears InnoCare’s zurletrectinib for paediatric patients",
-   "link": "https://www.pharmaceutical-technology.com/news/chinas-nmpa-innocares-zurletrectinib-paediatric-patients/",
-   "date": "2026-11-30T10:17:14+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "The China NMPA has approved InnoCare Pharma’s next-generation TRK inhibitor, zurletrectinib, to treat paediatric patients aged two to 12 years with solid tumours harbouring NTRK gene fusions.",
-   "topics": [
-    "kids"
-   ]
-  },
-  {
-   "id": "16db6753",
-   "title": "EQT agrees to buy majority stake in Kelso Pharma from Apposite",
-   "link": "https://www.pharmaceutical-technology.com/news/eqt-to-buy-majority-stake-kelso-pharma-apposite/",
-   "date": "2026-11-30T09:57:13+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "EQT Healthcare Growth has signed a definitive agreement for the acquisition of a majority stake in Kelso Pharma from Apposite Capital.",
-   "topics": []
-  },
-  {
-   "id": "f92ee3a3",
-   "title": "8 big food ingredients for 2027",
-   "link": "https://www.foodnavigator.com/Article/2026/11/30/10-big-ingredients-for-2027/",
-   "date": "2026-11-30T09:43:10+00:00",
-   "source": "FoodNavigator",
-   "category": "news",
-   "summary": "Which food ingredients will be big in 2027? From beef tallow to creatine, we look ahead to the coming year and see what could flourish.",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "1ae3a512",
-   "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa01xUVAyVnl6bUpYVUVXMjZqRkVkT1J2Mk9fWHZGN0Vma2wxYzhwcWhKczNUSTg1c3g4UEwtYVNGTWlFcEs0RmFhYjBoalNnOGd6VWoycGo2SFJIMmNfME81MUJCbDVGUHVRbmxZQy1hbENEX3NLbWZlZ2VjT2VUckpYTXhQQ0hqb3drSS15a19tRTRla05NUG0xWTRkMENMVktBcGZqV3pZdjhBTzM0NDI0czdieGJf?oc=5",
-   "date": "2026-11-30T09:42:23+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "eb30c90f",
-   "title": "Thosai, grain-based staples linked to higher Bifidobacterium levels",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/thosai-grain-based-staples-linked-with-higher-bifidobacterium-levels/",
-   "date": "2026-11-30T09:36:16+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Thosai, a grain-based staple in Indian cuisine, is associated with higher levels of Bifidobacterium in the gut, according to a new study from Singapore.",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "b105c890",
-   "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
-   "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/",
-   "date": "2026-11-30T09:30:00+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?",
-   "topics": []
-  },
-  {
-   "id": "3a0d72be",
-   "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-   "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/",
-   "date": "2026-11-30T09:30:00+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
-   "topics": []
-  },
-  {
-   "id": "4b9eba8b",
-   "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-   "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/",
-   "date": "2026-11-30T09:30:00+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman.",
-   "topics": []
-  },
-  {
-   "id": "918c4822",
-   "title": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
-   "link": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/",
-   "date": "2026-11-30T09:30:00+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.",
-   "topics": []
-  },
-  {
-   "id": "8d090f5e",
-   "title": "College Students Buying In to Creatine Craze, Study Finds",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnVnRUlNZ29KQ1dDS250ckJtZmxONFpGODc0cklVLWdwQ1h2eDE1UFJfeTZ6UjRWNkdQbTlKaDRHQ3c1WjNqUnVNR3NLbmdlVHZqVk12ZlBuaW1ldXl0UVFUUFNNMTZtbkV3dWNwSUh0bEdEUjZ5UHdoVlp0UXVYRDNiMUdvS3ZHVlpSLWdGMno3ekVwMUFlWTNLZ09fSmw4VFU0R2NiWVc1R05Pd2c?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "source": "Inside Higher Ed (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "f92f18a5",
-   "title": "Creatine Supplement Market Size, Forecasts Report 2026-2035",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yOElKMEFzMlBuM0ZNZ3lGNlI5MWd6dE9rbDZfV1pkdzB1OFJ3UU1WMTRwZU9yb0FLODZRU2N6YjBaLVdTcERQaDlLNUx0RUNUSHU3bGlRc2JJVmZhZ3FBbmh4cThmWVB4UzhFaXRDZ2R5UzBBZFQyd0pqWQ?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "source": "Global Market Insights Inc. (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "747c6e05",
-   "title": "From Complex Pipelines to Commercial Manufacturing: A Data-Driven Approach to Technology Transfer and Scale-Up",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkd2QkVVUTZ0aUlVcDFTaVJ5bHZBX2N6czE0T2wyNGFtMEUybDBiOHI1dnB1ZUl4eWFSU1hZampTeWJycG1zSjFHUWhvWWZlUEtoNV96R3c2YnpoR2hmSThfVEpkZG52N2JFMkwtZ0pJWVliUVVrT2dBUjM3Y29uUXlnM3hoTWZJVHRZN2M4WnVKSDRfd21ZMHE4ZnBibTBCT1YxM0RteS1GblVLTlhIVDdCamZSZU1tcndwXzEtX2RCc0V1?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "2a35f4b2",
-   "title": "4 Best Probiotics for IBS, According to a Dietitian",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oazRCUE50c3FGNS1BcGpfN0Ewa2JUQXkyUzNneFpUM2owMkVkYlZBbVd6Nnp6Wjc2RENTa2FVbGh5cVUtRlFUTm95OXFJazRCVXVsNm5BY0RRdmphSWlGQzNHUG92NU5sMzc4Rw?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "source": "Healthline (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "84be5b0a",
-   "title": "Magnesium Taurate’s Benefits and Safety",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0tnZkFSUjRzOWRPdjY5SzZoSllsVzN0Zm8zSS1faTRtc1RhUGxNaWh0Rktud05mS0MwOGVyMDQ1ejkyTld1QlBOdDBpemo2V1ItdEZyNUFuYUlHS0dGVS15ZmZGS1M4WUo0Mkh6NlVESGNSRmZRbFpMcUlnbjBHTlRR?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "source": "Verywell Health (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "magnesium"
-   ]
-  },
-  {
-   "id": "12ef46b8",
-   "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUhZZExQV0hQeXlUSTJRRW1WLVQzV0VCLWEzcURORjR0N3p1OXFGNjhqUmtfY3dla1R5ekVOQ1c0dlNvMlFocEhma0FoREpIekpSZUhSb1loV2UxOTh3N1p3eDdNMlBORDhrSWU2MG4tcUFPM0VYRFVRYVdadF9PX3dsYm9IYTF4UlQwaEtTZ3Q3T1Raa19BbVdOYXRrUGF3TGpvbjJtYlp4WEg4bjdFdw?oc=5",
-   "date": "2026-11-30T07:33:43+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "555ab578",
-   "title": "Thriving in Big Pharma’s orbit at Scandinavia’s gateway",
-   "link": "https://www.pharmaceutical-technology.com/features/thriving-in-big-pharmas-orbit-at-scandinavias-gateway/",
-   "date": "2026-11-30T07:00:00+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "For many pharma executives in Gothenburg, AstraZeneca is far more than a rite of passage – it is the centre of a far-reaching sphere of influence.",
-   "topics": []
-  },
-  {
-   "id": "ec81ccfb",
-   "title": "Common supplement found better absorbed by body when taken as chewable",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFJOZXBiYVd1VmpEVHhzNDhMdTUxTWNHendoVURtYWQ5UXJaenFGUjN4SGNVUk5pbjJqakhCX0diR3FKOWxFalRmcU9FOXh0OE9yNEpBclNGYUlhRXNWaHdaRnpxYTBSaVFCSkFnN1EtMnBUaDZkbS1SN1d5dGpnZ2JYQ1dxUUlrUVBFUVd2ZGdSMmw0V3NkNmpEU3lkWXhJakstZFlQQnJka1V1QmxESFJOU0RlQ3M0WTg4UkRvRG5RTzZGMmNN?oc=5",
-   "date": "2026-11-30T06:53:00+00:00",
-   "source": "Yahoo Health (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "3a6cda35",
-   "title": "Respiratory Health Supplements Market Forecast to 2035: Growth Driven by Urban Pollution Defense and Preventive Health",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaHN4ZGNDTjZ6U3plUENNZE1QYzhWbjk3WTlpbVZWVEVCNjhmbU1VY3BrRDFUUnN3VGlpdGJMbklSek9mZ1U1eGxQNGRFT3c3RFdNb0JYTEFubk96ZW9PU2dtT0NoRktXVDVzS3E3T2xBUklIMGFTTVhnc1k4T0s5Uk8tQnpiVWdudGxiQ0xxQjRKVC1JbFQ1dUFGMEE5RGFpYWIzRHBLYUxTQW1Yd0N0Qm5ud1dvWFVXeFpZaWJ1SUZLSnRJbHZvMzY2RUE2YTRjOTJoUm9lRXpwQ0JyNkFWSw?oc=5",
-   "date": "2026-11-30T05:41:04+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "sa",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "cea322fe",
-   "title": "Can skin patches successfully deliver supplements?",
-   "link": "https://www.vitafoodsinsights.com/delivery-formats/can-skin-patches-successfully-deliver-supplements-",
-   "date": "2026-11-30T05:00:00+00:00",
-   "source": "Vitafoods Insights",
-   "category": "news",
-   "summary": "Skin patches are gaining traction in the supplement market – but while the format is praised for its convenience, not all ingredients are suitable for transdermal delivery.",
-   "topics": []
-  },
-  {
-   "id": "8ca8956c",
-   "title": "Good sleep, clear mind: Supporting rest and recovery for cognitive resilience [Video]",
-   "link": "https://www.vitafoodsinsights.com/sleep-health/good-sleep-clear-mind-supporting-rest-and-recovery-for-cognitive-resilience-video",
-   "date": "2026-11-30T05:00:00+00:00",
-   "source": "Vitafoods Insights",
-   "category": "news",
-   "summary": "This session from Vitafoods Europe 2026 explores the pivotal role of sleep in sustaining healthy brain function, drawing on nutrients and bioactives like magnesium and melatonin. Watch now to uncover strategies for supporting rest,...",
-   "topics": [
-    "magnesium",
-    "melatonin",
-    "sleep",
-    "cognitive"
-   ]
-  },
-  {
-   "id": "9e6a41a5",
-   "title": "Best Weight Loss Supplements for Men: What the Evidence Actually Supports",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ2xJMk5mUWgwUXh1M0t6VjFNeVh5SUt4WVdselhod1RvUmJvWVpHNjRYTjBfYWItTHpJZzA3LUNHb1hXYTI0cXNCalFDZFplcEtESFQyQWJPcVI5dHZUNGFxMmFEdHNmNWl5SjllY0VWakFKVVBaS1FWbjBQSWtMcHRHS0F5ODlBeXZ5SzJBODluMVdYQTFiVENQbU1ROWlFOW1aWG5iVE9nMXpYQmNzbkxfV0trT3M3SXM2NldseHJzdlQ5SlQ4SU84LW4xcV9XMXA1c1lpRldDSm9QdjFZcVMzdHp2SGhpWTVldklYbEY3UQ?oc=5",
-   "date": "2026-11-30T04:32:33+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "weight"
-   ]
-  },
-  {
-   "id": "2a98f6ac",
-   "title": "K3T0 Keto Gummies: A Balanced Look at Their Role in Ketogenic Support",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLWczbDlhUWRLRzUzR2ZycXFXRjhEdUVvNDc4eEFwR0NEaWRiZ0trS0JjZEJ4Q2Q2UjA5UWlETUltNTVuVzN5Nlk4eC1iZjVFR1hFT1JUejJKNTBEZkE0T0NMWEo0YS1yQXVmeUlGTmdqVWxyckZuZXUtb18tb2xTV295MWp6SGpCdUh5R2czS2wweEZhdFUtZFNscHJxTkQ1bkRfZFdoNG9pd0FpTkhqVVQ1aHpCYXF1SmxLd09faDhfNUVBb2hvOHBCLV9FMXhLeWwzODRsT3JkTVM1ejRJYXVJMHdQUUJQLWxFR1pMUTJ0dw?oc=5",
-   "date": "2026-11-30T04:25:28+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "gummies"
-   ]
-  },
-  {
-   "id": "ad01f700",
-   "title": "Haleon, HealthKart reportedly in acquisition talks - reports",
-   "link": "https://www.nutraingredients.com/Article/2026/11/30/haleon-healthkart-reportedly-in-acquisition-talks-reports/",
-   "date": "2026-11-30T04:11:29+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "GSK-consumer healthcare spinoff Haleon is reportedly in acquisition talks with Indian retailer and nutraceutical brand HealthKart, according to local Indian media reports.",
-   "topics": [
-    "m-and-a"
-   ]
-  },
-  {
-   "id": "1993029b",
-   "title": "The Global Cold and Flu Supplements Market Is Projected to Grow at a 12.5% CAGR Over the Forecast Period",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUpUNUVnODQ4R2ZFSFg2b1JsRTZ4SGtOekxHd05SdklpQzl2SlpwczJBVUNsOVhUQWp0YUVTTzBrZFNUSVFnSkZYZDY4WmYyRzlidGhSWncwSnFpSUFkSHRVa1cyREVnY1hSU0oyVFR6N25QMDlJd01rcklhbjFvQ3lYZmZKV25WQmRheWJwZm11NjZvQWRhbkZTUGFEcEV5RThCdVpoSjBuTThtWFptTUE1b0ptZ3o4YXhPdjZIMUJGeWE1a0g5MU9WX1Z5bHV0bTQ5dktpcm51WTRQS1E?oc=5",
-   "date": "2026-11-30T00:45:00+00:00",
-   "source": "EIN News (via Google News)",
-   "category": "sa",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "bbc20681",
-   "title": "Warrior Creatine Review UK 2027: Is It Worth Buying?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RRkcxV01CZWdvdXNlRGhrTHBjaHU3Xy1MYVh1N283THFuSDljX2h0RFJxMWRQV1hUY0NyWnhod0N6LS1hcGZzOEJ2R1NYRk1JbWRXc0gxVmVHY3ZQbk5MRFE0Vm5GTTNLbnc?oc=5",
-   "date": "2026-11-30T00:00:00+00:00",
-   "source": "balancejournal.co (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "dd23b83c",
-   "title": "Blood Sugar in 500s: What It Means, How to Lower It, and What Supplements Actually Support",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaV9iWURkRlVCMVFmRngxUW9UdXlZazRnVFN2MTlXRVVrWVNBczJycFFGWTVJNHZPcUN6eV94eVpsSS0xVGUxNGVxcTBRTlJpSGVGaW5semM1ek9UN1NRUHdJOUVaRktNdldEZi1XYVhra2dxRGVIY1NZZGNGbXdicjNmTXp3ZGp6dmZUclNfZ1hocExnaDRjUjNLU1lXREdkNWlEN01jdWRmd0RTYjM3TkwyTjJ1RUh1TVhIeV9LN1NXcXNSQ25Rd1dJdG9vS0FJQ1FNdUlaX3N2OFJoUmp4XzBTbTdaUnM?oc=5",
-   "date": "2026-11-29T23:49:22+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "metabolic"
-   ]
-  },
-  {
-   "id": "827508b8",
-   "title": "6 Gut Health Brands Worth Packing for Your Winter Getaway",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGpnSkduRFhSdm1wSlM5NWFFaHVhMTl4X20zMWdNUl9uTWNCcmhHdWw0NlJVcHk5Zk1NU1N3dm5KTlR4c2dvMzE0YUE5OGJXcFRRdVpVWjBHaURRaFVqQldXVEpwV19OR1RuZHE0QkdYQTQ2dVNLYi0yNWxZRXE5Z2wzRG5tM2h6WUVaTVBTTGg5aW53em1KNXlQb1VBWURDWXlQZW1ZbTYwZFJrS0xoZU1GeFlBY0NvdzBj?oc=5",
-   "date": "2026-11-29T23:13:36+00:00",
-   "source": "RESIDENT™ | A Luxury Lifestyle Magazine (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "gut-health"
-   ]
-  },
-  {
-   "id": "6e9fbcbb",
-   "title": "The 5 Best Magnesium-Rich Foods to Eat Before Bed, According to Nutrition Experts",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ24xMWNEdGF0TndzOGh6SEY4UDc4VHhJQ1ZZQWcwUE0wT19lMTMxMWFaRDNTR2x5aEFlS0ljTFFiaFRwMEZKQ3k2M2lTd2NYZG9wV1NDTDJ3ci1jZGw2RjduTkN5d2R6UmZkUHNFREk2MTc2MDJyVnJnVUZWQ21aa2ZDRkl5UQ?oc=5",
-   "date": "2026-11-29T22:45:00+00:00",
-   "source": "Real Simple (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "magnesium"
-   ]
-  },
-  {
-   "id": "46017f8d",
-   "title": "Pro Collagen Ingredient Market To 2035: Premium Peptides and Clinical Claims Drive Forward Growth - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFdmZER2YnBTUGcxdXNPaHR6NC0wRWZXd3FjVzRxbXZfYWhHZzFVOEg1dXVORzhrTUx6cDlBZEd4dVlEY1p3VXBPWDZSNzBaNTl4ZmZocjRnVVpIZGd0QlAyWFVwdlNHbDVrR3RtV0puT0ZlMXc0eWxqUjZXS1RoSUdIWWFPNldRT3VFbnZ4X245SkgxaDJtRGVSMkoxUDRWXzFYSGh0RFgyX3BLblIxT2hMMXFENXkxbVhkUGNWUlNuU1g2QTVIMVVNbDdmMnB1LTJBUWo5aE9tOVdfa0kxaDRrQWZWNkF5MmJsR3FXaTB1Zk5i?oc=5",
-   "date": "2026-11-29T20:26:06+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "collagen"
-   ]
-  },
-  {
-   "id": "e1bf2852",
-   "title": "Soft-Gel Capsule Shell Gelatin Market Forecast to 2035, Driven by High-Potency Drug Delivery Demand",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFNuaHNNZ1E5RDlqX3NjUjBYbWM2Ri11R1VXSFAtNWxkUlVsZEhnU1dQYjVSVERZZFVRTG1hUFA5bFdVcElyeGxOMzhHOWUyMUlEekc5ZkIwb3hOc01rWW9ockNJZk5MTVNXejNiaEtUTkllZWhYVFE3S0pzV0RrMEtpMktuMmpHVFNadV83aFNKMVc1Q240OEFZb0VzS0w2aURGcGE5NXFaaWVEN0JyTkg2QUFiZkNGZWRhOEotWjY0RmM0R09Z?oc=5",
-   "date": "2026-11-29T19:21:05+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "c21f4ab3",
-   "title": "Keto and Metabolic Fuel: The Men's Supplement Journey - View e0BhBNEuv",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEVGa3dXX29LUmdJZE42cUpENDJieFN6ZzdfWGJVQjYxaXBlR2VMTUZqUnVlMVJYTDFfam9hWHJWdXQtc290cWZMOG1GWnFvVndFRDlQX3F4a1oxWkI1VGpiXzJWM0xVTWxuVVpTdGV2dWJDZnhsTnExbTloT2lFUGlyM0hMeElMREF6ZGwyaUhjdEhTWk00bHVibWtob1NlelI2ajF5YVo3T1NQcmdfOHRhUW5ISVJhaV80TW9YUWtXOGFOOTViUURFYWhtWERrUTdMR0VWWUozMDh1Wk9lYXYzT1BIZE15clRnMA?oc=5",
-   "date": "2026-11-29T18:38:33+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "metabolic"
-   ]
-  },
-  {
-   "id": "14038ab5",
-   "title": "UK watchdog bans Organised Nutrition ad that said it helped cure IBS",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkIyU01taHVTa3hFV3gwRHd6WHNMUVNxcUFLMUlZRGtvOWUzdmVGVDAxdFlHVzhYTjB6SHhYVDJXVUJFWnZVZzZ0T2tnS3BPLVJZcHRfZEJuaGRDMkpsRG1wRVlfSjdPYnUwY1dfRFVYVVdsc0pRSWo5c2RtdE45QWxfU1hZVzFPM3JsdVNROA?oc=5",
-   "date": "2026-11-29T17:20:45+00:00",
-   "source": "PPC Land (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "a76c97a3",
-   "title": "Keto ACV Gummies: The Truth About This Viral Weight Loss Trend",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU1lDSm14TlI5Y1dNamhLS3ZCeFJJYmhJZFlsQUZtdTVHNFF6bjF0eHVzRWlaZzQ1SExkOWlKNGk1UWFWVnBwSmZqM0hEN1dCTEZONmpseTFHLTVoN180U3VwUnkwLWpxMVFER0JDU2MwT0gzSW80cjJGODMzSnFvOFBsNFZrS2h6dWJkOHhtNk5ZdWczSllDZFVmd29Ya2hIUV9PbFFnMnpVYkRYS0s5TUQzNHB2azRyZGtoZVQ2NnlSRUo5a2ZvcDlyMWVnclNxX19rVWp0VDl4U0Q5UERNa2FueXphT25DeW8xWjdjY1kxdw?oc=5",
-   "date": "2026-11-29T15:38:21+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "gummies",
-    "weight"
-   ]
-  },
-  {
-   "id": "7ea7589a",
-   "title": "Popular collagen supplement combines five types of protein with vitamins to support skin, hair, and joint health",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlIa1VlajZTdDZFT2lPYUFSOWlFalN0Z2R6MzFvVXJRUUtUSG5KNU9UVE9Pd3ZVV0VXQWxRbUFodnZUWDdaYmtoRXVDdHdDOGEwR3M2SkhwMnlhM3N0LW9hNlphaEQtaDA2RXFFUE5MR05KR19SVGEtcmppNkxGNzJuX1pWQUZqVmR3VXFGQkRiS3htdTlpdlFrVmRtUWZ3MmlqSHJERzRTVzdMUER0S3llMnJ3b3FEakJ4eFM4TmFFWkhGUmdSNXQzNUV6cmVJM3BKbmdqdk5HR2ZXSVhuVjlDanhxSGJQ?oc=5",
-   "date": "2026-11-29T15:30:15+00:00",
-   "source": "The Cool Down (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "collagen",
-    "joints"
-   ]
-  },
-  {
-   "id": "f6f44a45",
-   "title": "Women’s nutrition after 35: Nutritionist shares 5 common eating mistakes, from fasting for too long to relying too heavily on fruit juice | Health",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQY1BPcXBSTzc0Zzk1QXZ3VWNOSVlxOTBWa3NCR2N3QmZQNmZBWVRqeE1RYi15NHN6dXdPTFZTR0Q5ZUpSR08xOW1Bbmk0eUp1VExhQ1dRTkUwa3lRQkJFYmpicW4tVHBhbnB0WE5kcjk5S21wNHc0Vm1LZk5iYk1WOFc2VDZHWktMMnBXWjlQajlSZERQdlQ4NzdOX25RMUdYb3dLaE42cXFqTm8yTGNhTzU2dGF4ZV9ZZ0p0UzdJRXBWb0l5WWlQalozUU5iRnJQWHN0N1VqYmpTOFlxTUF4WUltUk1xMENPSGZHYjh5MzIyNGZtYWs2RGpuU2J0R0pfTGtXT1owRERkQlItMXJmZHFrRXBnSUFvTmxWYXJGT2JOakdmQjA0YTdLNNIBsAJBVV95cUxOM0FNVHNpdEdEcXJTc2dGUGFJb0Z2cThvRzJibmFmOHFpbE1HNWFyRl96NWRIbS12MlNoQ0tuREt1MlhhRGJlQ2N3RGJ4ekw3dF9qWTVnc3c0OXpYcmdZVjQtZGNCWVk3NFFBS2Y1Z3RGajdpMExSRldEQWpYcGhSRkNxMVlmWnJMNElmeldxazdyMmplU2RUb1IwZnRDamJNWlJ6Z2RQTHJKUXBIU29waEVWX3MxWWNYcEtWb0MtZU0xa3JYMW82YnhHMmVycGdCY1ZvMkNsQWpCSC01Y2FleEZZelBqTEhwNFZaekhKYmY3elNwNHhjaXotZXExRTFSald1ODdpU3hPTWpTRk5zOTZwUUdYc3ZJckJaajhseTA0VXdqVW9Nb0l2OUc5bUg4?oc=5",
-   "date": "2026-11-29T13:34:55+00:00",
-   "source": "Hindustan Times (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "5e76298d",
-   "title": "Save big on your wellness routine with these 7 Cyber Week supplement deals",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZUNCb3kxRmI3MVFvRTdDdWtQXzZMeEFXZ2pFenZUeTFlbmc3VFhKbVoyMDhmdll6OUVEV09qWmVsWVpFVTgyY0g4LVVIRWVOWGdyS1JpbTRTRHB2NFVEcDJ3RW03LThkb29rb1g2SEwyU0IycVpvbVE5OHFiUHF1V2RrY24yUTRFb1N6N0FPc3VpcXExOG9TMU44X1dtQnk5RHRoQlpiOTBTc2dtOXBaX3c5cUM5enVNNlRpMlZuOFI?oc=5",
-   "date": "2026-11-29T12:34:32+00:00",
-   "source": "USA Today (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "cc78dd75",
-   "title": "Could The Vegetables You're Ignoring Be The Key To A Healthier Gut?",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEFNdGg1Q05HbXpkTHMwQkxhTG56eXh6azZCOUhVdmc5VXF1dExLWUkxa1NEcTIzRm1hNlFiTEhQdmU3clFVMER3TTNHbTdiWl9Ld3JZOXZWeS1TQkFTd0FGbm80T01ud0wxZkdNNzd3TzVIZ1VlRm1wVXBzNG0xeGxBSnhWSENXUlk4dWFlQkhSd1FRbi12TzdVWnpRaTBEUUhOSWMwek50UU5RQ2JqN2FIRVA0YzFHdUE?oc=5",
-   "date": "2026-11-29T11:38:00+00:00",
-   "source": "Yahoo Health (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "2537c6d0",
-   "title": "Thinking about creatine supplements? Try these foods first, says nutritionist",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldYZWwtTmRHeXhRenpKX205Vi1pZXRGdkdmOGNLeDc5bVZ2MW4zQktvSmY3enVDcGM3SGtSZ0Y1a1d4ZklNcUNCT2Iyd3o1RmV5TFBEcjg1cGFCYzNPRlVENFpmLUZaZUwySFlSOHB3SlE3VmNUSF9HZ0pSbmlzR1Z2QXNHRFBfVlF3cVFta2MwcFRkRlQ2UXhB?oc=5",
-   "date": "2026-11-29T08:22:00+00:00",
-   "source": "Men's Fitness (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "342b4a4c",
-   "title": "The Best B12 Supplements, According to Dietitians",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1dUM4Zkt4QTl6Q1VlUVMzR2VZazBTVXNVd2dBMGgxZ2JfMTVIelBSNHVoUzNDRjR0Y0dyX2lFX3Y2WnNiSkpsbzNVWTdMQ2xEcngzemRhUFZKVnZvQVo3VkNn?oc=5",
-   "date": "2026-11-29T08:00:00+00:00",
-   "source": "Healthline (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "3001270b",
-   "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlBicnRsU2dPVU9XMVQ1V05BanRTNVZzRnZaRldRTTRMd2d1aVhobDZURVBZdV95MTRCR2VLTS0tbVlqQ2ZwcHpUSnVPS2dWdU92U2hENkFQZWxkMjkxcklCNEM4S3B6dElsbld3SjFCX0Z1R3BMSmo4aUszZlFidWFId19uX2xYRWxhaDBXa0pabVN3U0M4dXcxdW8yR2VLSzNfSy1heHp2UnRJUTVlM1JSM0lnZnpyOU1qTFJrNlV0Rm8?oc=5",
-   "date": "2026-11-29T06:00:00+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "47670e4f",
-   "title": "Personalized Testing Supplements Market To 2035: Preventive Health Demand Drives Growth - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMS02LXd3bWRzTFc0LTY3cTNtM092eFUwQ2pXUFMyX2hLazVvWENxbGdQNmxpd1VlSkQxMmZWZF9aajh3NTJPZTliYUJqd2RDbXlnVTliQmlNMGo2TjNxbXY4ekpaOEluaDMxTWVMa05STVA4VkpCaDhwSDlkd3pmVVJJWHJZaURkU1FLVWxxdXpLcUFoOGRPdXU1anUyNkZjaEpFNDVwY2g1RFFvVUZQVTUzZkJhdmRGNll2bE9B?oc=5",
-   "date": "2026-11-29T05:16:05+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "sa",
-   "summary": "",
-   "topics": [
-    "personalised"
-   ]
-  },
-  {
-   "id": "57d356e3",
-   "title": "Pendulum blood sugar support through targeted probiotics",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVUdjU1JOQVpSTmNmdWlGaVotUklDX19tVkt0UmI4ZU1MTl9tZkpfTm1zRHFTWGtmZVFWdXBvY3pXQlBRQ1lKLXJwNUl2LTB6c3hoajhqcHJMcGNpYUI4OE9uaHBRRHNZdklBWDA4WUZ2a1NZNUdZbFpad285R1E5djJYUDRSZzVhZTYzcXlqcDBKVWdoczJwMFRkLUpPbm1sRXJPNVY0bHVrYjdjOEdxR3VoQk9CZWxsQWhaWHlBVFN3VkZCWEtEWGFacEdOUUNyT2tiU2gwYVdhZDluelQyMVRMUW1JTkU?oc=5",
-   "date": "2026-11-29T04:45:12+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics",
-    "metabolic"
-   ]
-  },
-  {
-   "id": "ef13b44f",
-   "title": "8 Best Protein Powders With Probiotics of 2026 (Whey + Plant)",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMHRZb1BDMnBhWWI1clpCbXNJazdNRm1NWldCWW0yZVB3ME9rTG03aWI2NDdNRVJibTJCM3BmTURrR1hwTW85SlBTY3NDWGFqVnpKakoxRGhQVUlrME1MRVhFNllGSEY5NUVSeXVB?oc=5",
-   "date": "2026-11-29T04:37:46+00:00",
-   "source": "Fitness Volt (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics",
-    "protein",
-    "powders"
-   ]
-  },
-  {
-   "id": "8bf70942",
-   "title": "Best Keto Gummies in 2026: A Realistic Guide for Long-Term Metabolic Support",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSGZxcGNJNGd2UTJtaXFVOFZKd2FpWi1tLXJvSGY0ZmNxWFo0dldpTGxieERSREo2dE91YldNc1MwV3F6NThZMUd4SzgxSlBaOXI0RXRUdzFJMXFFSVVISUlPV19DQm9OVlV6YmIyNXN1M2VrN1F3c2hBRkRBNWRDSlRqekZqZEpIYWV1RlZHY1N4YkdXLXU4ODBic1lHMzBWYVJDZV9Jdkc1MXRjZWwyajFxLWJ1eXZHbFRVdXI5bEZNRGNjck5EN1RMS015NjBIN2RtMFBQMGpaSGdXSGJrUWp0SUxnd1lfOUtWeTd5cG5uZw?oc=5",
-   "date": "2026-11-29T00:19:13+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "gummies",
-    "metabolic"
-   ]
-  },
-  {
-   "id": "9eca1718",
-   "title": "Patients consider magnesium a 'miracle cure' for insomnia; Doctor issues urgent warning.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUhmS0lRbEtfa3FBRzFZYUlNUFZDZlBkREdFOXo4UFRkc1pDQmp5NzAzR1BRLThQbWU3Rk9BNlFzRVl3Q241RTRXYktKVmlFNTJzdDVvd0ZjUk1jOFY0UUlBVTh1VXNyV203dkF1aHV0RmNrVEx4MWhaSjhNVE5jYlZfWk4zOHlxWmFJNlFQenZyNU8yTS1z?oc=5",
-   "date": "2026-11-29T00:04:34+00:00",
-   "source": "Vietnam.vn (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "magnesium",
-    "sleep"
-   ]
-  },
-  {
-   "id": "b4b5316a",
-   "title": "Can Amare Supplements Bring Down Blood Sugar",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMkpDcm1abTVEekMxcllncUgyNmg2T05JODVHU0NMa2pjaDY0MFVyWXF4RGhacU1VdG5BcXhwQ1hGVlFHOG1tdVY4NExZNGhGbFNJZjlTamFFSmxYOWJlZEhZUXJiaGdqMzlsN1Bwdms1cTBhWDRpN2l1R2ctSGgtSnQ5U1JVMGhhTkh6YW9sQnljQUhsWHM3azBULVJhQnRxS3dpZEZRRnd1WklZR1E5VEVzRlNDaXhETWItYUpVb1ZOSHdZRlRFOUJ4eWYxZnRuRXRrSExkS1BVN3pqTEprczhyZHJnZ0U?oc=5",
-   "date": "2026-11-28T23:50:23+00:00",
-   "source": "Comité Asesor de Vacunas de la AEP (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "metabolic"
-   ]
-  },
-  {
-   "id": "e1497a54",
-   "title": "Fiber Supplement Market Forecast to 2035: Demand to Accelerate on Gut Microbiome and Blood Sugar Management Trends",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMG9MS3VyN2hEQlBUUTZkT0VCZTJVZVZSMm9EeDNoUGkxN0RUcEoyUmJIUWhiRG1Ib241YURqMGN1VVFVYXhBRGVNbkZfZ2s2NUp0NWZlMUg5eVhyRVBRSWlGSVJSUGREazM5TXoxbnZ4cUY4czBQWWdZb01GY2ZFdnpuTHljSVI0WXJMM0ZKcFZjbF9ldjNpVkFhUXlFZVpVaWtXR0VaaDlIZksxbFBMaFpSN253UEgwNExkUGQzNkh2VFNmRy1fUVlQeUo2ZEFLa2hVQWJ4QkROWFU?oc=5",
-   "date": "2026-11-28T22:21:04+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "sa",
-   "summary": "",
-   "topics": [
-    "gut-health",
-    "metabolic"
-   ]
-  },
-  {
-   "id": "16433ac3",
-   "title": "Medical product recalled in South Africa over potential plastic contamination",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0ozWG43OFE4cmxVek5VMHRMTTJCOXF5THV3QXRFMWZMWGhvRVBwSnlWSHBSQmRNeU9LT2NMMVJVTTVvZENvcUQ0M0c2cndweWlGYnoyZkRjb21FdnI1ZUpsbUVLRVpET0JlVUJiVHBKWjk4SHRzYVZqNHN4ZC1oT2hUMXRXRmJ5WmQ4X3QzdHlQeDdieXZSZFRkVQ?oc=5",
-   "date": "2026-11-28T20:03:41+00:00",
-   "source": "Newcastillian News (via Google News)",
-   "category": "regulatory",
-   "summary": "",
-   "topics": [
-    "recalls"
-   ]
-  },
-  {
-   "id": "89b4453f",
-   "title": "Jeff Nippard Busts 12 Creatine Myths in 60 Seconds (The Timing One Surprised Even Experienced Lifters)",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWlWUFpBZkRRTmxyVDJQU2xnUnN1STFBaGk5UjlMSXdBVl96NDRJd3JqOHJ2RnBWdGVqTk96SzRvMUNGSl8wb3lqVGpKeGducVo0N2hoNmlLbmJROWp3Yi1od2xKNVR0T3FTRFZzcERYa2cwZlZGX1BvMldMalNtZlZB?oc=5",
-   "date": "2026-11-28T19:55:39+00:00",
-   "source": "BoxLife Magazine (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "5266d60e",
-   "title": "Apple Seed Oil Market To 2035: Upcycled Cosmetic Demand Drives Growth - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnFuTTFGajQ4U0RrdTNlSm5YVHBpTzV1NDQ4ZU9TVi1fNzExelRqYWppZWY3dW5CcmtMa1EzT1BYektSeENRZ2ktS29MS1IzSUpxQi1hZVlMUUZxOU5ENTdHdWFBbml4YWhuTGYxSHJMWjZWUU1IYWYwemF2RHV3SE1kRFd0b1BBSHlqdXl1bVNIWFZKVUtKZUxTSFRpYmxPV0lmYTFLaDh1d28?oc=5",
-   "date": "2026-11-28T18:26:04+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "34ed3250",
-   "title": "Fulvic acid, magnesium, lion’s mane: A dietitian’s word of caution to a supplement devotee",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2xDeUFGM2hiWnRsRGFET2MxNWJ5Sm5qRENXUFpRTG4tQVhhZVNyN0Q1ODF2d0hwNExsUVl6QlIzenJDUFNNR01kUi1aZXZHT0plY3VWRnB3dkpIQm1lQkQ4SWtzQTFZSVEzVkJDNVVBbVVMZ3JtNExEdkVoYllfckJDRnNoYWNzZ016bXVaVFJuTFZUVHpOQ0F3MjZEN0dJcDFXdlB5OTIybE5WOVc1MHM3bnd0ZWVQb0I2TjQ5VTlzcnZZT1lSZUp5aW5HV3plRjNhTm5OTjFjdTZqZng5RDlEdUJmZlhNOEI0Q3JSUFF1VXM?oc=5",
-   "date": "2026-11-28T18:00:00+00:00",
-   "source": "SMH.com.au (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "magnesium"
-   ]
   }
  ],
- "itemCount": 2360,
+ "itemCount": 2437,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4591,7 +4601,7 @@
    "category": "news",
    "ok": true,
    "items": 20,
-   "new": 9
+   "new": 6
   },
   {
    "name": "FoodNavigator",
@@ -4599,7 +4609,7 @@
    "category": "news",
    "ok": true,
    "items": 20,
-   "new": 4
+   "new": 1
   },
   {
    "name": "Nutritional Outlook",
@@ -4607,7 +4617,7 @@
    "category": "news",
    "ok": true,
    "items": 30,
-   "new": 13
+   "new": 3
   },
   {
    "name": "SupplySide Supplement Journal",
@@ -4615,7 +4625,7 @@
    "category": "news",
    "ok": true,
    "items": 50,
-   "new": 0
+   "new": 2
   },
   {
    "name": "Vitafoods Insights",
@@ -4630,16 +4640,16 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 23,
-   "new": 8
+   "items": 16,
+   "new": 3
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 75,
-   "new": 9
+   "items": 77,
+   "new": 8
   },
   {
    "name": "Google News: gut health",
@@ -4654,23 +4664,23 @@
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 52,
-   "new": 7
+   "items": 100,
+   "new": 6
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 30,
-   "new": 4
+   "items": 60,
+   "new": 11
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 76,
+   "items": 82,
    "new": 6
   },
   {
@@ -4678,8 +4688,8 @@
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 65,
-   "new": 9
+   "items": 26,
+   "new": 3
   },
   {
    "name": "BioPharma Dive",
@@ -4695,7 +4705,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 3
+   "new": 1
   },
   {
    "name": "STAT",
@@ -4703,7 +4713,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 18
+   "new": 10
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4711,7 +4721,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 7
+   "new": 4
   },
   {
    "name": "Google News: Fierce Pharma / Fierce Biotech",
@@ -4719,7 +4729,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 22
+   "new": 14
   },
   {
    "name": "FDA press releases",
@@ -4735,23 +4745,23 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 12,
-   "new": 0
+   "items": 14,
+   "new": 2
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 56,
-   "new": 16
+   "items": 32,
+   "new": 7
   },
   {
    "name": "Health-e News",
@@ -4775,7 +4785,7 @@
    "category": "sa",
    "ok": true,
    "items": 10,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Food Business Africa",
@@ -4783,7 +4793,7 @@
    "category": "sa",
    "ok": true,
    "items": 10,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Reddit r/Supplements",
@@ -4818,7 +4828,7 @@
    "category": "social",
    "ok": true,
    "items": 15,
-   "new": 0
+   "new": 1
   }
  ],
  "summary": null
