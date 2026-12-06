@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T23:14:25.723599Z",
+ "generatedAt": "2026-12-06T03:56:58.555706Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -86,7 +86,6 @@
    ],
    "spark": [
     0,
-    0,
     1,
     0,
     1,
@@ -98,6 +97,7 @@
     0,
     5,
     1,
+    0,
     0
    ],
    "examples": [
@@ -123,13 +123,13 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 57,
+   "score": 58,
    "direction": "up",
-   "growth": 1.7,
+   "growth": 1.75,
    "recent": 6,
-   "baseline": 28,
-   "mentions": 34,
-   "sources": 11,
+   "baseline": 27,
+   "mentions": 33,
+   "sources": 10,
    "recentSources": 3,
    "categories": [
     "news",
@@ -137,7 +137,6 @@
     "sa"
    ],
    "spark": [
-    0,
     2,
     1,
     2,
@@ -150,6 +149,7 @@
     0,
     2,
     4,
+    0,
     0
    ],
    "examples": [
@@ -197,10 +197,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -239,7 +239,6 @@
    ],
    "spark": [
     0,
-    0,
     1,
     0,
     0,
@@ -250,6 +249,7 @@
     0,
     0,
     3,
+    0,
     0,
     0
    ],
@@ -296,12 +296,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -338,7 +338,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -348,6 +347,7 @@
     0,
     2,
     2,
+    0,
     0
    ],
    "examples": [
@@ -369,67 +369,16 @@
    ]
   },
   {
-   "id": "weight",
-   "label": "Weight management",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 45,
-   "direction": "flat",
-   "growth": 1.12,
-   "recent": 7,
-   "baseline": 55,
-   "mentions": 62,
-   "sources": 25,
-   "recentSources": 7,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    1,
-    9,
-    6,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    3,
-    6,
-    0,
-    1
-   ],
-   "examples": [
-    {
-     "title": "UAB doctor says ‘natural GLP-1’ supplements differ from prescription weight loss drugs",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVRMOUpsYkFPT2psU0xZNUp0OVFlWE1xVnhPY1RwWGZzNzFIZVZvUmlLcEF1QWtGbnhSbFoyNm11VFpXV05LVHhHVnFidU1INU5nWjIwcjRnRTlWYnF0OGh3XzUzeVRXQWRwUEFJaHNEcUJvelJTS0t0Y2tleDVZSUlaVXg0UVRUOG1SWHgyQllUNTRCbVdmQU40T1BtQVlvU2I3OGZXdWpBLVBzcXVBMktn0gHGAUFVX3lxTFBQWENqSFRwT0dkdk9rWEdHRDJvM0xueWdLQk4tZFZjbUFLS241aXpneU5yTnhjS19pTWRtRHAtZmRSalNmWjFzb0pmejZVRHZXRlJ6QUlSTzgwaGZfeFJJOEZEeVIwY0Z3b0w1bzZRUGZiM1ZMV2FrVWZfb3JRcGdvQnU1dHZlaGlycUtDTG8zNW45bFluTDB5b1dWRldWaGhXZ2N0YlBQbUNzQzRPdkJvcGlkMnh3dWMtSUxqYnBIYmhQbFRBZw?oc=5",
-     "source": "WBRC 6 News (via Google News)"
-    },
-    {
-     "title": "OTC FDA Approved Weight Loss: What Actually Makes a Difference",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeU5iR3JVUHdaVUlwVHRZaHA5X1paZEhjaEZyeFlFVnBaeWlFX240Q3Exc0RDekd5OFZ1aFdFb1o2V29JTldmbmcyczZ6dUIxNWlFdVRpVzhRamJoVWQyclNjNmpOajFucGVrOVo3bkN3ZWp3QnRYRjQ0NEJfTHg4NWU4SXhLMzJKWWlzNm9pOENNT2xwTzU4?oc=5",
-     "source": "NTNU (via Google News)"
-    },
-    {
-     "title": "Arrowhead details updated data for RNAi obesity drug",
-     "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-     "source": "BioPharma Dive"
-    }
-   ]
-  },
-  {
    "id": "sports",
    "label": "Sports nutrition",
    "group": "Health area",
    "kind": "topic",
-   "score": 44,
+   "score": 45,
    "direction": "flat",
    "growth": 0.77,
    "recent": 7,
-   "baseline": 85,
-   "mentions": 92,
+   "baseline": 84,
+   "mentions": 91,
    "sources": 45,
    "recentSources": 7,
    "categories": [
@@ -439,7 +388,6 @@
     "social"
    ],
    "spark": [
-    1,
     4,
     8,
     4,
@@ -452,6 +400,7 @@
     8,
     4,
     3,
+    0,
     0
    ],
    "examples": [
@@ -479,18 +428,17 @@
    "kind": "topic",
    "score": 42,
    "direction": "flat",
-   "growth": 0.89,
+   "growth": 0.88,
    "recent": 9,
-   "baseline": 92,
-   "mentions": 101,
-   "sources": 50,
+   "baseline": 93,
+   "mentions": 102,
+   "sources": 51,
    "recentSources": 9,
    "categories": [
     "news",
     "pharma"
    ],
    "spark": [
-    2,
     4,
     0,
     3,
@@ -503,7 +451,8 @@
     8,
     7,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -541,7 +490,6 @@
     "sa"
    ],
    "spark": [
-    0,
     1,
     2,
     2,
@@ -554,7 +502,8 @@
     0,
     1,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -575,53 +524,103 @@
    ]
   },
   {
-   "id": "longevity",
-   "label": "Longevity & healthy ageing",
+   "id": "probiotics",
+   "label": "Probiotics",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 32,
+   "direction": "flat",
+   "growth": 0.89,
+   "recent": 11,
+   "baseline": 113,
+   "mentions": 124,
+   "sources": 52,
+   "recentSources": 6,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    7,
+    16,
+    3,
+    0,
+    6,
+    1,
+    2,
+    10,
+    4,
+    5,
+    4,
+    4,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Collagen, Biotin or Probiotics? Beauty Supplements Explained",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    },
+    {
+     "title": "Find your probiotic skincare match by skin type",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXN6Y0R2QllwdGtXTFgwVXZVTjRUaGt0TEtDN2NvcTJFbWVSWjFsN3NmTFFwS1RXQ0kzV2tJdDFZMHQydXRMSDdnNzc0Y1M1VWRGU1ZlR0kxNHZvcVRTV3U3akU0ZU4zMklqaTNtT2xOVTBtQ0tFekxzeGdORlAxVGctNkRGXzZZVDZCUFZCN2N4Uklfc1RRMmpkd3BjYWowdnBYYU9pNnh6Q0VmVW9jRm5GZG1TSENMRnp3QkE2bHo?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    },
+    {
+     "title": "Aging Backwards Wellness Discloses Probiotic Capsule and CFU Specs",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHMxOUM2NV91NU1IWFRFSHNSVmhSdzh1T1JaZmo5NUFaSnN2dGYtZHhTVTVza3J4ZTdvdFE4Z09pMVJ3a2J4SlN0Z2wzMFFPTkEwYWtTZ3NXdllsRWlKck1ndzA4QnMwY3BVWkJVQVp3SGZjaWZMZ19QNVpWc0JTM054OEdydldhZzlKaV80aDFJY0hrcXpCTUN1aVY?oc=5",
+     "source": "openPR.com (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight management",
    "group": "Health area",
    "kind": "topic",
    "score": 32,
    "direction": "flat",
-   "growth": 1.15,
+   "growth": 0.94,
    "recent": 6,
-   "baseline": 46,
-   "mentions": 52,
-   "sources": 24,
-   "recentSources": 3,
+   "baseline": 58,
+   "mentions": 64,
+   "sources": 26,
+   "recentSources": 6,
    "categories": [
     "news",
     "pharma"
    ],
    "spark": [
-    2,
+    9,
     6,
-    3,
-    1,
-    2,
-    1,
+    0,
     0,
     0,
     1,
-    2,
+    1,
+    1,
+    1,
     3,
-    4,
+    6,
+    0,
     1,
     0
    ],
    "examples": [
     {
-     "title": "Regulatory review: FSSAI crackdown, NMN legal challenge, longevity claims",
-     "link": "https://www.nutraingredients.com/Article/2026/12/04/fssai-crackdown-nmn-legal-challenge-longevity-claims-in-regulatory-news-round-up/",
-     "source": "NutraIngredients"
+     "title": "UAB doctor says ‘natural GLP-1’ supplements differ from prescription weight loss drugs",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVRMOUpsYkFPT2psU0xZNUp0OVFlWE1xVnhPY1RwWGZzNzFIZVZvUmlLcEF1QWtGbnhSbFoyNm11VFpXV05LVHhHVnFidU1INU5nWjIwcjRnRTlWYnF0OGh3XzUzeVRXQWRwUEFJaHNEcUJvelJTS0t0Y2tleDVZSUlaVXg0UVRUOG1SWHgyQllUNTRCbVdmQU40T1BtQVlvU2I3OGZXdWpBLVBzcXVBMktn0gHGAUFVX3lxTFBQWENqSFRwT0dkdk9rWEdHRDJvM0xueWdLQk4tZFZjbUFLS241aXpneU5yTnhjS19pTWRtRHAtZmRSalNmWjFzb0pmejZVRHZXRlJ6QUlSTzgwaGZfeFJJOEZEeVIwY0Z3b0w1bzZRUGZiM1ZMV2FrVWZfb3JRcGdvQnU1dHZlaGlycUtDTG8zNW45bFluTDB5b1dWRldWaGhXZ2N0YlBQbUNzQzRPdkJvcGlkMnh3dWMtSUxqYnBIYmhQbFRBZw?oc=5",
+     "source": "WBRC 6 News (via Google News)"
     },
     {
-     "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
-     "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
-     "source": "STAT"
+     "title": "OTC FDA Approved Weight Loss: What Actually Makes a Difference",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeU5iR3JVUHdaVUlwVHRZaHA5X1paZEhjaEZyeFlFVnBaeWlFX240Q3Exc0RDekd5OFZ1aFdFb1o2V29JTldmbmcyczZ6dUIxNWlFdVRpVzhRamJoVWQyclNjNmpOajFucGVrOVo3bkN3ZWp3QnRYRjQ0NEJfTHg4NWU4SXhLMzJKWWlzNm9pOENNT2xwTzU4?oc=5",
+     "source": "NTNU (via Google News)"
     },
     {
-     "title": "Beyond the buzz: ‘Longevity is not a bubble’ as prevention gains ground",
-     "link": "https://www.nutraingredients.com/Article/2026/12/03/beyond-the-buzz-longevity-is-not-a-bubble-as-prevention-gains-ground/",
-     "source": "NutraIngredients"
+     "title": "Arrowhead details updated data for RNAi obesity drug",
+     "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+     "source": "BioPharma Dive"
     }
    ]
   },
@@ -643,7 +642,6 @@
     "sa"
    ],
    "spark": [
-    0,
     2,
     1,
     1,
@@ -656,6 +654,7 @@
     1,
     3,
     1,
+    0,
     0
    ],
    "examples": [
@@ -677,66 +676,16 @@
    ]
   },
   {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 31,
-   "direction": "flat",
-   "growth": 0.88,
-   "recent": 11,
-   "baseline": 114,
-   "mentions": 125,
-   "sources": 53,
-   "recentSources": 6,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    7,
-    16,
-    3,
-    0,
-    6,
-    1,
-    2,
-    10,
-    4,
-    5,
-    4,
-    4,
-    3
-   ],
-   "examples": [
-    {
-     "title": "Collagen, Biotin or Probiotics? Beauty Supplements Explained",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5",
-     "source": "Trend Hunter (via Google News)"
-    },
-    {
-     "title": "Find your probiotic skincare match by skin type",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXN6Y0R2QllwdGtXTFgwVXZVTjRUaGt0TEtDN2NvcTJFbWVSWjFsN3NmTFFwS1RXQ0kzV2tJdDFZMHQydXRMSDdnNzc0Y1M1VWRGU1ZlR0kxNHZvcVRTV3U3akU0ZU4zMklqaTNtT2xOVTBtQ0tFekxzeGdORlAxVGctNkRGXzZZVDZCUFZCN2N4Uklfc1RRMmpkd3BjYWowdnBYYU9pNnh6Q0VmVW9jRm5GZG1TSENMRnp3QkE2bHo?oc=5",
-     "source": "Trend Hunter (via Google News)"
-    },
-    {
-     "title": "Aging Backwards Wellness Discloses Probiotic Capsule and CFU Specs",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHMxOUM2NV91NU1IWFRFSHNSVmhSdzh1T1JaZmo5NUFaSnN2dGYtZHhTVTVza3J4ZTdvdFE4Z09pMVJ3a2J4SlN0Z2wzMFFPTkEwYWtTZ3NXdllsRWlKck1ndzA4QnMwY3BVWkJVQVp3SGZjaWZMZ19QNVpWc0JTM054OEdydldhZzlKaV80aDFJY0hrcXpCTUN1aVY?oc=5",
-     "source": "openPR.com (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "magnesium",
    "label": "Magnesium",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 30,
+   "score": 29,
    "direction": "flat",
-   "growth": 0.87,
+   "growth": 0.86,
    "recent": 9,
-   "baseline": 95,
-   "mentions": 104,
+   "baseline": 96,
+   "mentions": 105,
    "sources": 52,
    "recentSources": 7,
    "categories": [
@@ -744,7 +693,6 @@
    ],
    "spark": [
     1,
-    1,
     5,
     2,
     4,
@@ -756,57 +704,8 @@
     1,
     4,
     2,
-    3
-   ],
-   "examples": [
-    {
-     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
-     "source": "IndexBox (via Google News)"
-    },
-    {
-     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
-     "source": "IndexBox (via Google News)"
-    },
-    {
-     "title": "Magnesium Spray Myths Busted: Experts Debate if the Viral Product Actually Works as a Sleep Aid",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWktaDJ2dl9LejJMRG0tbjg2WkJVeW5xREJJckFfOHcwQzVSU19xUFh0Z3dyc1NNbDEwdUNtdmpCQkNMOWdJZ3FhQ05tMG81RmE0a082dm1oWG5HOXVIQnlxTGROVUR0YWxOU1FhUV9RaWNWbEFmQTk5ZDZ2TWpnNHVhNE1HYVhVZkNHNk81SUJnTnk2bUVVNUJhVVZWNEhuMkhQWE9xSQ?oc=5",
-     "source": "Trend Hunter (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "sleep",
-   "label": "Sleep",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 21,
-   "direction": "flat",
-   "growth": 1.0,
-   "recent": 6,
-   "baseline": 54,
-   "mentions": 60,
-   "sources": 32,
-   "recentSources": 4,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    1,
-    0,
-    2,
-    1,
     3,
-    1,
-    1,
-    2,
-    1,
-    1,
-    2,
-    1,
-    3
+    0
    ],
    "examples": [
     {
@@ -844,7 +743,6 @@
     "regulatory"
    ],
    "spark": [
-    0,
     5,
     4,
     1,
@@ -856,6 +754,7 @@
     2,
     0,
     3,
+    0,
     0,
     0
    ],
@@ -878,6 +777,56 @@
    ]
   },
   {
+   "id": "sleep",
+   "label": "Sleep",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 20,
+   "direction": "flat",
+   "growth": 0.98,
+   "recent": 6,
+   "baseline": 55,
+   "mentions": 61,
+   "sources": 32,
+   "recentSources": 4,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    1,
+    0,
+    2,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    2,
+    1,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Magnesium Spray Myths Busted: Experts Debate if the Viral Product Actually Works as a Sleep Aid",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWktaDJ2dl9LejJMRG0tbjg2WkJVeW5xREJJckFfOHcwQzVSU19xUFh0Z3dyc1NNbDEwdUNtdmpCQkNMOWdJZ3FhQ05tMG81RmE0a082dm1oWG5HOXVIQnlxTGROVUR0YWxOU1FhUV9RaWNWbEFmQTk5ZDZ2TWpnNHVhNE1HYVhVZkNHNk81SUJnTnk2bUVVNUJhVVZWNEhuMkhQWE9xSQ?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
@@ -886,15 +835,14 @@
    "direction": "down",
    "growth": 0.6,
    "recent": 10,
-   "baseline": 156,
-   "mentions": 166,
+   "baseline": 155,
+   "mentions": 165,
    "sources": 90,
    "recentSources": 10,
    "categories": [
     "news"
    ],
    "spark": [
-    2,
     4,
     6,
     5,
@@ -907,7 +855,8 @@
     9,
     6,
     3,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -944,7 +893,6 @@
     "news"
    ],
    "spark": [
-    0,
     6,
     11,
     0,
@@ -956,6 +904,7 @@
     4,
     1,
     7,
+    0,
     0,
     0
    ],
@@ -995,7 +944,6 @@
     "pharma"
    ],
    "spark": [
-    2,
     3,
     5,
     3,
@@ -1008,6 +956,7 @@
     2,
     4,
     1,
+    0,
     0
    ],
    "examples": [
@@ -1024,6 +973,57 @@
     {
      "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
      "link": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+     "source": "NutraIngredients"
+    }
+   ]
+  },
+  {
+   "id": "longevity",
+   "label": "Longevity & healthy ageing",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 19,
+   "direction": "flat",
+   "growth": 0.96,
+   "recent": 5,
+   "baseline": 47,
+   "mentions": 52,
+   "sources": 24,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    6,
+    3,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
+    1,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Regulatory review: FSSAI crackdown, NMN legal challenge, longevity claims",
+     "link": "https://www.nutraingredients.com/Article/2026/12/04/fssai-crackdown-nmn-legal-challenge-longevity-claims-in-regulatory-news-round-up/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+     "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+     "source": "STAT"
+    },
+    {
+     "title": "Beyond the buzz: ‘Longevity is not a bubble’ as prevention gains ground",
+     "link": "https://www.nutraingredients.com/Article/2026/12/03/beyond-the-buzz-longevity-is-not-a-bubble-as-prevention-gains-ground/",
      "source": "NutraIngredients"
     }
    ]
@@ -1046,7 +1046,6 @@
    ],
    "spark": [
     0,
-    0,
     1,
     0,
     0,
@@ -1058,6 +1057,7 @@
     2,
     3,
     1,
+    0,
     0
    ],
    "examples": [
@@ -1095,7 +1095,6 @@
     "news"
    ],
    "spark": [
-    0,
     3,
     3,
     0,
@@ -1107,6 +1106,7 @@
     0,
     1,
     4,
+    0,
     0,
     0
    ],
@@ -1133,20 +1133,19 @@
    "label": "Heart health",
    "group": "Health area",
    "kind": "topic",
-   "score": 8,
+   "score": 6,
    "direction": "flat",
-   "growth": 0.84,
+   "growth": 0.82,
    "recent": 2,
-   "baseline": 23,
-   "mentions": 25,
-   "sources": 18,
+   "baseline": 24,
+   "mentions": 26,
+   "sources": 19,
    "recentSources": 2,
    "categories": [
     "news",
     "pharma"
    ],
    "spark": [
-    0,
     1,
     1,
     0,
@@ -1154,11 +1153,12 @@
     0,
     0,
     0,
-    3,
+    4,
     1,
     1,
     0,
     2,
+    0,
     0
    ],
    "examples": [
@@ -1181,9 +1181,9 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.39,
-   "recent": 3,
-   "baseline": 84,
+   "growth": 0.49,
+   "recent": 4,
+   "baseline": 83,
    "mentions": 87,
    "sources": 62,
    "recentSources": 3,
@@ -1191,7 +1191,6 @@
     "news"
    ],
    "spark": [
-    0,
     3,
     4,
     2,
@@ -1204,9 +1203,15 @@
     4,
     1,
     1,
-    1
+    2,
+    0
    ],
    "examples": [
+    {
+     "title": "Collagen vs. Hyaluronic Acid: Which Is Better?",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUFiMjRoem9LcU15cVB2ZG16RENSMWE0Y0xHQV9XMzFlUnhiZUpIRVVoWDBrVVI2d3MtcDBFRGlXUHhCSlZXQkZFN1VfQi1wNlRiZGlqZnhBRDJ6VmNLVTUydmpOdDJHSE81MzdKbVZ4NWlfU2w1cDZERDJuRlcwSzRjOVFoelZFYmVXVE5pZzNuQmZ2anJmSGlLUk1sUEJkU25tTlI2S0VMS09HRzJaaEc4cXRKUWpaVEQxYXFqejFsMk14ejBDR3RxWGVKX3hrdHpJ?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    },
     {
      "title": "Collagen, Biotin or Probiotics? Beauty Supplements Explained",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5",
@@ -1216,11 +1221,6 @@
      "title": "Marine Clean Collagen Lemon Lime recalled in Ontario — and Health Canada doesn't know what's in it",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1BJdzdSYW1vTmgySmJqcHlNQm1fNmpFRENKNHZJTUJQSEdUdlR6VC03UDdLMWFSOGhsOGdnNFpFTU4yVlpOeENfX0p1SEt0UVYyZXNDRnkwZlNMcjJXc19ZVW1LM01OeXdscjZjMm9FWmFiZnJKbzE4OEszaG51d3laZDZ6czN4SW1KcVZzRE1ldnpYUFhTUkRzTlFHTjhyRkluREM2TjlWRndTRFNYYkhPSm1jZG5iS0FUS0ZaRk51WndXd2EyenJ0am8?oc=5",
      "source": "Inside Halton (via Google News)"
-    },
-    {
-     "title": "Collagen and Curcumin Formula Slows Osteoarthritis Progression in Mouse Model",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOC1iam1oMzNneWg0N09qd3NBSDhjZjJoY1hCUW01OWRFanNINklfQ3lLU2Z6NTNPNkdITkZPWlNhSTBiNENjZjNjUEkweV83a3l3QzZGWXNrQUhzelFRekhEdm16THZzdXlyZHRUVXZuOXd2aXI4bGhQUlZpaEhhUnFKbkhnQk5jUzlid0stMEJNVjhfek1McUVVd0ZHQW9McEZLZg?oc=5",
-     "source": "Bioengineer.org (via Google News)"
     }
    ]
   },
@@ -1241,7 +1241,6 @@
     "news"
    ],
    "spark": [
-    1,
     0,
     2,
     0,
@@ -1254,6 +1253,7 @@
     1,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -1364,6 +1364,18 @@
    "category": "news",
    "summary": "",
    "topics": []
+  },
+  {
+   "id": "8c873fbc",
+   "title": "Collagen vs. Hyaluronic Acid: Which Is Better?",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUFiMjRoem9LcU15cVB2ZG16RENSMWE0Y0xHQV9XMzFlUnhiZUpIRVVoWDBrVVI2d3MtcDBFRGlXUHhCSlZXQkZFN1VfQi1wNlRiZGlqZnhBRDJ6VmNLVTUydmpOdDJHSE81MzdKbVZ4NWlfU2w1cDZERDJuRlcwSzRjOVFoelZFYmVXVE5pZzNuQmZ2anJmSGlLUk1sUEJkU25tTlI2S0VMS09HRzJaaEc4cXRKUWpaVEQxYXFqejFsMk14ejBDR3RxWGVKX3hrdHpJ?oc=5",
+   "date": "2026-12-05T10:35:50+00:00",
+   "source": "Trend Hunter (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
   },
   {
    "id": "f7f54ffd",
@@ -1913,6 +1925,16 @@
    "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanQ0eGJiU3hieHZmNWhiV1F5N1l1YmZWdmRDXzcxckdZTTd0dG1MRmFwS0R2ZDVmcjRqLU9Tb2ZlUjNiSFpDYWZ6Z3YtR1dMUjVaNHNFaEV5dnEtbU96Z1cxdEZtNXlzYVdhQy0xc0VSTWFxYkx4b2RXTWtYbXp3R09TTVBNSnp4LWlFSFJ2TXFQR2s0WG9SS0RKc1FlVHJoNnd0cnZka0ZILUZXcGhaTFk2OFBpZzMzelAzMWhEZ1RFdGc?oc=5",
    "date": "2026-12-04T13:00:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "6c166c83",
+   "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk5qaXNWd0dWZVlka1Z4dXhXQ0xjQlpEcUUtaFZ4UW1Db3ZEYkhoZzhIakV3MXpCZXFjWVJPLTVMUEpZZEZHTTlaZlJqajJyY1JYOHV3VU4yZGpuUkJPWFJmejRVZXZaTUhmOGF0ZUpOUmRvTlZFbmplYjhubkNDQVlzRVN0V05pZUJzb25TWXh0UkxxX3VGb1QzQ3BHU0hUWHFMNllxQWw?oc=5",
+   "date": "2026-12-04T12:52:28+00:00",
    "source": "Fierce Biotech (via Google News)",
    "category": "pharma",
    "summary": "",
@@ -4121,6 +4143,16 @@
    ]
   },
   {
+   "id": "9b58f8ad",
+   "title": "Sanofi looks again to Merck KGaA as it hires Hammada as chief people officer",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUtkQV9rSllwUXdlMEZRNC1TSlBkZmNaXzN5Z25YSmI0Z0lfR3BYRDBkRG5FQjZsd0N4NkpWdERMQ2ltWGJ4bGNPWGNMU0tRdzNnVUVadjVxd1FhWnRDeHhBWjBaMnBNLXdiXzRfcTcxNzZUUzFTOWR3QVhoYzhsYUZrWkRTVlI2cGx4UXVtYjVTZS1ZOXV0LVFHQ3pnTnVKamEtR2MzTzZTQQ?oc=5",
+   "date": "2026-12-02T12:07:32+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "8184bbc9",
    "title": "Alterome banks $140M in search of a better KRAS drug",
    "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
@@ -4583,45 +4615,9 @@
    "topics": [
     "collagen"
    ]
-  },
-  {
-   "id": "c30309fd",
-   "title": "NNB Nutrition's Ultra-Pure Creatine Makes Exclusive UK Retail Debut with MIYA Nutrition at Holland & Barrett",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb2NRenV5VmNERi1qNVFBLVUxdndOWEFzMXM2WVNyemh4Z0pmSno0WmlQT3JZTmhMOGdWTXp0ZVY0eU9fM3FLU3BpNGd6OENhWUdRMGl0dGZtRXJyU3BVd0ZjWVMtUWtQMHloZEE0SmxlcGpMSURtcEpmY2NFZGg2VnJFbmxPWnRPdVZHUk1mdjBqYzZ4RHhzU29ZV0NVR0ZzNER4RC1ITlVVTzRCUDZyOV9WZ2lXaTBqYXpHYjY3OFNBS1NSUkhsVHJ2TnlXUkRXbnRPVXJrRVNfSUNfRW1XWGlHOGZGZkpha1gzS3VZckJSTklJ?oc=5",
-   "date": "2026-12-01T21:36:00+00:00",
-   "source": "PR Newswire (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "e86cf263",
-   "title": "Need a Little Kickstart Before Hitting the Gym? Here Are the 6 Best Pre-Workouts.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWpEYXZxM3U0Wnk2QVFHd19zTk1tNDNaVFpOQVVrTFI4VVd3cV8zRkNWTXhpTjRvcmVLYzF0V0gwQ09TLWFTNHVHTmdMbkNVeGQ5VzY2b25OcGJJSk03anpINkJFVFRYeG1CX2Z4Z1Y1SHBsUkdFRUVsREg1NHFfbg?oc=5",
-   "date": "2026-12-01T21:15:00+00:00",
-   "source": "Men's Health (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "sports"
-   ]
-  },
-  {
-   "id": "af6620a1",
-   "title": "Can Your Daily Probiotic Do More for Your Brain Than You Think?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkEtam1zbkFZcWFQbFgydHhTY1pBTjFkMnRHTHF5VnZsWEhuZTRUa2EzaEU2b2VwQjVfSy1DcjZ5dlh0YzRuOC1MZUo3dmRJVF95Q0FTVWVJTEJvYjhSVlRYLXIzUkt3TDlPSlBqc3R6bWNrV09TWHNrTk9PS0hES3FVdzAtaHBWR3YxYkRXX1hEMmNvRnVOMW9pa0ZzRHRKYmZWamJDbTdTdw?oc=5",
-   "date": "2026-12-01T20:05:13+00:00",
-   "source": "Dr. Axe (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
   }
  ],
- "itemCount": 2447,
+ "itemCount": 2454,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4668,16 +4664,16 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 29,
-   "new": 2
+   "items": 28,
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 73,
-   "new": 2
+   "items": 70,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
@@ -4685,22 +4681,22 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 90,
-   "new": 3
+   "items": 82,
+   "new": 0
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 62,
+   "items": 65,
    "new": 3
   },
   {
@@ -4708,7 +4704,7 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 78,
+   "items": 76,
    "new": 1
   },
   {
@@ -4717,7 +4713,7 @@
    "category": "news",
    "ok": true,
    "items": 68,
-   "new": 3
+   "new": 5
   },
   {
    "name": "BioPharma Dive",
@@ -4757,7 +4753,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 1
+   "new": 2
   },
   {
    "name": "FDA press releases",
@@ -4788,7 +4784,7 @@
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 53,
+   "items": 54,
    "new": 0
   },
   {
@@ -4839,7 +4835,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4848,7 +4844,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
