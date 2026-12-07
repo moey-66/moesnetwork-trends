@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:50:33.453981Z",
+ "generatedAt": "2026-12-07T03:26:44.020968Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -67,58 +67,6 @@
  },
  "trends": [
   {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 37,
-   "direction": "flat",
-   "growth": 1.18,
-   "recent": 4,
-   "baseline": 29,
-   "mentions": 33,
-   "sources": 10,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "regulatory",
-    "sa"
-   ],
-   "spark": [
-    2,
-    1,
-    2,
-    0,
-    2,
-    1,
-    0,
-    3,
-    1,
-    0,
-    2,
-    4,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Marine Clean Collagen Lemon Lime recalled in Ontario — and Health Canada doesn't know what's in it",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1BJdzdSYW1vTmgySmJqcHlNQm1fNmpFRENKNHZJTUJQSEdUdlR6VC03UDdLMWFSOGhsOGdnNFpFTU4yVlpOeENfX0p1SEt0UVYyZXNDRnkwZlNMcjJXc19ZVW1LM01OeXdscjZjMm9FWmFiZnJKbzE4OEszaG51d3laZDZ6czN4SW1KcVZzRE1ldnpYUFhTUkRzTlFHTjhyRkluREM2TjlWRndTRFNYYkhPSm1jZG5iS0FUS0ZaRk51WndXd2EyenJ0am8?oc=5",
-     "source": "Inside Halton (via Google News)"
-    },
-    {
-     "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
-     "source": "FDA recalls"
-    },
-    {
-     "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-     "source": "FDA recalls"
-    }
-   ]
-  },
-  {
    "id": "immunity",
    "label": "Immunity",
    "group": "Health area",
@@ -144,10 +92,10 @@
     0,
     0,
     0,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
     0
    ],
    "examples": [
@@ -164,102 +112,53 @@
    ]
   },
   {
-   "id": "sleep",
-   "label": "Sleep",
-   "group": "Health area",
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
    "kind": "topic",
    "score": 12,
    "direction": "flat",
-   "growth": 0.84,
-   "recent": 5,
-   "baseline": 55,
-   "mentions": 60,
-   "sources": 32,
-   "recentSources": 4,
+   "growth": 0.9,
+   "recent": 3,
+   "baseline": 31,
+   "mentions": 34,
+   "sources": 10,
+   "recentSources": 2,
    "categories": [
-    "news"
+    "news",
+    "regulatory"
    ],
    "spark": [
     1,
+    2,
     0,
     2,
     1,
+    0,
     3,
-    1,
-    1,
-    3,
-    1,
-    1,
     2,
-    1,
-    3,
+    0,
+    2,
+    4,
+    0,
+    0,
     0
    ],
    "examples": [
     {
-     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
-     "source": "IndexBox (via Google News)"
+     "title": "Marine Clean Collagen Lemon Lime recalled in Ontario — and Health Canada doesn't know what's in it",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1BJdzdSYW1vTmgySmJqcHlNQm1fNmpFRENKNHZJTUJQSEdUdlR6VC03UDdLMWFSOGhsOGdnNFpFTU4yVlpOeENfX0p1SEt0UVYyZXNDRnkwZlNMcjJXc19ZVW1LM01OeXdscjZjMm9FWmFiZnJKbzE4OEszaG51d3laZDZ6czN4SW1KcVZzRE1ldnpYUFhTUkRzTlFHTjhyRkluREM2TjlWRndTRFNYYkhPSm1jZG5iS0FUS0ZaRk51WndXd2EyenJ0am8?oc=5",
+     "source": "Inside Halton (via Google News)"
     },
     {
-     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
-     "source": "IndexBox (via Google News)"
+     "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+     "source": "FDA recalls"
     },
     {
-     "title": "Magnesium Spray Myths Busted: Experts Debate if the Viral Product Actually Works as a Sleep Aid",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWktaDJ2dl9LejJMRG0tbjg2WkJVeW5xREJJckFfOHcwQzVSU19xUFh0Z3dyc1NNbDEwdUNtdmpCQkNMOWdJZ3FhQ05tMG81RmE0a082dm1oWG5HOXVIQnlxTGROVUR0YWxOU1FhUV9RaWNWbEFmQTk5ZDZ2TWpnNHVhNE1HYVhVZkNHNk81SUJnTnk2bUVVNUJhVVZWNEhuMkhQWE9xSQ?oc=5",
-     "source": "Trend Hunter (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 10,
-   "direction": "flat",
-   "growth": 0.69,
-   "recent": 7,
-   "baseline": 96,
-   "mentions": 103,
-   "sources": 52,
-   "recentSources": 5,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    5,
-    2,
-    4,
-    3,
-    2,
-    2,
-    4,
-    1,
-    1,
-    4,
-    2,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "BLD adds Multi Vitamin+ and Magnesium Glycinate capsules",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1B1emdydEdwX3djNUIwdUhNWmduSDhhQjdtb0FVYllZeWc4NXd2YzNHODEwZElBZ1l4YnMzTFVGUngtanZrUmdHV0FhX3UxUGdYaWJRM2VGNlFWQjFiSEJtWnFGaDlzRVBhS1ZhUjBhcTFMY2FDX09nOE5Ja1NoNm5wOVlnUQ?oc=5",
-     "source": "Stack3d (via Google News)"
-    },
-    {
-     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
-     "source": "IndexBox (via Google News)"
-    },
-    {
-     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
-     "source": "IndexBox (via Google News)"
+     "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+     "source": "FDA recalls"
     }
    ]
   },
@@ -280,7 +179,6 @@
     "news"
    ],
    "spark": [
-    1,
     2,
     2,
     0,
@@ -293,6 +191,7 @@
     1,
     1,
     2,
+    0,
     0
    ],
    "examples": [
@@ -330,7 +229,6 @@
     "news"
    ],
    "spark": [
-    7,
     16,
     3,
     0,
@@ -343,7 +241,8 @@
     4,
     4,
     3,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -382,7 +281,6 @@
    ],
    "spark": [
     1,
-    1,
     0,
     1,
     0,
@@ -393,6 +291,7 @@
     1,
     0,
     2,
+    0,
     0,
     0
    ],
@@ -428,7 +327,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -438,6 +336,7 @@
     0,
     2,
     2,
+    0,
     0,
     0
    ],
@@ -451,6 +350,56 @@
      "title": "Probiotic and Prebiotic Routines Are Getting a Whole-Food Reset",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUtEYzJMTkNpM0c2UHVKNFpWbWxXc2JvMjQ1WkZWc1pJbHZKdTNVeXdudlZ4eEY2b3djWC1OYm1pbTlLV0RXUGtzTk5qZnpOUW01ZXdwSFRXLUhZazlnYXhjZHVfN1BtQ3gzWVFTbGpMQXduZF9PUWgtRy1zVEVXYUhMbzV0X0VySU12dHFHb2x4WFBGSWVvTHg0ZFRfdUwzTXlYSjBaYmZhUQ?oc=5",
      "source": "Trend Hunter (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "magnesium",
+   "label": "Magnesium",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.5,
+   "recent": 5,
+   "baseline": 98,
+   "mentions": 103,
+   "sources": 52,
+   "recentSources": 4,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    5,
+    2,
+    4,
+    3,
+    2,
+    2,
+    4,
+    1,
+    1,
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "BLD adds Multi Vitamin+ and Magnesium Glycinate capsules",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1B1emdydEdwX3djNUIwdUhNWmduSDhhQjdtb0FVYllZeWc4NXd2YzNHODEwZElBZ1l4YnMzTFVGUngtanZrUmdHV0FhX3UxUGdYaWJRM2VGNlFWQjFiSEJtWnFGaDlzRVBhS1ZhUjBhcTFMY2FDX09nOE5Ja1NoNm5wOVlnUQ?oc=5",
+     "source": "Stack3d (via Google News)"
+    },
+    {
+     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
+     "source": "IndexBox (via Google News)"
     }
    ]
   },
@@ -471,7 +420,6 @@
     "news"
    ],
    "spark": [
-    4,
     6,
     5,
     5,
@@ -484,7 +432,8 @@
     6,
     3,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -521,7 +470,6 @@
     "news"
    ],
    "spark": [
-    3,
     4,
     2,
     6,
@@ -534,6 +482,7 @@
     1,
     2,
     3,
+    0,
     0
    ],
    "examples": [
@@ -555,6 +504,56 @@
    ]
   },
   {
+   "id": "sleep",
+   "label": "Sleep",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "flat",
+   "growth": 0.69,
+   "recent": 4,
+   "baseline": 56,
+   "mentions": 60,
+   "sources": 32,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    2,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    2,
+    1,
+    3,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Magnesium Supplement Tablets Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lTNjFGWVNSWnRwT1k0cE1fSmUwc1JaR3BIVnV4MEU4VXE2MjFHRmxDV0QxYm1LSWlhQ2JKQW0wSlo5bFM3dEtSTjZvTS0yTEliLTItZU8zVjhEeExUekZRRDJtSnM5bGNnTHFYU1gteUhsQUNmYl8tdHNzYUFUdzR2UmdnUkt5enMtUnF5STFWc1pWVzY1YmVNUkgxNTZjbndCeEV3b0VNLWNKMjNMZDFha3BONlRJQmcyZA?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Gluten Free Magnesium Supplement Market To 2035: Sleep and Stress Demand Drives Growth - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDJveDUxb0otalNmLW9ZVnF4eEdSN3VSRkxqX1hjSVR3eTlKSnV3LXhlLUp5M2gtNE1hdDFBdDlRRHdINWptNGdFQ3BYTWdMMWtna0hlNHNmZ0YxUVk5YmFqVkxySTkzNlByZ3JKS0h1ajVvN0FYcGpsMFB3bFJxVFhmZGpJa1F0MzNzTmdUYmZfQ1Y0bFpNSk81czZnRWRTekFBWGN2cVN5eWdoaFFCV2x1WmJNaEt5dzQ3ag?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Magnesium Spray Myths Busted: Experts Debate if the Viral Product Actually Works as a Sleep Aid",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWktaDJ2dl9LejJMRG0tbjg2WkJVeW5xREJJckFfOHcwQzVSU19xUFh0Z3dyc1NNbDEwdUNtdmpCQkNMOWdJZ3FhQ05tMG81RmE0a082dm1oWG5HOXVIQnlxTGROVUR0YWxOU1FhUV9RaWNWbEFmQTk5ZDZ2TWpnNHVhNE1HYVhVZkNHNk81SUJnTnk2bUVVNUJhVVZWNEhuMkhQWE9xSQ?oc=5",
+     "source": "Trend Hunter (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "glp1",
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
@@ -563,16 +562,15 @@
    "direction": "down",
    "growth": 0.34,
    "recent": 3,
-   "baseline": 98,
-   "mentions": 101,
-   "sources": 50,
+   "baseline": 97,
+   "mentions": 100,
+   "sources": 49,
    "recentSources": 3,
    "categories": [
     "news",
     "pharma"
    ],
    "spark": [
-    4,
     0,
     3,
     2,
@@ -585,6 +583,7 @@
     7,
     1,
     2,
+    0,
     0
    ],
    "examples": [
@@ -606,58 +605,6 @@
    ]
   },
   {
-   "id": "sports",
-   "label": "Sports nutrition",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.37,
-   "recent": 3,
-   "baseline": 88,
-   "mentions": 91,
-   "sources": 46,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma",
-    "sa"
-   ],
-   "spark": [
-    4,
-    8,
-    4,
-    2,
-    2,
-    1,
-    0,
-    1,
-    2,
-    8,
-    4,
-    3,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Bodybuilding Legend Lee Labrada Shares 10 Tips To Maintain Muscle While Taking GLP-1s",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yRG54dV8zWWthRXR0cDhPOHNxU1NKRXB6aXh2Qm5oMlNrNTVhVGh1ZHBFTzgzd3R1a1VRbVNtR1lhVGd4aVRSTjJFOFN3WEVHV1J4UzU3dm5CU24zY3FkR3RGNFlsRmU1OEhsSmQ5cHlMZm85?oc=5",
-     "source": "Generation Iron (via Google News)"
-    },
-    {
-     "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-     "link": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
-     "source": "STAT"
-    },
-    {
-     "title": "United Nutra pre-workout recalled after FDA finds stimulant that can cause heart attacks",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1B0S3lyVW1TcUgxcTZqSkhqbXZwSXlkZUZkUmhRdklTazZhdFpGdDFWNGVOVW45X2htUnd1RHZJXzFXb2VBcU05cmJPeUhlcU1CbVlWSFgxUG9HSmVpbVVoQmdBaDRPMW9URVFsVzI3R293M1BnaVVZeHgzV2Mxa0JLeEM0cTVjMGZ5LVJB?oc=5",
-     "source": "The Cool Down (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "cognitive",
    "label": "Brain & cognition",
    "group": "Health area",
@@ -674,7 +621,6 @@
     "news"
    ],
    "spark": [
-    0,
     2,
     0,
     1,
@@ -687,7 +633,8 @@
     2,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -701,10 +648,78 @@
      "source": "AOL.com (via Google News)"
     }
    ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports nutrition",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.28,
+   "recent": 2,
+   "baseline": 89,
+   "mentions": 91,
+   "sources": 46,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    8,
+    4,
+    2,
+    2,
+    1,
+    0,
+    1,
+    2,
+    8,
+    4,
+    3,
+    0,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Bodybuilding Legend Lee Labrada Shares 10 Tips To Maintain Muscle While Taking GLP-1s",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yRG54dV8zWWthRXR0cDhPOHNxU1NKRXB6aXh2Qm5oMlNrNTVhVGh1ZHBFTzgzd3R1a1VRbVNtR1lhVGd4aVRSTjJFOFN3WEVHV1J4UzU3dm5CU24zY3FkR3RGNFlsRmU1OEhsSmQ5cHlMZm85?oc=5",
+     "source": "Generation Iron (via Google News)"
+    },
+    {
+     "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+     "link": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+     "source": "STAT"
+    }
+   ]
   }
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "3124a0e5",
+   "title": "Metagen-led partnership to drive gut microbiome solutions for Southeast Asia",
+   "link": "https://www.nutraingredients.com/Article/2026/12/07/metagen-led-partnership-to-drive-gut-microbiome-solutions-for-south-east-asia/",
+   "date": "2026-12-07T01:52:17+00:00",
+   "source": "NutraIngredients",
+   "category": "news",
+   "summary": "A partnership led by Metagen Singapore aims to develop gut microbiome solutions for Southeast Asian consumers, including the potential use of Traditional Chinese Medicine (TCM).",
+   "topics": [
+    "gut-health"
+   ]
+  },
+  {
+   "id": "0543bb74",
+   "title": "Kwangdong Pharmaceutical launches integrated vitamin brand 'Megaon' ...Three new products will be released sequentially",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Uk1vYjRSaDk4VEctQTNpazVQXzBHcmwyUjV3cEtFc1V2Z0duSThCU1Q0LWVQWm15X2VNQUpMalJhc1gtbmRyTC1XZm05ejV1ZFUtZGRyZ1NEUDVQR2NycHBHbXhxNEJ5U3pFOQ?oc=5",
+   "date": "2026-12-07T01:02:37+00:00",
+   "source": "뉴스웍스 (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
   {
    "id": "6949d5dc",
    "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
@@ -800,6 +815,16 @@
    "date": "2026-12-06T06:01:07+00:00",
    "source": "SheFinds (via Google News)",
    "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "450f88f5",
+   "title": "University of Cape Town secures licence for medical device manufacturing, revolutionising local healthcare innovation",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55d0VkUl81ZkZHWC12Ynk1eW1ZWkJrREVyQU1LazQ0azY5NDVYWWlzV1g1QTNkM0h5azhFQlhyRHQtNHF5TmFuaWEyRWFub3pQQXVSUkxHZG5iSU1TN3VwVWx1NA?oc=5",
+   "date": "2026-12-05T22:55:54+00:00",
+   "source": "weekendargus.co.za (via Google News)",
+   "category": "regulatory",
    "summary": "",
    "topics": []
   },
@@ -1599,6 +1624,16 @@
    "source": "Pharmaceutical Technology",
    "category": "pharma",
    "summary": "Adding the facility to its roster of sites will bring WuXi Biologics' total planned manufacturing capacity to more than 600,000 litres.",
+   "topics": []
+  },
+  {
+   "id": "30d2b392",
+   "title": "Study Links L-Carnitine to Amplified Inflammation",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGdScDE1c2lILTVYb3o0ZWs5X3FScUpBZVQwcVJDd29nUEtTMEtablpsdklfSTlyUXFWQnZUcGVrd0NRcjU0S0dxRDMzM0UzZnRqeHl6TU45bWx6WTU5Z0tjYW9PbzhIbE5EVkZFUm1OSW9zaExvTEdEVUNBX2lQbExsSDZoSkNhWjdmTW5tY1Y?oc=5",
+   "date": "2026-12-04T11:27:00+00:00",
+   "source": "Wisevoter (via Google News)",
+   "category": "sa",
+   "summary": "",
    "topics": []
   },
   {
@@ -3995,55 +4030,9 @@
    "category": "pharma",
    "summary": "MFN pricing and the EU's JCA process can create barriers for drug launches, with special nuances for orphan therapies in Europe.",
    "topics": []
-  },
-  {
-   "id": "27208060",
-   "title": "OptiCreatine boosts blood levels similar to monohydrate",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnhKcXlhZ21sdGZJLWhENWdaZlducmxTdnR3ck15dE9xVmZSR084ZVFVbktSLU5EY3YyYmdMdldGRmlrazZGYmNOR2xUMURBRkV0Rl9sSTdZZmVWMVZfTHhUbDBEVjZCWVRGQnBjd19xR3pNUWIxR0hKQVFYWEQ3YXZUZUI1ZVdsMUJfMjlfX2FMeFFyT3J5V1M5TVFiZw?oc=5",
-   "date": "2026-12-02T08:16:24+00:00",
-   "source": "Nutrition Insight (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "b57025d1",
-   "title": "Cell Biotech expands distribution of DUOLAC IBS, debuts ‘popping powder’ for children",
-   "link": "https://www.nutraingredients.com/Article/2026/12/02/cell-biotech-expands-distribution-of-duolac-ibs-debuts-popping-powder-for-children/",
-   "date": "2026-12-02T08:07:59+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Cell Biotech expands distribution of probiotic product for hypersensitive intestines online while its children’s popping powder supplement gains traction",
-   "topics": [
-    "probiotics",
-    "powders"
-   ]
-  },
-  {
-   "id": "347260dc",
-   "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54YTd6U0Z6bkhSVmR3cEFEd2lESjRaQjRpZU1paTR6T1dmQjVJTFJETkd3UXNSaGdja1NQbDFocDVaZHV0M0NyRThZT2REM1RWYldvMTJQanRiYS00NzEzVTB1Njl1bEpOQ19ST0x6cmUzTlRKZ2pOZDQtNnI?oc=5",
-   "date": "2026-12-02T08:00:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "f78b3cd6",
-   "title": "Can Creatine Boost Brain Health? AIIMS-Trained Neurosurgeon Says \"It's Not A Game Changer'",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEptcE5BNUhlRzRGemhDMlQzbEhyaENuNjdzcW13X0Q2cVpvRlVKY29LMDRjdVY0ZXRoNjczSkNoZ1NjbUQ2VHpCM0FMYmp2eHZrUFFNSE8xaDNzcjY3T2dIQUpqUVJ4cVlzUFVScTFEOVRIRFJzdmpRdG5NWG94eGc4VnFoU1BCYnF2dzZwRnVnUEwtVkRKaWMwbF9GV3dlRjhxNnoyS01hdHVkNFdPUGVZbWNXYkpKYV9xT0hqRTJUdmx2MW1ZRmlsNkRkcnp4X1M4WA?oc=5",
-   "date": "2026-12-02T07:19:23+00:00",
-   "source": "NDTV (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine",
-    "cognitive"
-   ]
   }
  ],
- "itemCount": 2429,
+ "itemCount": 2432,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4051,7 +4040,7 @@
    "category": "news",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 1
   },
   {
    "name": "FoodNavigator",
@@ -4090,15 +4079,15 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 30,
-   "new": 1
+   "items": 29,
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 65,
+   "items": 66,
    "new": 0
   },
   {
@@ -4115,14 +4104,14 @@
    "category": "news",
    "ok": true,
    "items": 87,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 65,
+   "items": 66,
    "new": 2
   },
   {
@@ -4130,8 +4119,8 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 75,
-   "new": 2
+   "items": 74,
+   "new": 0
   },
   {
    "name": "Google News: GLP-1 supplements",
@@ -4139,7 +4128,7 @@
    "category": "news",
    "ok": true,
    "items": 70,
-   "new": 3
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4163,7 +4152,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4179,7 +4168,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 1
   },
   {
    "name": "FDA press releases",
@@ -4202,17 +4191,16 @@
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 11,
-   "new": 0
+   "items": 12,
+   "new": 1
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 52,
+   "new": 1
   },
   {
    "name": "Health-e News",
@@ -4262,7 +4250,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4271,7 +4259,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
