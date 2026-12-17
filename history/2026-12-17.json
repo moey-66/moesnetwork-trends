@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T19:43:18.748519Z",
+ "generatedAt": "2026-12-17T23:36:42.499864Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
@@ -8,17 +8,25 @@
    "id": "weight",
    "label": "Weight management",
    "group": "Health area",
-   "score": 66,
+   "score": 62,
    "direction": "up",
-   "growth": 1.65,
+   "growth": 1.62,
    "recent": 12,
-   "baseline": 62,
-   "recentSources": 5,
+   "baseline": 63,
+   "recentSources": 4,
    "categories": [
     "news",
     "pharma"
    ],
    "articles": [
+    {
+     "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+     "link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+     "source": "STAT",
+     "date": "2026-12-17T22:22:42+00:00",
+     "category": "pharma",
+     "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone."
+    },
     {
      "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
      "link": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/",
@@ -58,14 +66,6 @@
      "date": "2026-12-15T16:27:47+00:00",
      "category": "pharma",
      "summary": "The government is on track to spend billions to offer weight-loss drugs in a Medicare pilot program."
-    },
-    {
-     "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
-     "link": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/",
-     "source": "STAT",
-     "date": "2026-12-15T14:20:21+00:00",
-     "category": "pharma",
-     "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion"
     }
    ]
   },
@@ -137,11 +137,11 @@
    "id": "gut-health",
    "label": "Gut health",
    "group": "Health area",
-   "score": 60,
+   "score": 61,
    "direction": "flat",
-   "growth": 1.34,
+   "growth": 1.37,
    "recent": 13,
-   "baseline": 85,
+   "baseline": 83,
    "recentSources": 10,
    "categories": [
     "news"
@@ -233,70 +233,6 @@
      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdFNNUEhpa0JxS2dKYVNta0J5RTFfX0lfdGxLS1l5VnNYa3plckl3ck1wVmxqNkFoaHYyYXpOZ1VobUlNZVFyMGRCYkdLYlF5Zkd6Umx3Nnl2U01QWnFTeXZkRldiRVc4UzdSZmNPTy1JM1BqOGlwVlFRT05Vak9EQ2ZVaWRjemtSVjNGdWV0dVdzV2p5eG1uRnZ5bG01YUtGWnJEWEZadTNNbTkwZVEyczVqM3d6b295MGM0UUtNMlNLb1Fnd2dpOWhaVnFscUY5NnR4VFBGRlFSVTR1S0k0R0piVVN5dzBuZUhGc0RyWUx4WG5FNlR6VXQ4ZkR1aURSdjdUU3VjdkN6UDk4MzNzTlNqaXRHWUg0TWZKVy1SbmRCcks2NWMyWGRhQnRzbi1mT2tlNFV5dEM0MGZISFVj0gHEAkFVX3lxTE1aLUlYX1NTRzZTeDdpd0FlV0dmaWZWYVNYRzQ2eldDQ0V5MzJHcmpXR2c0a2ZWejRLelZIM1BoeS0zNHJ6enUwYkVKUHFvMGF0aURCbkg4M1p0R2VtU1JZZk9SX3BzUDFEdEl4TVV5bXlXN3l4aFd2ZXA4Ym5tb3FDYURDZG5KNk4zLWRUQmd0eXc1RDF5SXpVWWplZVpRRWgwdlNWVGVQMUJDX1RJYkNlbldibVY5YnFxc3VtSnFTX2s4blZ2dk9jU0t4MWY2bjA2RU1mdG1jcDBDR21HMUVBdW8tWGdFLUlzNWphMXdXMnZwcndDS3pzVHI5OTRhbmZSaE9jRV91WDBwOWZ6eGRrXzBYYXlvenQ5dzZGZWZTNkpzcUpyZm03S0VKQ2lYYzctWDBTd0dObVRQYm9ibGtDbW84Tw?oc=5",
      "source": "The Manila Times (via Google News)",
      "date": "2026-12-15T16:33:17+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "score": 54,
-   "direction": "flat",
-   "growth": 1.07,
-   "recent": 15,
-   "baseline": 125,
-   "recentSources": 15,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Creatine, a Workout Supplement Ingredient, Emerges as Inhibitor That Prevents Freezing in Carbon Dioxide Transport Pipelines",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc2x2X2paS09XYm9GcWw3cG0tUjd5WmlMLWkwajduMG5OV3BHQWczMHpraGoweTBNay15YkMtVU9kSG15Q0hkbGFOQ2ZFWEExVTVKaVh1MGd4NFMtYktOcTU5SEtjUkhod2ZkeXNpX0JjMEd2aWc?oc=5",
-     "source": "BigGo Finance (via Google News)",
-     "date": "2026-12-17T09:29:52+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine: Benefits, dosage and whether it's right for you",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVpXbTR6Nk9ZdHdDVUpMQ3NVTjFCRVUtX3lfdmcwOFRtUTh1QUlNLUkxck9lX2JTMXkwTklBZHpLVDR1RHdXc2lHOGxwWXlzVk5raWF5UE9WdllwcllwZXM0MFVZTHREREtYM0ktMGZJeWc1SWdJYnJmVi1GUGltV3k0Wm1vRFB5SUtXVHdKdnFFWF9VMlZ6UkZvb2o4OFRqM0hsSVhn?oc=5",
-     "source": "Kent Online (via Google News)",
-     "date": "2026-12-17T09:23:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine May Increase Lower-Body Strength in Postmenopausal Women, Clinical Analysis Finds",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1BBQUdPbFlCQmhiQUtEODhJa1Qyb0xlZ0lnanFsY2xONE5oQmZ5WDZReEFlRHQ3TFJSUEFGdlZEclRtdkI4VkczYWV5bTkyc3lvbEx2N1lFd0xFTUhCT2NCdXNPRGlNV0t0Ym5mSjMyT2I2aXhFaEk4RHpNdVkyR3diangxMjY0QVE?oc=5",
-     "source": "헬스조선 (via Google News)",
-     "date": "2026-12-17T05:11:22+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Japan Creatine Beverages Market to Reach US$297.3 Million",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT25vSjJmRnhsbDdMN25UejRXeTZvSDh4LUdyZTRTVUFFZVp3U0NfVi14b3FtOHNPbU9mVm1VQ1JOdWQ0bnhzLWZzTGFUX2ZkUnUwMzNOSm9QczY0Z3o1cmZZR1RYVFA5RHJKSXpiTHI0M2ptbGtScVlGOEl1bkVabGJ6c05KQU8tckdSbDdpOFpwOEw3UXZyVg?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-16T17:02:53+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine Helped Adults 45 to 65 Gain Lean Tissue and Strength in 12 Weeks Without a Workout Program",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZndDQzhzaWNJaTJ3ZUsxVC0wZ0I4WEdOWkNfU25BWkFfQzNCOGoycTZ2WWdhNzJUODJ5aEJrOEdabzJUS1hJMk1rbXNDdFRpLWZQbUxEYzYwM29JSk9XMWlJYnZHUlg3eEtrRmMxQ3lEZGo4R3d6S2JIcFRPZ3UyLTVBa2hLX21YVFE0?oc=5",
-     "source": "Medical Daily (via Google News)",
-     "date": "2026-12-16T15:48:52+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Natural Elements selects Qura Creatine for premium creatine range",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlmZHR3Z1UwRDhPYlJFa1FpTFl2dHNuU3RGNWNOTjhKYkpibVpvb2MyY2J3d19YSFVyOFBWYVNHTlp2VjlnTEI0UjBzUEFxcVN0US02THFLRnRQLTd2Tkt6NVhLLXNkVkdQXzhnUUZDY1hsQ1M5Qk9pd04weTJhYTFRS2xSWVFCM1c0ZnFfUTRIekg4MjFmNw?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)",
-     "date": "2026-12-16T12:49:32+00:00",
      "category": "news",
      "summary": ""
     }
@@ -485,11 +421,11 @@
    "id": "protein",
    "label": "Protein",
    "group": "Ingredient",
-   "score": 43,
+   "score": 44,
    "direction": "up",
-   "growth": 1.86,
+   "growth": 1.93,
    "recent": 5,
-   "baseline": 20,
+   "baseline": 19,
    "recentSources": 3,
    "categories": [
     "news"
@@ -532,6 +468,110 @@
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaXptNEUxZThpdllmX3FIRjJ2cnYydUNtdHowTHRpclFXOU9KdEk3RjVESWRGXzV0MmFxQVI1RGdaeGRGbEJHN1BjUVpxcFFYTVczSmtFcHUzcnlQZGZBUHllTzFvMlhkNGE5Nm1fYk81alVJVXlqYnl3TGRsVXhvZENpMUdTQ2dUNUxMQk5BcVplZXZtTGZoVHJRa2taTUNkcUdjeC1nbnZ3NDduWEFJRkxBakNabkZsWGcyX0paUzBYY2swQU15V0N2dFRURFBBT1JvM1ZOamZxeGxhWWZUTw?oc=5",
      "source": "Big News Network.com (via Google News)",
      "date": "2026-12-15T06:16:00+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "omega-3",
+   "label": "Omega-3",
+   "group": "Ingredient",
+   "score": 42,
+   "direction": "up",
+   "growth": 2.0,
+   "recent": 3,
+   "baseline": 9,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Beyond Fish Oil: How Algal Omega-3s Are Reshaping Supplement Innovation",
+     "link": "https://www.nutritionaloutlook.com/view/beyond-fish-oil-how-algal-omega-3s-are-reshaping-supplement-innovation",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-17T18:42:00+00:00",
+     "category": "news",
+     "summary": "New Concordix® consumer research reveals emerging preferences and opportunities for next-generation omega-3 supplements."
+    },
+    {
+     "title": "3 Supplements Dietitians Recommend Pairing With Omega-3s",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTFZMZXF4XzdDNmxYNllGZlVxNFBGb1I5b3h3UjJibnlNN1ozSHFSc0VzZl9iT0JMX0FveW5Eb3lHZmNhYTRhalQtdWxZUE1mNHNBbnhsWGptS3gtUGhPUEhaVUhvQmJoUmVRRVVUeTJXcnM?oc=5",
+     "source": "Health.com (via Google News)",
+     "date": "2026-12-17T05:57:25+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Omega-3s: The key word is supply",
+     "link": "https://www.nutraingredients.com/Article/2026/12/15/omega-3s-the-key-word-is-supply/",
+     "source": "NutraIngredients",
+     "date": "2026-12-15T09:58:21+00:00",
+     "category": "news",
+     "summary": "In 2026, the omega-3 industry faces significant supply challenges due to the cancellation of Peru’s anchovy fishing season, disruptions in other global fisheries, and growing competition from the aquaculture sector. Companies are..."
+    }
+   ]
+  },
+  {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "score": 38,
+   "direction": "flat",
+   "growth": 0.85,
+   "recent": 12,
+   "baseline": 128,
+   "recentSources": 12,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Creatine, a Workout Supplement Ingredient, Emerges as Inhibitor That Prevents Freezing in Carbon Dioxide Transport Pipelines",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc2x2X2paS09XYm9GcWw3cG0tUjd5WmlMLWkwajduMG5OV3BHQWczMHpraGoweTBNay15YkMtVU9kSG15Q0hkbGFOQ2ZFWEExVTVKaVh1MGd4NFMtYktOcTU5SEtjUkhod2ZkeXNpX0JjMEd2aWc?oc=5",
+     "source": "BigGo Finance (via Google News)",
+     "date": "2026-12-17T09:29:52+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine: Benefits, dosage and whether it's right for you",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVpXbTR6Nk9ZdHdDVUpMQ3NVTjFCRVUtX3lfdmcwOFRtUTh1QUlNLUkxck9lX2JTMXkwTklBZHpLVDR1RHdXc2lHOGxwWXlzVk5raWF5UE9WdllwcllwZXM0MFVZTHREREtYM0ktMGZJeWc1SWdJYnJmVi1GUGltV3k0Wm1vRFB5SUtXVHdKdnFFWF9VMlZ6UkZvb2o4OFRqM0hsSVhn?oc=5",
+     "source": "Kent Online (via Google News)",
+     "date": "2026-12-17T09:23:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine May Increase Lower-Body Strength in Postmenopausal Women, Clinical Analysis Finds",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1BBQUdPbFlCQmhiQUtEODhJa1Qyb0xlZ0lnanFsY2xONE5oQmZ5WDZReEFlRHQ3TFJSUEFGdlZEclRtdkI4VkczYWV5bTkyc3lvbEx2N1lFd0xFTUhCT2NCdXNPRGlNV0t0Ym5mSjMyT2I2aXhFaEk4RHpNdVkyR3diangxMjY0QVE?oc=5",
+     "source": "헬스조선 (via Google News)",
+     "date": "2026-12-17T05:11:22+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Japan Creatine Beverages Market to Reach US$297.3 Million",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT25vSjJmRnhsbDdMN25UejRXeTZvSDh4LUdyZTRTVUFFZVp3U0NfVi14b3FtOHNPbU9mVm1VQ1JOdWQ0bnhzLWZzTGFUX2ZkUnUwMzNOSm9QczY0Z3o1cmZZR1RYVFA5RHJKSXpiTHI0M2ptbGtScVlGOEl1bkVabGJ6c05KQU8tckdSbDdpOFpwOEw3UXZyVg?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-16T17:02:53+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine Helped Adults 45 to 65 Gain Lean Tissue and Strength in 12 Weeks Without a Workout Program",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZndDQzhzaWNJaTJ3ZUsxVC0wZ0I4WEdOWkNfU25BWkFfQzNCOGoycTZ2WWdhNzJUODJ5aEJrOEdabzJUS1hJMk1rbXNDdFRpLWZQbUxEYzYwM29JSk9XMWlJYnZHUlg3eEtrRmMxQ3lEZGo4R3d6S2JIcFRPZ3UyLTVBa2hLX21YVFE0?oc=5",
+     "source": "Medical Daily (via Google News)",
+     "date": "2026-12-16T15:48:52+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Natural Elements selects Qura Creatine for premium creatine range",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlmZHR3Z1UwRDhPYlJFa1FpTFl2dHNuU3RGNWNOTjhKYkpibVpvb2MyY2J3d19YSFVyOFBWYVNHTlp2VjlnTEI0UjBzUEFxcVN0US02THFLRnRQLTd2Tkt6NVhLLXNkVkdQXzhnUUZDY1hsQ1M5Qk9pd04weTJhYTFRS2xSWVFCM1c0ZnFfUTRIekg4MjFmNw?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-16T12:49:32+00:00",
      "category": "news",
      "summary": ""
     }
@@ -606,11 +646,11 @@
    "id": "powders",
    "label": "Powders & drink mixes",
    "group": "Format",
-   "score": 38,
+   "score": 37,
    "direction": "flat",
-   "growth": 1.12,
+   "growth": 1.1,
    "recent": 4,
-   "baseline": 31,
+   "baseline": 32,
    "recentSources": 4,
    "categories": [
     "news",
@@ -647,6 +687,71 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQUJoRlI1M09JVTdzT2tERnVaM1YyZHU1b2pNaDhLbzM0eVJzMmlmNERNeDAzQmYxcTA0UExhRWktclg2c2YxSkJVVThKTWpBaGNrLUlyeVBFMlNvamd0NF9mVlNQZEdRZFZSQV9qWFJ6ZS1mTGVJYWxzN3NKUjdQZkJyM0ZQaHdUNFlZNmV4STRKTEttZC1mbGpBWE9OS1VmUFo3YXhIZm52Tkw3TTE4T3JNbjhTQVh5akxOYlI0YUJkdw?oc=5",
      "source": "IndexBox (via Google News)",
      "date": "2026-12-15T07:26:16+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "label": "Sleep",
+   "group": "Health area",
+   "score": 36,
+   "direction": "flat",
+   "growth": 1.03,
+   "recent": 6,
+   "baseline": 52,
+   "recentSources": 6,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "articles": [
+    {
+     "title": "The Truth About Magnesium and Sleep: Why Might the Most Popular Mineral Not Work the Way We Think It Does?",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHhfX3l6c0ZfdnNmTUdVbE45T0xyMkJKQm1GRDFxQ2k2cHREWXJmRnBiWElLdi00S1VoQ1hqQnRINDE3LTZvNmxQNG9PcjhtTWRvcXVVRU5adUV1b2VmTmlVd1lLM29xYUsybUNCSU5uaDUtU25WVVRJWGFlRjBQZ21ieVNOa01YcWNEbUFSSzExSUNLcG1xNjNycGFsc2pkeHBFRWJkQkVqYWtrcy0wbERiN1NGbTdyZXp0SW0xa3F1UHkxX3hJNldsZk5oUE1Yc1VOTGg5QTV0QXY2cWlYeWs5dXZPOGU4SHNZ?oc=5",
+     "source": "Kulturistika.com (via Google News)",
+     "date": "2026-12-17T07:50:31+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
+     "link": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/",
+     "source": "FoodNavigator",
+     "date": "2026-12-17T00:15:29+00:00",
+     "category": "news",
+     "summary": "UK-based Spacegoods is repositioning around functional coffee, targeting focus, energy, and sleep with its blend of Arabica beans, mushroom nootropics and plant-based adaptogens."
+    },
+    {
+     "title": "Alkermes pops on new data for sleep drug",
+     "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+     "source": "BioPharma Dive",
+     "date": "2026-12-16T17:14:00+00:00",
+     "category": "pharma",
+     "summary": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
+    },
+    {
+     "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
+     "source": "Fierce Biotech (via Google News)",
+     "date": "2026-12-16T15:00:00+00:00",
+     "category": "pharma",
+     "summary": ""
+    },
+    {
+     "title": "Does taking magnesium before bed help you sleep better? Doctor explains",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQck0zdW92VmZrYW9lNllkTnBXY0JTSGd0X0ZCeHBIVzRvUHJLeGlJX1FhNFBEZFV0aVFNRGQwcGg0OVJKV2lLMTJ6NDBXZlJPOV8wc0pFVkFwcXhPcVdVb2RrMXpyLXlGaXplU2hSUFhxTENvY0tMN2puN3RFRV84cGk3VmJaWHRzMm9UaTJvOWRLclZjbUl6Q0UxSEXSAaIBQVVfeXFMTWFBV0dqeGRXS21WOFBjeXd1U2ZIQ1lDQko0U2EzTmR0NGlETl8zdTU2Znk3VDNJOGU0YzVRVGxMZXpTa2FMVzdPWUE3WHBlOHhnMjZHV0tjUVp2V2hwRGh0b0RSR1ZWaWcyZ1dobUNpNGVrNHJwcFM5WHdEYVVFdm53V1ZKNWRPdXBoc0ZhbVI0V3ROSThUMnFITk5YVDl5dGlR?oc=5",
+     "source": "News9live (via Google News)",
+     "date": "2026-12-16T13:28:28+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Doc Talk | Magnesium For Insomnia: Does It Really Help You Fall Asleep Faster?",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXNzVlJiWkRtemZqVWJWN1VDa0tDUTNwX2FnYUJTaG45VFZRUmFXX3VhWE9NbUpScm4wcXViYnZFaG5nTGxjVTZPRWl1b0NObXEzVFlPMkdULTFqbDl2cjM5UDJaZkFiMFRKUzRTbjlDMmM3VjJhZWQyX1VmVGJhMXhpSGdTMURrQ2Y0SVAtWnpQQlFBdTMtUFhaYmdzdTRLbTd6T1dLOWlxRWNmdVF4SnJ30gG3AUFVX3lxTE1ROEVtWllGS2ZQSFVGNjFxVFZwSDVMRFcwMWVTYzVtWHpScVoxblJFWms2cTVyNlJJS2JOQm1vY1lRRVNpOUhaNzA4Qjd5NWhBS0JDbGpiTllVS2tCNkp5UWtyTm84TkZ1UFdvZllrY3gxZ3I2ZjMwSDFtQkhfSkNSVXdoaDIzWkpxbW5jazlkdHpybGk5MDZ6cUpVeXdvaHdBdUltNHc3T0RWeFJ5NWdvR1hSbDhNdw?oc=5",
+     "source": "ABP Live English (via Google News)",
+     "date": "2026-12-15T13:50:12+00:00",
      "category": "news",
      "summary": ""
     }
@@ -724,7 +829,7 @@
    "direction": "flat",
    "growth": 0.79,
    "recent": 10,
-   "baseline": 117,
+   "baseline": 116,
    "recentSources": 8,
    "categories": [
     "news"
@@ -777,95 +882,6 @@
      "date": "2026-12-15T16:14:05+00:00",
      "category": "news",
      "summary": "Probiota Americas 2027 will be held June 9–11 at Encore Boston Harbor, focusing on advances in probiotics, prebiotics, and the microbiome industry, including scientific, business, and regulatory topics."
-    }
-   ]
-  },
-  {
-   "id": "sleep",
-   "label": "Sleep",
-   "group": "Health area",
-   "score": 25,
-   "direction": "flat",
-   "growth": 0.89,
-   "recent": 5,
-   "baseline": 52,
-   "recentSources": 5,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "articles": [
-    {
-     "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
-     "link": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/",
-     "source": "FoodNavigator",
-     "date": "2026-12-17T00:15:29+00:00",
-     "category": "news",
-     "summary": "UK-based Spacegoods is repositioning around functional coffee, targeting focus, energy, and sleep with its blend of Arabica beans, mushroom nootropics and plant-based adaptogens."
-    },
-    {
-     "title": "Alkermes pops on new data for sleep drug",
-     "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-     "source": "BioPharma Dive",
-     "date": "2026-12-16T17:14:00+00:00",
-     "category": "pharma",
-     "summary": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-    },
-    {
-     "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
-     "source": "Fierce Biotech (via Google News)",
-     "date": "2026-12-16T15:00:00+00:00",
-     "category": "pharma",
-     "summary": ""
-    },
-    {
-     "title": "Does taking magnesium before bed help you sleep better? Doctor explains",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQck0zdW92VmZrYW9lNllkTnBXY0JTSGd0X0ZCeHBIVzRvUHJLeGlJX1FhNFBEZFV0aVFNRGQwcGg0OVJKV2lLMTJ6NDBXZlJPOV8wc0pFVkFwcXhPcVdVb2RrMXpyLXlGaXplU2hSUFhxTENvY0tMN2puN3RFRV84cGk3VmJaWHRzMm9UaTJvOWRLclZjbUl6Q0UxSEXSAaIBQVVfeXFMTWFBV0dqeGRXS21WOFBjeXd1U2ZIQ1lDQko0U2EzTmR0NGlETl8zdTU2Znk3VDNJOGU0YzVRVGxMZXpTa2FMVzdPWUE3WHBlOHhnMjZHV0tjUVp2V2hwRGh0b0RSR1ZWaWcyZ1dobUNpNGVrNHJwcFM5WHdEYVVFdm53V1ZKNWRPdXBoc0ZhbVI0V3ROSThUMnFITk5YVDl5dGlR?oc=5",
-     "source": "News9live (via Google News)",
-     "date": "2026-12-16T13:28:28+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Doc Talk | Magnesium For Insomnia: Does It Really Help You Fall Asleep Faster?",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXNzVlJiWkRtemZqVWJWN1VDa0tDUTNwX2FnYUJTaG45VFZRUmFXX3VhWE9NbUpScm4wcXViYnZFaG5nTGxjVTZPRWl1b0NObXEzVFlPMkdULTFqbDl2cjM5UDJaZkFiMFRKUzRTbjlDMmM3VjJhZWQyX1VmVGJhMXhpSGdTMURrQ2Y0SVAtWnpQQlFBdTMtUFhaYmdzdTRLbTd6T1dLOWlxRWNmdVF4SnJ30gG3AUFVX3lxTE1ROEVtWllGS2ZQSFVGNjFxVFZwSDVMRFcwMWVTYzVtWHpScVoxblJFWms2cTVyNlJJS2JOQm1vY1lRRVNpOUhaNzA4Qjd5NWhBS0JDbGpiTllVS2tCNkp5UWtyTm84TkZ1UFdvZllrY3gxZ3I2ZjMwSDFtQkhfSkNSVXdoaDIzWkpxbW5jazlkdHpybGk5MDZ6cUpVeXdvaHdBdUltNHc3T0RWeFJ5NWdvR1hSbDhNdw?oc=5",
-     "source": "ABP Live English (via Google News)",
-     "date": "2026-12-15T13:50:12+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "omega-3",
-   "label": "Omega-3",
-   "group": "Ingredient",
-   "score": 25,
-   "direction": "up",
-   "growth": 1.5,
-   "recent": 2,
-   "baseline": 9,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "3 Supplements Dietitians Recommend Pairing With Omega-3s",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTFZMZXF4XzdDNmxYNllGZlVxNFBGb1I5b3h3UjJibnlNN1ozSHFSc0VzZl9iT0JMX0FveW5Eb3lHZmNhYTRhalQtdWxZUE1mNHNBbnhsWGptS3gtUGhPUEhaVUhvQmJoUmVRRVVUeTJXcnM?oc=5",
-     "source": "Health.com (via Google News)",
-     "date": "2026-12-17T05:57:25+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Omega-3s: The key word is supply",
-     "link": "https://www.nutraingredients.com/Article/2026/12/15/omega-3s-the-key-word-is-supply/",
-     "source": "NutraIngredients",
-     "date": "2026-12-15T09:58:21+00:00",
-     "category": "news",
-     "summary": "In 2026, the omega-3 industry faces significant supply challenges due to the cancellation of Peru’s anchovy fishing season, disruptions in other global fisheries, and growing competition from the aquaculture sector. Companies are..."
     }
    ]
   }
