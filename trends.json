@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:59:12.447630Z",
+ "generatedAt": "2026-12-19T20:14:38.013014Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -276,13 +276,13 @@
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 38,
+   "score": 43,
    "direction": "flat",
-   "growth": 0.86,
-   "recent": 12,
-   "baseline": 127,
-   "mentions": 139,
-   "sources": 87,
+   "growth": 0.92,
+   "recent": 13,
+   "baseline": 128,
+   "mentions": 141,
+   "sources": 88,
    "recentSources": 10,
    "categories": [
     "news"
@@ -301,23 +301,23 @@
     6,
     6,
     3,
-    2
+    4
    ],
    "examples": [
+    {
+     "title": "What creatine actually does to your body and the daily dose this doctor recommends",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFDYW9xc3p3YkVkLXFsbklBR251bi1oZFBfMUFibm9iWnU0WTFKU2dOOVlXQi16QVdHMWxWeUc1bzQtTUN2VUZvcV9uS1RDWnBULWNDTkZmZTBMNVMtQnNYMWJzTVltem95REFqQ2FMVlA4UDQydFNkYXdJVWw3WEs1bnAyNG53M2U1YzlHY3l4OHk0U0tOemNLUnQ3MUY2UHF5SnN3ejIwbXhXSTBSeWhaWTUxRi1odER2ZVJ2UTE1SmJmZWN4dGkyeHRuNGVCVE9VdFhqT1dmbmNkWWJUNXhueUg?oc=5",
+     "source": "The Australian (via Google News)"
+    },
+    {
+     "title": "Naughty Boy Creatine Gummies in Lemon Sours and Peach Sweets",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tc0RUMjg5cS1oNVBsVVFKR0dPQkpDOEhHb1NHSHdNanp4djVhU3BZTmJfVUt0VVlRZ1gxZnRaNnF6MlJBUnhhSlJSS1oxTTlKcUcxRjh3V0lkTVhWb2dtczNjZWdyTWlqNWwzQnVn?oc=5",
+     "source": "Stack3d (via Google News)"
+    },
     {
      "title": "Your Health, Your Choice: Explaining creatine and its benefits",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkpCRlRoNmNHSEtPSHVKRktQLWRiMERsWmZibG1jMEpsejN3aTR6UHhiNW5makg4WV9XZ09NZkNacGRDeFpzWGU2eFMxWGJNM1VFVHh4QjJKeGFGT1E1S1Bfa1BDVVdQVmlVbWlhb1Y2LUsxME5iSlltYU1INWE4UnNjUWw4d1lJdHVKa2FR?oc=5",
      "source": "Somerset County Gazette (via Google News)"
-    },
-    {
-     "title": "Your Health, Your Choice: What you need to know about creatine",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNG04el93ZW92cjhOUXAtR0JJV1B0WUZPYVdXWlVTc2lQQTVFNGdNdlpub0hxVFl4M2c2WV9LbHZCWWVVSjR3V3Z0QTE5VVpkUDhNYjBkS2hYQnkwQVh5T294OEZTMkJIX0Q2TXkyMVBzWlpkblpFUVhvWGdWM1hDTFFHNHNRV0o4M1lpR05IV09nck4yQkE?oc=5",
-     "source": "Chard and Ilminster News (via Google News)"
-    },
-    {
-     "title": "ProFuel debuts Creatine Ultra Fine 500 Mesh in a 1kg pouch",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yM2pfUXl5VjQweFM3cExhZ3JxaFVUeWlnRVVmX0toVWM0eFpsdFdhSWZsNmFQVzVEckUtSjVnS0hOa0p2ZWZ1bnRqWE9FUjZFcWNzbmt5Wm05SEFOQ1JOSWVlcFYtQ18yQ0hLcldWX0xXVDdyNnNTUQ?oc=5",
-     "source": "Stack3d (via Google News)"
     }
    ]
   },
@@ -658,17 +658,67 @@
    ]
   },
   {
+   "id": "gummies",
+   "label": "Gummies",
+   "group": "Format",
+   "kind": "topic",
+   "score": 12,
+   "direction": "flat",
+   "growth": 1.0,
+   "recent": 3,
+   "baseline": 27,
+   "mentions": 30,
+   "sources": 17,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Naughty Boy Creatine Gummies in Lemon Sours and Peach Sweets",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tc0RUMjg5cS1oNVBsVVFKR0dPQkpDOEhHb1NHSHdNanp4djVhU3BZTmJfVUt0VVlRZ1gxZnRaNnF6MlJBUnhhSlJSS1oxTTlKcUcxRjh3V0lkTVhWb2dtczNjZWdyTWlqNWwzQnVn?oc=5",
+     "source": "Stack3d (via Google News)"
+    },
+    {
+     "title": "Lemme Gummies for Women: Our Dietitian's Take On 6 of Them",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pV3dLTjdaRXd4V2tUV2NMdDR3dlk1bFl2MU1YSlNjNXVXZUxSejFFVWdSOFNuVENoVXNVanppLXFGaXBEXzJidmtuazQyLTN3UUN4Q1VDZFhJajc4VUFyWXJoZFpua3JFcTd4eHYwYkdRSWxxVmJPZzFkVQ?oc=5",
+     "source": "Healthline (via Google News)"
+    },
+    {
+     "title": "Kardashian gummy supplement brand sold for reported £1bn | The Guardian - newspaper",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFZNX0Z4YkxYSTQ1bGY1NkJuRmJsdFVQMk9zVGlMVG1HaGhMNDNTY1h5dzhKblE4aWFyQi1YckRjdUw4U2xmNlotb2xUZ1VXOGx3eXdROXBSa1BiX0g3R0MyZ3liQTJxUm5aT0RVU1RTM3duckwwbU1mVmJqdGZfT1NOb184bVk5OG5TUzdiaXdVM2pPVUFYY0JMZkJ5Rm9jVGJ4UlJxSHhFXzRLVUhB?oc=5",
+     "source": "Magzter (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "probiotics",
    "label": "Probiotics",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 8,
+   "score": 9,
    "direction": "down",
-   "growth": 0.58,
+   "growth": 0.59,
    "recent": 7,
-   "baseline": 115,
-   "mentions": 122,
-   "sources": 58,
+   "baseline": 113,
+   "mentions": 120,
+   "sources": 57,
    "recentSources": 7,
    "categories": [
     "news"
@@ -704,6 +754,57 @@
      "title": "Is rising probiotic use coming at the expense of high-fibre foods?",
      "link": "https://www.vitafoodsinsights.com/probiotics-prebiotics-postbiotics/is-rising-probiotic-use-coming-at-the-expense-of-high-fibre-foods-",
      "source": "Vitafoods Insights"
+    }
+   ]
+  },
+  {
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
+   "kind": "topic",
+   "score": 9,
+   "direction": "flat",
+   "growth": 0.84,
+   "recent": 3,
+   "baseline": 34,
+   "mentions": 37,
+   "sources": 11,
+   "recentSources": 2,
+   "categories": [
+    "pharma",
+    "regulatory"
+   ],
+   "spark": [
+    0,
+    3,
+    0,
+    4,
+    2,
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+     "source": "FDA recalls"
+    },
+    {
+     "title": "Granules recalls hypertension drugs for high levels of the carcinogen nitrosamine",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEFJM1QybWFXOHJMUndSQngxU0xXcmNydDhYcHpUd0JySGNwdjlsWVY0UTFlTDF5c3FNcVMxMVNja05sSnhVTUhYRldDUU14R2RPTUZGQUVWNnFmTTBfdzJBb2JJWUI5UFN3UURFVUVTakdDTEh1V2xTVnh6MVFxSlRhN1JjTWdiRW5iblZHeEVTempkZXQ3cEl1TUQtV3BSek5Qc0sxSnlBa1ZEaF9VYmpUTQ?oc=5",
+     "source": "Fierce Pharma (via Google News)"
+    },
+    {
+     "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+     "source": "FDA recalls"
     }
    ]
   },
@@ -809,10 +910,10 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.63,
+   "growth": 0.62,
    "recent": 3,
-   "baseline": 48,
-   "mentions": 51,
+   "baseline": 49,
+   "mentions": 52,
    "sources": 25,
    "recentSources": 3,
    "categories": [
@@ -854,147 +955,6 @@
    ]
   },
   {
-   "id": "sleep",
-   "label": "Sleep",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.59,
-   "recent": 3,
-   "baseline": 52,
-   "mentions": 55,
-   "sources": 44,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    4,
-    5,
-    8,
-    4,
-    2,
-    2,
-    2,
-    0,
-    1,
-    3,
-    2,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "The Truth About Magnesium and Sleep: Why Might the Most Popular Mineral Not Work the Way We Think It Does?",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHhfX3l6c0ZfdnNmTUdVbE45T0xyMkJKQm1GRDFxQ2k2cHREWXJmRnBiWElLdi00S1VoQ1hqQnRINDE3LTZvNmxQNG9PcjhtTWRvcXVVRU5adUV1b2VmTmlVd1lLM29xYUsybUNCSU5uaDUtU25WVVRJWGFlRjBQZ21ieVNOa01YcWNEbUFSSzExSUNLcG1xNjNycGFsc2pkeHBFRWJkQkVqYWtrcy0wbERiN1NGbTdyZXp0SW0xa3F1UHkxX3hJNldsZk5oUE1Yc1VOTGg5QTV0QXY2cWlYeWs5dXZPOGU4SHNZ?oc=5",
-     "source": "Kulturistika.com (via Google News)"
-    },
-    {
-     "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
-     "link": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/",
-     "source": "FoodNavigator"
-    },
-    {
-     "title": "Alkermes pops on new data for sleep drug",
-     "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-     "source": "BioPharma Dive"
-    }
-   ]
-  },
-  {
-   "id": "gummies",
-   "label": "Gummies",
-   "group": "Format",
-   "kind": "topic",
-   "score": 0,
-   "direction": "flat",
-   "growth": 0.75,
-   "recent": 2,
-   "baseline": 27,
-   "mentions": 29,
-   "sources": 17,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    0,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    3,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Lemme Gummies for Women: Our Dietitian's Take On 6 of Them",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pV3dLTjdaRXd4V2tUV2NMdDR3dlk1bFl2MU1YSlNjNXVXZUxSejFFVWdSOFNuVENoVXNVanppLXFGaXBEXzJidmtuazQyLTN3UUN4Q1VDZFhJajc4VUFyWXJoZFpua3JFcTd4eHYwYkdRSWxxVmJPZzFkVQ?oc=5",
-     "source": "Healthline (via Google News)"
-    },
-    {
-     "title": "Kardashian gummy supplement brand sold for reported £1bn | The Guardian - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFZNX0Z4YkxYSTQ1bGY1NkJuRmJsdFVQMk9zVGlMVG1HaGhMNDNTY1h5dzhKblE4aWFyQi1YckRjdUw4U2xmNlotb2xUZ1VXOGx3eXdROXBSa1BiX0g3R0MyZ3liQTJxUm5aT0RVU1RTM3duckwwbU1mVmJqdGZfT1NOb184bVk5OG5TUzdiaXdVM2pPVUFYY0JMZkJ5Rm9jVGJ4UlJxSHhFXzRLVUhB?oc=5",
-     "source": "Magzter (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.63,
-   "recent": 2,
-   "baseline": 34,
-   "mentions": 36,
-   "sources": 11,
-   "recentSources": 1,
-   "categories": [
-    "regulatory"
-   ],
-   "spark": [
-    0,
-    3,
-    0,
-    4,
-    2,
-    1,
-    0,
-    0,
-    1,
-    2,
-    1,
-    1,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "source": "FDA recalls"
-    },
-    {
-     "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-     "source": "FDA recalls"
-    }
-   ]
-  },
-  {
    "id": "magnesium",
    "label": "Magnesium",
    "group": "Ingredient",
@@ -1003,9 +963,9 @@
    "direction": "down",
    "growth": 0.34,
    "recent": 2,
-   "baseline": 71,
-   "mentions": 73,
-   "sources": 60,
+   "baseline": 70,
+   "mentions": 72,
+   "sources": 59,
    "recentSources": 2,
    "categories": [
     "news"
@@ -1085,46 +1045,46 @@
    ]
   },
   {
-   "id": "protein",
-   "label": "Protein",
-   "group": "Ingredient",
+   "id": "sleep",
+   "label": "Sleep",
+   "group": "Health area",
    "kind": "topic",
    "score": 0,
-   "direction": "flat",
-   "growth": 0.93,
+   "direction": "down",
+   "growth": 0.44,
    "recent": 2,
-   "baseline": 20,
-   "mentions": 22,
-   "sources": 14,
-   "recentSources": 1,
+   "baseline": 52,
+   "mentions": 54,
+   "sources": 43,
+   "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
+    4,
+    5,
+    8,
+    4,
     2,
     2,
+    2,
+    0,
     1,
+    3,
+    2,
     0,
     0
    ],
    "examples": [
     {
-     "title": "Drink Wholesome: From stomach upsets to protein shakes for sensitive guts",
-     "link": "https://www.foodnavigator.com/Article/2026/12/17/drink-wholesome-from-stomach-upsets-to-protein-shakes-for-sensitive-guts/",
-     "source": "FoodNavigator"
+     "title": "The Truth About Magnesium and Sleep: Why Might the Most Popular Mineral Not Work the Way We Think It Does?",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHhfX3l6c0ZfdnNmTUdVbE45T0xyMkJKQm1GRDFxQ2k2cHREWXJmRnBiWElLdi00S1VoQ1hqQnRINDE3LTZvNmxQNG9PcjhtTWRvcXVVRU5adUV1b2VmTmlVd1lLM29xYUsybUNCSU5uaDUtU25WVVRJWGFlRjBQZ21ieVNOa01YcWNEbUFSSzExSUNLcG1xNjNycGFsc2pkeHBFRWJkQkVqYWtrcy0wbERiN1NGbTdyZXp0SW0xa3F1UHkxX3hJNldsZk5oUE1Yc1VOTGg5QTV0QXY2cWlYeWs5dXZPOGU4SHNZ?oc=5",
+     "source": "Kulturistika.com (via Google News)"
     },
     {
-     "title": "UPF paradox: Why protein bars don’t always win over chocolate",
-     "link": "https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/",
+     "title": "Beyond mushrooms: Spacegoods bets on functional coffee for growth",
+     "link": "https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/",
      "source": "FoodNavigator"
     }
    ]
@@ -1132,6 +1092,31 @@
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "71f4e0c4",
+   "title": "What creatine actually does to your body and the daily dose this doctor recommends",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFDYW9xc3p3YkVkLXFsbklBR251bi1oZFBfMUFibm9iWnU0WTFKU2dOOVlXQi16QVdHMWxWeUc1bzQtTUN2VUZvcV9uS1RDWnBULWNDTkZmZTBMNVMtQnNYMWJzTVltem95REFqQ2FMVlA4UDQydFNkYXdJVWw3WEs1bnAyNG53M2U1YzlHY3l4OHk0U0tOemNLUnQ3MUY2UHF5SnN3ejIwbXhXSTBSeWhaWTUxRi1odER2ZVJ2UTE1SmJmZWN4dGkyeHRuNGVCVE9VdFhqT1dmbmNkWWJUNXhueUg?oc=5",
+   "date": "2026-12-19T18:36:16+00:00",
+   "source": "The Australian (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine"
+   ]
+  },
+  {
+   "id": "31e9007e",
+   "title": "Naughty Boy Creatine Gummies in Lemon Sours and Peach Sweets",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tc0RUMjg5cS1oNVBsVVFKR0dPQkpDOEhHb1NHSHdNanp4djVhU3BZTmJfVUt0VVlRZ1gxZnRaNnF6MlJBUnhhSlJSS1oxTTlKcUcxRjh3V0lkTVhWb2dtczNjZWdyTWlqNWwzQnVn?oc=5",
+   "date": "2026-12-19T15:39:00+00:00",
+   "source": "Stack3d (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine",
+    "gummies"
+   ]
+  },
   {
    "id": "5f458909",
    "title": "First Day's newest supplements are here, and they're up to 52% off",
@@ -1366,6 +1351,16 @@
    "source": "STAT",
    "category": "pharma",
    "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+   "topics": []
+  },
+  {
+   "id": "6301c3c1",
+   "title": "Shine banks $300m to power fusion tech for isotope production",
+   "link": "https://www.pharmaceutical-technology.com/news/shine-300m-series-f-fusion-isotope-facility-build/",
+   "date": "2026-12-18T17:05:43+00:00",
+   "source": "Pharmaceutical Technology",
+   "category": "pharma",
+   "summary": "Shine secures this financial backing as therapeutic radiopharmaceuticals go nuclear in the oncology space.",
    "topics": []
   },
   {
@@ -2385,6 +2380,18 @@
    "category": "pharma",
    "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
    "topics": []
+  },
+  {
+   "id": "4df15baa",
+   "title": "Granules recalls hypertension drugs for high levels of the carcinogen nitrosamine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEFJM1QybWFXOHJMUndSQngxU0xXcmNydDhYcHpUd0JySGNwdjlsWVY0UTFlTDF5c3FNcVMxMVNja05sSnhVTUhYRldDUU14R2RPTUZGQUVWNnFmTTBfdzJBb2JJWUI5UFN3UURFVUVTakdDTEh1V2xTVnh6MVFxSlRhN1JjTWdiRW5iblZHeEVTempkZXQ3cEl1TUQtV3BSek5Qc0sxSnlBa1ZEaF9VYmpUTQ?oc=5",
+   "date": "2026-12-17T13:50:05+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": [
+    "recalls"
+   ]
   },
   {
    "id": "ae2448c2",
@@ -4405,49 +4412,9 @@
    "category": "news",
    "summary": "In 2026, the Canadian Health Food Association (CHFA) focused on strengthening the competitiveness of Canada’s natural health product (NHP) industry amid rising regulatory costs and ongoing market challenges. Through research and...",
    "topics": []
-  },
-  {
-   "id": "71c89da3",
-   "title": "Congress bans disability discrimination in organ transplants",
-   "link": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/",
-   "date": "2026-12-15T15:24:11+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
-   "topics": []
-  },
-  {
-   "id": "01e57cd7",
-   "title": "STAT+: Major health package is in Senate’s hands",
-   "link": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/",
-   "date": "2026-12-15T15:04:02+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
-   "topics": []
-  },
-  {
-   "id": "1eb48b5f",
-   "title": "Life Time Makes Holiday Gifting Easy with 5 LTH Supplement Essentials",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeS1KNlptZDI4bm1icVlRNTJkaGQ0MDNGSE5KWnVrSm85V2xkWUsxd2VSa29oUjlnRTROeWJacmI0aVVyWlJuNndpWWZ0LUFxczJ3ODRqRlFydXBMWXVpY2xFYUYwY0xqdmpndlFaRUFuQnMtR0lkTS0zckRRY3JWMWdSVFR5dk0xX2UwWVBpNkFJbEM1dVJBVDkya1B2WW1kYlVKa19IN25ldUhaS3JJZFBn?oc=5",
-   "date": "2026-12-15T15:04:00+00:00",
-   "source": "Nasdaq (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "9ab448bb",
-   "title": "STAT+: The top earning health tech CEOs",
-   "link": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/",
-   "date": "2026-12-15T14:53:45+00:00",
-   "source": "STAT",
-   "category": "pharma",
-   "summary": "In this edition of STAT's Health Tech: Top health tech CEO pay, Nobel laureate David Baker faces allegations of fake data, and more",
-   "topics": []
   }
  ],
- "itemCount": 2227,
+ "itemCount": 2219,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4502,7 +4469,7 @@
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 77,
+   "items": 80,
    "new": 0
   },
   {
@@ -4511,22 +4478,22 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 91,
-   "new": 1
+   "items": 90,
+   "new": 2
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 45,
+   "items": 44,
    "new": 0
   },
   {
@@ -4534,8 +4501,8 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 82,
-   "new": 1
+   "items": 84,
+   "new": 0
   },
   {
    "name": "Google News: GLP-1 supplements",
@@ -4543,7 +4510,7 @@
    "category": "news",
    "ok": true,
    "items": 67,
-   "new": 2
+   "new": 1
   },
   {
    "name": "BioPharma Dive",
@@ -4575,7 +4542,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: Fierce Pharma / Fierce Biotech",
@@ -4583,7 +4550,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 1
   },
   {
    "name": "FDA press releases",
