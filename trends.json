@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:15:14.883122Z",
+ "generatedAt": "2026-12-19T06:14:08.650483Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -71,13 +71,13 @@
    "label": "Gut health",
    "group": "Health area",
    "kind": "topic",
-   "score": 85,
+   "score": 79,
    "direction": "up",
-   "growth": 1.9,
-   "recent": 18,
-   "baseline": 81,
-   "mentions": 99,
-   "sources": 45,
+   "growth": 1.76,
+   "recent": 17,
+   "baseline": 83,
+   "mentions": 100,
+   "sources": 46,
    "recentSources": 10,
    "categories": [
     "news"
@@ -173,13 +173,13 @@
    "label": "Skin, hair & beauty",
    "group": "Health area",
    "kind": "topic",
-   "score": 50,
+   "score": 51,
    "direction": "up",
-   "growth": 1.62,
+   "growth": 1.66,
    "recent": 6,
-   "baseline": 30,
-   "mentions": 36,
-   "sources": 26,
+   "baseline": 29,
+   "mentions": 35,
+   "sources": 25,
    "recentSources": 4,
    "categories": [
     "news",
@@ -216,6 +216,108 @@
      "title": "Beautrition: Is the beauty-from-within trend more than skin deep?",
      "link": "https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/",
      "source": "FoodNavigator"
+    }
+   ]
+  },
+  {
+   "id": "gummies",
+   "label": "Gummies",
+   "group": "Format",
+   "kind": "topic",
+   "score": 51,
+   "direction": "up",
+   "growth": 1.64,
+   "recent": 5,
+   "baseline": 24,
+   "mentions": 29,
+   "sources": 17,
+   "recentSources": 5,
+   "categories": [
+    "news",
+    "sa"
+   ],
+   "spark": [
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Lemme Gummies for Women: Our Dietitian's Take On 6 of Them",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pV3dLTjdaRXd4V2tUV2NMdDR3dlk1bFl2MU1YSlNjNXVXZUxSejFFVWdSOFNuVENoVXNVanppLXFGaXBEXzJidmtuazQyLTN3UUN4Q1VDZFhJajc4VUFyWXJoZFpua3JFcTd4eHYwYkdRSWxxVmJPZzFkVQ?oc=5",
+     "source": "Healthline (via Google News)"
+    },
+    {
+     "title": "Kardashian gummy supplement brand sold for reported £1bn | The Guardian - newspaper",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFZNX0Z4YkxYSTQ1bGY1NkJuRmJsdFVQMk9zVGlMVG1HaGhMNDNTY1h5dzhKblE4aWFyQi1YckRjdUw4U2xmNlotb2xUZ1VXOGx3eXdROXBSa1BiX0g3R0MyZ3liQTJxUm5aT0RVU1RTM3duckwwbU1mVmJqdGZfT1NOb184bVk5OG5TUzdiaXdVM2pPVUFYY0JMZkJ5Rm9jVGJ4UlJxSHhFXzRLVUhB?oc=5",
+     "source": "Magzter (via Google News)"
+    },
+    {
+     "title": "Kourtney Kardashian Barker's Lemme grew from 3 gummies to a sale",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUVjQXYxbGtvT2VaNHBrMXNGNk9kVTJydmhUbTRtcHhVSTNNSmtEMFpPc0dmdlhtQ0tLZmRSczJfbWFnSzlsc3NiN3dRQ09mbU4yTUVlelFJS2J1QW1kN1dZQVN3Ni10N1ZUdDFiamNKZFRlNkU0ckVhZEhCeUJheGxCMkFJMGkzcTg0?oc=5",
+     "source": "qz.com (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
+   "kind": "topic",
+   "score": 47,
+   "direction": "flat",
+   "growth": 0.96,
+   "recent": 10,
+   "baseline": 94,
+   "mentions": 104,
+   "sources": 49,
+   "recentSources": 9,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    8,
+    3,
+    3,
+    5,
+    8,
+    0,
+    1,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Novo to undercut Lilly on price with new obesity drug",
+     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+     "source": "BioPharma Dive"
+    },
+    {
+     "title": "The Outlook on Active Nutrition 2026 Recap",
+     "link": "https://www.nutritionaloutlook.com/view/the-outlook-on-active-nutrition-2026-recap",
+     "source": "Nutritional Outlook"
+    },
+    {
+     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
+     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
+     "source": "NutraIngredients"
     }
    ]
   },
@@ -266,57 +368,6 @@
    ]
   },
   {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
-   "kind": "topic",
-   "score": 42,
-   "direction": "flat",
-   "growth": 0.88,
-   "recent": 9,
-   "baseline": 93,
-   "mentions": 102,
-   "sources": 47,
-   "recentSources": 8,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    8,
-    3,
-    3,
-    5,
-    8,
-    0,
-    1,
-    3,
-    4,
-    2,
-    4,
-    3,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Novo to undercut Lilly on price with new obesity drug",
-     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-     "source": "BioPharma Dive"
-    },
-    {
-     "title": "The Outlook on Active Nutrition 2026 Recap",
-     "link": "https://www.nutritionaloutlook.com/view/the-outlook-on-active-nutrition-2026-recap",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
-     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
-     "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
@@ -346,9 +397,14 @@
     6,
     4,
     3,
-    0
+    1
    ],
    "examples": [
+    {
+     "title": "Your Health, Your Choice: Explaining creatine and its benefits",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkpCRlRoNmNHSEtPSHVKRktQLWRiMERsWmZibG1jMEpsejN3aTR6UHhiNW5makg4WV9XZ09NZkNacGRDeFpzWGU2eFMxWGJNM1VFVHh4QjJKeGFGT1E1S1Bfa1BDVVdQVmlVbWlhb1Y2LUsxME5iSlltYU1INWE4UnNjUWw4d1lJdHVKa2FR?oc=5",
+     "source": "Somerset County Gazette (via Google News)"
+    },
     {
      "title": "ProFuel debuts Creatine Ultra Fine 500 Mesh in a 1kg pouch",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yM2pfUXl5VjQweFM3cExhZ3JxaFVUeWlnRVVmX0toVWM0eFpsdFdhSWZsNmFQVzVEckUtSjVnS0hOa0p2ZWZ1bnRqWE9FUjZFcWNzbmt5Wm05SEFOQ1JOSWVlcFYtQ18yQ0hLcldWX0xXVDdyNnNTUQ?oc=5",
@@ -358,62 +414,6 @@
      "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
      "source": "Harper's BAZAAR (via Google News)"
-    },
-    {
-     "title": "Real Pharm expands Creatine Candy with Wild Strawberry",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JblpURGs5aWRPYmxUb1VaTUdZbTFCNkNiMVN2VzVXNEhYRDdZYmJNRVVVVVpabnJ6OWM0UmZuOFV0RnpLdVd1T3hNSGlfZFFCSy1YUjNMQzVsZGxnMlZ2RW9hYnJJOEFPejJNWDFCb0pTUTZOcUFTQnFFR3Q4S0U?oc=5",
-     "source": "Stack3d (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "gummies",
-   "label": "Gummies",
-   "group": "Format",
-   "kind": "topic",
-   "score": 38,
-   "direction": "flat",
-   "growth": 1.36,
-   "recent": 4,
-   "baseline": 24,
-   "mentions": 28,
-   "sources": 16,
-   "recentSources": 4,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "spark": [
-    0,
-    0,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    3,
-    1,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Kardashian gummy supplement brand sold for reported £1bn | The Guardian - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFZNX0Z4YkxYSTQ1bGY1NkJuRmJsdFVQMk9zVGlMVG1HaGhMNDNTY1h5dzhKblE4aWFyQi1YckRjdUw4U2xmNlotb2xUZ1VXOGx3eXdROXBSa1BiX0g3R0MyZ3liQTJxUm5aT0RVU1RTM3duckwwbU1mVmJqdGZfT1NOb184bVk5OG5TUzdiaXdVM2pPVUFYY0JMZkJ5Rm9jVGJ4UlJxSHhFXzRLVUhB?oc=5",
-     "source": "Magzter (via Google News)"
-    },
-    {
-     "title": "Kourtney Kardashian Barker's Lemme grew from 3 gummies to a sale",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUVjQXYxbGtvT2VaNHBrMXNGNk9kVTJydmhUbTRtcHhVSTNNSmtEMFpPc0dmdlhtQ0tLZmRSczJfbWFnSzlsc3NiN3dRQ09mbU4yTUVlelFJS2J1QW1kN1dZQVN3Ni10N1ZUdDFiamNKZFRlNkU0ckVhZEhCeUJheGxCMkFJMGkzcTg0?oc=5",
-     "source": "qz.com (via Google News)"
-    },
-    {
-     "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNzlSdkItNG9BMWZWRE44SmNpM2FKWVpQRkZYd3NqWThfcHk1QS1IN2tac19uNjRvcFlCRG1Ub0lyYXh0M2ZxczdCaWFRZlRQSW5pQjlnaGltNGo2SWdPLTRjYkM3V1pSVnVCZzJ4aEU3dkFCQ1JKdnhEYUVOYnQ4RW0zWnhPWEtuMlFqZEpyTV9meGE3MFdrUFVFV2FZbkI1Mi10VmFTOUVNcjYtMHFOa3BUa2trcjJZVXc?oc=5",
-     "source": "The Guardian (via Google News)"
     }
    ]
   },
@@ -611,56 +611,6 @@
      "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
      "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
      "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
-   "id": "collagen",
-   "label": "Collagen",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 30,
-   "direction": "flat",
-   "growth": 0.96,
-   "recent": 7,
-   "baseline": 66,
-   "mentions": 73,
-   "sources": 59,
-   "recentSources": 7,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    4,
-    2,
-    0,
-    4,
-    2,
-    4,
-    3,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Beautrition: Is the beauty-from-within trend more than skin deep?",
-     "link": "https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/",
-     "source": "FoodNavigator"
-    },
-    {
-     "title": "Spate forecasts beauty-from-within supplement trends for 2027",
-     "link": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Collagen supplements for joints: Do they help arthritis or joint pain?",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5",
-     "source": "Harvard Health (via Google News)"
     }
    ]
   },
@@ -906,6 +856,56 @@
    ]
   },
   {
+   "id": "collagen",
+   "label": "Collagen",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 18,
+   "direction": "flat",
+   "growth": 0.82,
+   "recent": 6,
+   "baseline": 68,
+   "mentions": 74,
+   "sources": 60,
+   "recentSources": 6,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    2,
+    0,
+    4,
+    2,
+    4,
+    3,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Beautrition: Is the beauty-from-within trend more than skin deep?",
+     "link": "https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/",
+     "source": "FoodNavigator"
+    },
+    {
+     "title": "Spate forecasts beauty-from-within supplement trends for 2027",
+     "link": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "Collagen supplements for joints: Do they help arthritis or joint pain?",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5",
+     "source": "Harvard Health (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "longevity",
    "label": "Longevity & healthy ageing",
    "group": "Health area",
@@ -1012,7 +1012,7 @@
    "recent": 7,
    "baseline": 117,
    "mentions": 124,
-   "sources": 58,
+   "sources": 57,
    "recentSources": 7,
    "categories": [
     "news"
@@ -1022,7 +1022,7 @@
     2,
     5,
     2,
-    3,
+    4,
     7,
     2,
     0,
@@ -1197,58 +1197,87 @@
    ]
   },
   {
-   "id": "metabolic",
-   "label": "Blood sugar & metabolic",
-   "group": "Health area",
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.53,
-   "recent": 3,
-   "baseline": 59,
-   "mentions": 62,
-   "sources": 25,
-   "recentSources": 3,
+   "growth": 0.59,
+   "recent": 2,
+   "baseline": 37,
+   "mentions": 39,
+   "sources": 11,
+   "recentSources": 1,
    "categories": [
-    "news"
+    "regulatory"
    ],
    "spark": [
-    1,
-    1,
-    1,
+    0,
+    3,
+    0,
     4,
     2,
-    3,
+    1,
+    0,
     0,
     1,
     2,
     1,
     1,
-    2,
     0,
     0
    ],
    "examples": [
     {
-     "title": "Carob drink may improve blood sugar regulation, study suggests",
-     "link": "https://www.nutraingredients.com/Article/2026/12/17/carob-drink-may-improve-blood-sugar-regulation-suggests-study/",
-     "source": "NutraIngredients"
+     "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+     "source": "FDA recalls"
     },
     {
-     "title": "Functional food innovation: From gut and mental health to metabolic nutrition",
-     "link": "https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/",
-     "source": "FoodNavigator"
-    },
-    {
-     "title": "Turning gut health on its axis",
-     "link": "https://www.supplysidesj.com/digestive-health/turning-gut-health-on-its-axis",
-     "source": "SupplySide Supplement Journal"
+     "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+     "source": "FDA recalls"
     }
    ]
   }
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "49dc2156",
+   "title": "How to look after your gut when you’re drinking more",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVlfX2dVMUJzQzQ5VUFCb2UtSmpXTGk3NDV5VW9uMENoU29IanRzTE9odHdQZGFYWTM5dDJHTVh6RVAyRXRSRVFERFJWaHhJdzVWNTdWQVhHNEZZTkR0TG9CakZ4NUoxQkRVUzhKSlRZdThza2NTU1ZEb1lJYjVuQUE5NnVDbXJ6YmZOcHNrWS16VUFTbE1v?oc=5",
+   "date": "2026-12-19T05:00:00+00:00",
+   "source": "The Telegraph (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "734618e8",
+   "title": "Your Health, Your Choice: Explaining creatine and its benefits",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkpCRlRoNmNHSEtPSHVKRktQLWRiMERsWmZibG1jMEpsejN3aTR6UHhiNW5makg4WV9XZ09NZkNacGRDeFpzWGU2eFMxWGJNM1VFVHh4QjJKeGFGT1E1S1Bfa1BDVVdQVmlVbWlhb1Y2LUsxME5iSlltYU1INWE4UnNjUWw4d1lJdHVKa2FR?oc=5",
+   "date": "2026-12-19T05:00:00+00:00",
+   "source": "Somerset County Gazette (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine"
+   ]
+  },
+  {
+   "id": "e749a2c7",
+   "title": "Lemme Gummies for Women: Our Dietitian's Take On 6 of Them",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pV3dLTjdaRXd4V2tUV2NMdDR3dlk1bFl2MU1YSlNjNXVXZUxSejFFVWdSOFNuVENoVXNVanppLXFGaXBEXzJidmtuazQyLTN3UUN4Q1VDZFhJajc4VUFyWXJoZFpua3JFcTd4eHYwYkdRSWxxVmJPZzFkVQ?oc=5",
+   "date": "2026-12-18T23:00:40+00:00",
+   "source": "Healthline (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "gummies"
+   ]
+  },
   {
    "id": "c2042783",
    "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
@@ -1328,6 +1357,16 @@
    "topics": [
     "probiotics"
    ]
+  },
+  {
+   "id": "37e2e430",
+   "title": "Momentous Supplements Review: We Tested It",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQzBLV0dzYXJYNWpCR3pnTDVDTGh6OEUyOWdUTE5yOXBvT2c2YnFEckVkSDZ6MFdNVDFMUWZJTGlOTHRYMjdfUE5XVndDcmVLMXcxTXRTa2FUeFE5aVcwV1A4bHhpbGR5RkZEWUZWSWtxNms?oc=5",
+   "date": "2026-12-18T17:31:07+00:00",
+   "source": "Healthline (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "84f1e052",
@@ -1872,6 +1911,16 @@
    "source": "Pharmaceutical Technology",
    "category": "pharma",
    "summary": "Eli Lilly’s acquisition spree and Sanofi’s megadeal fuelled pharma M&A dealmaking to lofty heights in 2026.",
+   "topics": []
+  },
+  {
+   "id": "fb7170fb",
+   "title": "Swanson Vitamins Review: Is This Supplement Brand Worth Buying?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iV1Rfbnd0OFY0T1Q4RWRISDl3SEFmR3JLaFlZU0t3ZW1RbUtyNFRTUGVCS3BRT1g2TDlaTnJPQTZCMFZwQ3U0SjlxQ1lteFptU0FxSHZNeml1REJEdzgtaDFaSV9pZ05wYUE?oc=5",
+   "date": "2026-12-18T07:10:15+00:00",
+   "source": "Healthline (via Google News)",
+   "category": "news",
+   "summary": "",
    "topics": []
   },
   {
@@ -3004,6 +3053,18 @@
    "date": "2026-12-16T20:50:00+00:00",
    "source": "Fierce Pharma (via Google News)",
    "category": "pharma",
+   "summary": "",
+   "topics": [
+    "glp1"
+   ]
+  },
+  {
+   "id": "58789cfb",
+   "title": "'GLP-1 Patches' Are Viral Online, But Do They Work? Doctors Weigh In",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNHdMVjNQQ3lud3duLTM4RmE1ZEFvQ013cVFRbmdYXzlZMm9EbWNlc0QxY2lTMlh2REx3Y2ltbUVOc2RVdHkyVmFlaGZfZmREaVJyZTVaRHk1cWthdkN4OHoxT2FTTnU4Qnpud3JNakJITXRJ?oc=5",
+   "date": "2026-12-16T20:18:25+00:00",
+   "source": "TODAY.com (via Google News)",
+   "category": "news",
    "summary": "",
    "topics": [
     "glp1"
@@ -4490,77 +4551,9 @@
     "protein",
     "clean-label"
    ]
-  },
-  {
-   "id": "e9455be8",
-   "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
-   "link": "https://www.pharmaceutical-technology.com/news/astrazeneca-bolsters-rare-obesity-portfolio-with-11-2bn-rhythm-acquisition/",
-   "date": "2026-12-15T11:41:37+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "In one of its largest ever deals, AstraZeneca will gain a marketed product and two clinical assets across a range of rare obesity diseases.",
-   "topics": [
-    "weight"
-   ]
-  },
-  {
-   "id": "02697544",
-   "title": "Nutraceuticals 2027: When growth is no longer enough",
-   "link": "https://www.nutraingredients.com/Article/2026/12/14/nutraceuticals-2027-when-growth-is-no-longer-enough/",
-   "date": "2026-12-15T11:36:36+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Consumer knowledge and expectations are rising alongside the product offering. As a physician working closely with the nutraceutical industry, I am particularly interested in this qualitative dimension of growth. An expanding market...",
-   "topics": []
-  },
-  {
-   "id": "9826e9d5",
-   "title": "Beyond weight loss: GLP-1 boom shifts consumer focus to strength and mobility",
-   "link": "https://www.nutraingredients.com/Article/2026/12/15/beyond-weight-loss-glp-1-boom-shifts-consumer-focus-to-strength-and-mobility/",
-   "date": "2026-12-15T11:27:49+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "The GLP-1 boom is creating a much bigger opportunity for the nutrition industry than simply side effect support, according to new consumer research which reveals growing concerns around mobility, strength and long-term weight management.",
-   "topics": [
-    "glp1",
-    "weight",
-    "joints"
-   ]
-  },
-  {
-   "id": "c3514323",
-   "title": "Don’t miss out",
-   "link": "https://pharmatimes.com/news/dont-miss-out/",
-   "date": "2026-12-15T11:20:15+00:00",
-   "source": "PharmaTimes",
-   "category": "pharma",
-   "summary": "Enter the PharmaTimes International Clinical Researcher of the Year 2027 competition",
-   "topics": []
-  },
-  {
-   "id": "2ead39c9",
-   "title": "Michael Laferrera",
-   "link": "https://pharmatimes.com/appointments/michael-laferrera/",
-   "date": "2026-12-15T11:15:20+00:00",
-   "source": "PharmaTimes",
-   "category": "pharma",
-   "summary": "Verista has appointed Michael Laferrera as Chief Executive Officer",
-   "topics": []
-  },
-  {
-   "id": "f1bfbb54",
-   "title": "Probiotics Market Demand Expands Toward 2035 as Benefit-Specific Wellness Platforms Gain Ground",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdmVuTFFZUG5ESjBoRGxmVzF3ZEVTYU5KZW1rZVBUZGhwcUtFNWJSckx4V0FmZV9CRkE2Tlhic0ZVMkIwLWFtdmFzNGVmclhvV3U5WVR5QTZ1N0FaaFJoZWVCZHVEZks0aXlKamdpU21UeHFVSk5fMzkyaUNFT25UVlhucW1uMkpqcFN6MEpXRUNPeXkyMmpvcmNCMVpuMmpxdWVwNHd5ZENfTWNrM1hlWFpPU1pSNTFtMzFXM1g4TWN4clk?oc=5",
-   "date": "2026-12-15T11:11:10+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
   }
  ],
- "itemCount": 2288,
+ "itemCount": 2293,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4607,7 +4600,7 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 32,
+   "items": 31,
    "new": 0
   },
   {
@@ -4616,7 +4609,7 @@
    "category": "news",
    "ok": true,
    "items": 81,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: gut health",
@@ -4624,23 +4617,23 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 0
+   "new": 3
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 86,
-   "new": 0
+   "items": 89,
+   "new": 1
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 45,
-   "new": 0
+   "items": 47,
+   "new": 1
   },
   {
    "name": "Google News: collagen",
@@ -4648,15 +4641,15 @@
    "category": "news",
    "ok": true,
    "items": 73,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 64,
-   "new": 0
+   "items": 66,
+   "new": 3
   },
   {
    "name": "BioPharma Dive",
@@ -4680,7 +4673,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4712,14 +4705,14 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 22,
+   "items": 24,
    "new": 0
   },
   {
@@ -4728,7 +4721,7 @@
    "category": "sa",
    "ok": true,
    "items": 55,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Health-e News",
@@ -4779,7 +4772,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4788,15 +4781,16 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3LIg",
    "category": "social",
-   "ok": true,
-   "items": 15,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   }
  ],
  "summary": null
