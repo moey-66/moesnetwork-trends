@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:29:44.128007Z",
+ "generatedAt": "2026-12-20T19:18:44.741441Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -67,65 +67,15 @@
  },
  "trends": [
   {
-   "id": "gut-health",
-   "label": "Gut health",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 58,
-   "direction": "flat",
-   "growth": 1.3,
-   "recent": 13,
-   "baseline": 88,
-   "mentions": 101,
-   "sources": 47,
-   "recentSources": 9,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    8,
-    5,
-    2,
-    3,
-    4,
-    4,
-    1,
-    1,
-    3,
-    3,
-    9,
-    7,
-    2,
-    2
-   ],
-   "examples": [
-    {
-     "title": "Move Over, Prebiotics—Here’s Why Gut Health Experts Are Recommending Postbiotics",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9raHdSV1NBU1Q3dmxTdmptclo2enhLNHoxcC05Ykk2dG9nb3ZJZWdOemtodHB0TjJCc1dGZXFFWFlyQUVneUVHZENsVGp5QVNaUWxXNXdfMHY2LXNFRkxQNnAyc0VtamNBMUJUd24wMEtaNnFZWU41WjdFdw?oc=5",
-     "source": "Real Simple (via Google News)"
-    },
-    {
-     "title": "Fiber: How Supplements Can Make You Feel Fuller, Improve Gut Health",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclJhX3dlREtucnpmaGlQTlIxMU9pdU80aXdGaWZNN0sxNDNPc0VfNEtyV0s5ZTVDcjd6b0JCRFM0NXpIekZVU2h2cnFENVRETGpJNFRzbEZ0cE5NOUI0LXk4eFh3SWVWUzFWNzQtcGZuSnVwVGlyTEFaZnhXLWRfbHV3VDZPODVmQVg5enJR?oc=5",
-     "source": "Healthline (via Google News)"
-    },
-    {
-     "title": "Enzymedica Digest Gold, Maximum Strength, ATPro Energy Support - 240 Caps | Digestive Enzyme Supplement for Women & Men, Enzyme Capsules for Digestion, Gut Health Support, Helps Gas & Bloating, Vegan",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3ZzYzenhoMmdkTXVkZmpPQlFBYjFtQWd0aUR4cDhYWUxfRjRQTC1aMzVJS2lEeVZ5bTg2eHNRT0RPTUlEQ0xNOTVPNzBFZTZKbGEtcXc1SmhuNjlKOEdWaXdjcDJzS0kwX3RBNWc4Zlpyc0ZZRW9VNQ?oc=5",
-     "source": "Whole Foods Market (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "weight",
    "label": "Weight management",
    "group": "Health area",
    "kind": "topic",
-   "score": 57,
+   "score": 50,
    "direction": "flat",
-   "growth": 1.29,
-   "recent": 10,
-   "baseline": 68,
+   "growth": 1.15,
+   "recent": 9,
+   "baseline": 69,
    "mentions": 78,
    "sources": 19,
    "recentSources": 7,
@@ -168,16 +118,66 @@
    ]
   },
   {
+   "id": "gut-health",
+   "label": "Gut health",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 44,
+   "direction": "flat",
+   "growth": 1.1,
+   "recent": 11,
+   "baseline": 89,
+   "mentions": 100,
+   "sources": 47,
+   "recentSources": 7,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    8,
+    5,
+    2,
+    3,
+    4,
+    4,
+    1,
+    1,
+    3,
+    3,
+    9,
+    7,
+    2,
+    2
+   ],
+   "examples": [
+    {
+     "title": "Move Over, Prebiotics—Here’s Why Gut Health Experts Are Recommending Postbiotics",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9raHdSV1NBU1Q3dmxTdmptclo2enhLNHoxcC05Ykk2dG9nb3ZJZWdOemtodHB0TjJCc1dGZXFFWFlyQUVneUVHZENsVGp5QVNaUWxXNXdfMHY2LXNFRkxQNnAyc0VtamNBMUJUd24wMEtaNnFZWU41WjdFdw?oc=5",
+     "source": "Real Simple (via Google News)"
+    },
+    {
+     "title": "Fiber: How Supplements Can Make You Feel Fuller, Improve Gut Health",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclJhX3dlREtucnpmaGlQTlIxMU9pdU80aXdGaWZNN0sxNDNPc0VfNEtyV0s5ZTVDcjd6b0JCRFM0NXpIekZVU2h2cnFENVRETGpJNFRzbEZ0cE5NOUI0LXk4eFh3SWVWUzFWNzQtcGZuSnVwVGlyTEFaZnhXLWRfbHV3VDZPODVmQVg5enJR?oc=5",
+     "source": "Healthline (via Google News)"
+    },
+    {
+     "title": "Enzymedica Digest Gold, Maximum Strength, ATPro Energy Support - 240 Caps | Digestive Enzyme Supplement for Women & Men, Enzyme Capsules for Digestion, Gut Health Support, Helps Gas & Bloating, Vegan",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3ZzYzenhoMmdkTXVkZmpPQlFBYjFtQWd0aUR4cDhYWUxfRjRQTC1aMzVJS2lEeVZ5bTg2eHNRT0RPTUlEQ0xNOTVPNzBFZTZKbGEtcXc1SmhuNjlKOEdWaXdjcDJzS0kwX3RBNWc4Zlpyc0ZZRW9VNQ?oc=5",
+     "source": "Whole Foods Market (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "cognitive",
    "label": "Brain & cognition",
    "group": "Health area",
    "kind": "topic",
-   "score": 37,
+   "score": 39,
    "direction": "flat",
-   "growth": 1.24,
+   "growth": 1.29,
    "recent": 3,
-   "baseline": 20,
-   "mentions": 23,
+   "baseline": 19,
+   "mentions": 22,
    "sources": 17,
    "recentSources": 3,
    "categories": [
@@ -228,9 +228,9 @@
    "direction": "flat",
    "growth": 0.79,
    "recent": 11,
-   "baseline": 127,
-   "mentions": 138,
-   "sources": 86,
+   "baseline": 128,
+   "mentions": 139,
+   "sources": 87,
    "recentSources": 7,
    "categories": [
     "news"
@@ -249,9 +249,14 @@
     6,
     3,
     5,
-    1
+    2
    ],
    "examples": [
+    {
+     "title": "Creatine Is Being Called the Ultimate Super Supplement for Women: Here’s How It Boosts Mind, Muscle, and More",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
+     "source": "Marie Claire UK (via Google News)"
+    },
     {
      "title": "Ancient + Brave's collagen and creatine deal comes with 2 free gifts",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX2JSTWMxMExwOUtOWjJNa1FsekJQU1I2OEhUa2Q5QkptMFR4YzlLeGZZYWN2dFp6RDVrSlgtZm9HVlJTNHY2dmk4UjZPM0tiOC12NE9vT25uSlREMzR0VUdkMDdhTjFMejAtamRRWHk3cEhsY0FkNFdhdVVsSzBDbVB2MEMwMWUxY3R4UXA4TDMwd3RhRGUxbmVuU01pNGJQd2VUSFZ5TjM2QkI0N2JRVkdjdkZsSmVUdWRZYTRUZ3B0Zw?oc=5",
@@ -261,11 +266,51 @@
      "title": "Rule One adds three flavors to its micronized Creatine",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTlETDJNc0JvekNMRXh0MDZsVG1hcFZPTjN3U3l1Rk5VblVCczA3SkJrRnhORWs1OE9MRHJuT1AxSnI3SWQ4THkta0VrUmxIUzFhR181RmdlXzNaSGFDcXo0Ukd4VWx4RnJVUnVIWGxFRGNFYUtCZnIxWVJ4UUJLMUM5RWtUUnRjLXhyNmJLNWNjV1pz?oc=5",
      "source": "Stack3d (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "creatine-women",
+   "label": "Creatine for women",
+   "group": "Topic",
+   "kind": "topic",
+   "score": 27,
+   "direction": "up",
+   "growth": 1.59,
+   "recent": 2,
+   "baseline": 8,
+   "mentions": 10,
+   "sources": 10,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Creatine Is Being Called the Ultimate Super Supplement for Women: Here’s How It Boosts Mind, Muscle, and More",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
+     "source": "Marie Claire UK (via Google News)"
     },
     {
-     "title": "What creatine actually does to your body and the daily dose this doctor recommends",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFDYW9xc3p3YkVkLXFsbklBR251bi1oZFBfMUFibm9iWnU0WTFKU2dOOVlXQi16QVdHMWxWeUc1bzQtTUN2VUZvcV9uS1RDWnBULWNDTkZmZTBMNVMtQnNYMWJzTVltem95REFqQ2FMVlA4UDQydFNkYXdJVWw3WEs1bnAyNG53M2U1YzlHY3l4OHk0U0tOemNLUnQ3MUY2UHF5SnN3ejIwbXhXSTBSeWhaWTUxRi1odER2ZVJ2UTE1SmJmZWN4dGkyeHRuNGVCVE9VdFhqT1dmbmNkWWJUNXhueUg?oc=5",
-     "source": "The Australian (via Google News)"
+     "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
+     "source": "Harper's BAZAAR (via Google News)"
     }
    ]
   },
@@ -360,67 +405,16 @@
    ]
   },
   {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
-   "kind": "topic",
-   "score": 3,
-   "direction": "down",
-   "growth": 0.54,
-   "recent": 5,
-   "baseline": 91,
-   "mentions": 96,
-   "sources": 48,
-   "recentSources": 5,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    8,
-    4,
-    3,
-    5,
-    8,
-    0,
-    1,
-    3,
-    4,
-    3,
-    4,
-    3,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Novo to undercut Lilly on price with new obesity drug",
-     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-     "source": "BioPharma Dive"
-    },
-    {
-     "title": "The Outlook on Active Nutrition 2026 Recap",
-     "link": "https://www.nutritionaloutlook.com/view/the-outlook-on-active-nutrition-2026-recap",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
-     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
-     "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
    "id": "longevity",
    "label": "Longevity & healthy ageing",
    "group": "Health area",
    "kind": "topic",
-   "score": 1,
+   "score": 2,
    "direction": "down",
-   "growth": 0.64,
+   "growth": 0.67,
    "recent": 3,
-   "baseline": 47,
-   "mentions": 50,
+   "baseline": 45,
+   "mentions": 48,
    "sources": 24,
    "recentSources": 3,
    "categories": [
@@ -468,12 +462,12 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.52,
-   "recent": 6,
-   "baseline": 113,
-   "mentions": 119,
-   "sources": 57,
-   "recentSources": 6,
+   "growth": 0.45,
+   "recent": 5,
+   "baseline": 111,
+   "mentions": 116,
+   "sources": 56,
+   "recentSources": 5,
    "categories": [
     "news"
    ],
@@ -518,12 +512,12 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.49,
-   "recent": 3,
+   "growth": 0.61,
+   "recent": 4,
    "baseline": 65,
-   "mentions": 68,
-   "sources": 44,
-   "recentSources": 2,
+   "mentions": 69,
+   "sources": 45,
+   "recentSources": 3,
    "categories": [
     "news"
    ],
@@ -541,9 +535,14 @@
     3,
     3,
     0,
-    0
+    1
    ],
    "examples": [
+    {
+     "title": "Creatine Is Being Called the Ultimate Super Supplement for Women: Here’s How It Boosts Mind, Muscle, and More",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
+     "source": "Marie Claire UK (via Google News)"
+    },
     {
      "title": "‘Let’s go’: Liquid I.V. makes its move into evolved fitness category",
      "link": "https://www.nutraingredients.com/Article/2026/12/18/lets-go-liquid-iv-makes-its-move-into-evolved-fitness-category/",
@@ -553,11 +552,6 @@
      "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
      "source": "Harper's BAZAAR (via Google News)"
-    },
-    {
-     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
-     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
-     "source": "NutraIngredients"
     }
    ]
   },
@@ -568,12 +562,12 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.33,
-   "recent": 2,
+   "growth": 0.44,
+   "recent": 3,
    "baseline": 73,
-   "mentions": 75,
+   "mentions": 76,
    "sources": 61,
-   "recentSources": 2,
+   "recentSources": 3,
    "categories": [
     "news"
    ],
@@ -591,9 +585,14 @@
     3,
     1,
     0,
-    1
+    2
    ],
    "examples": [
+    {
+     "title": "Collagen Peptides Capsules Market Expands as Preventive Wellness Routines Reach More Consumers Through 2035",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdm9RdG5oYnJLanhVRWJJSVJPbG1YWWxFZ295UkswNkNwUXNpOHVzdkFVcmNGT3plYVg5VFNOUF9fTHdZLThLWW1pVllvaHhEcl8yU0NfNE5mTFByaHJSM19VNVZaQWhoNk5PTE5yaUhFUWdhVVhIZXRTMExzTEhIZGdmV0ctdlB0Z2hrd1hxZ2E3a3Y5amxyMWtHbmoxUEdiX3dlQ2ZSQktzc1YxT2ZEV2UxMkZ5Umg0RWRJWW1NZmdlODdVWktqUzlaYjFSSGE2eDNr?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
     {
      "title": "Ancient + Brave's collagen and creatine deal comes with 2 free gifts",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX2JSTWMxMExwOUtOWjJNa1FsekJQU1I2OEhUa2Q5QkptMFR4YzlLeGZZYWN2dFp6RDVrSlgtZm9HVlJTNHY2dmk4UjZPM0tiOC12NE9vT25uSlREMzR0VUdkMDdhTjFMejAtamRRWHk3cEhsY0FkNFdhdVVsSzBDbVB2MEMwMWUxY3R4UXA4TDMwd3RhRGUxbmVuU01pNGJQd2VUSFZ5TjM2QkI0N2JRVkdjdkZsSmVUdWRZYTRUZ3B0Zw?oc=5",
@@ -603,6 +602,57 @@
      "title": "Sugar and collagen: The chemistry of aging",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EdEdUQ0pNNXlnWW5CV3BFTVVRZG54M1dRcWJPN3RxZXhzV0F6cHN4S2Z4Tl9MZFoxZkFjLThzMXdGRks0bXRiZ2RoWGtLd2stdDZVcHpBY2twdURNcmwyWDhWUmZfRXhxTk5YeEMtaEhBMTBlREpIcDlTWS1DRDQ?oc=5",
      "source": "Medical Xpress (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.37,
+   "recent": 3,
+   "baseline": 87,
+   "mentions": 90,
+   "sources": 47,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    8,
+    4,
+    3,
+    5,
+    8,
+    0,
+    1,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Novo to undercut Lilly on price with new obesity drug",
+     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+     "source": "BioPharma Dive"
+    },
+    {
+     "title": "The Outlook on Active Nutrition 2026 Recap",
+     "link": "https://www.nutritionaloutlook.com/view/the-outlook-on-active-nutrition-2026-recap",
+     "source": "Nutritional Outlook"
+    },
+    {
+     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
+     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
+     "source": "NutraIngredients"
     }
    ]
   },
@@ -658,10 +708,10 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.6,
+   "growth": 0.61,
    "recent": 2,
-   "baseline": 36,
-   "mentions": 38,
+   "baseline": 35,
+   "mentions": 37,
    "sources": 11,
    "recentSources": 2,
    "categories": [
@@ -704,11 +754,11 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.64,
+   "growth": 0.66,
    "recent": 2,
-   "baseline": 33,
-   "mentions": 35,
-   "sources": 25,
+   "baseline": 32,
+   "mentions": 34,
+   "sources": 24,
    "recentSources": 1,
    "categories": [
     "news"
@@ -745,6 +795,32 @@
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "8a46f16e",
+   "title": "Creatine Is Being Called the Ultimate Super Supplement for Women: Here’s How It Boosts Mind, Muscle, and More",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
+   "date": "2026-12-20T16:00:00+00:00",
+   "source": "Marie Claire UK (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine",
+    "creatine-women",
+    "sports"
+   ]
+  },
+  {
+   "id": "7011e9e7",
+   "title": "Collagen Peptides Capsules Market Expands as Preventive Wellness Routines Reach More Consumers Through 2035",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdm9RdG5oYnJLanhVRWJJSVJPbG1YWWxFZ295UkswNkNwUXNpOHVzdkFVcmNGT3plYVg5VFNOUF9fTHdZLThLWW1pVllvaHhEcl8yU0NfNE5mTFByaHJSM19VNVZaQWhoNk5PTE5yaUhFUWdhVVhIZXRTMExzTEhIZGdmV0ctdlB0Z2hrd1hxZ2E3a3Y5amxyMWtHbmoxUEdiX3dlQ2ZSQktzc1YxT2ZEV2UxMkZ5Umg0RWRJWW1NZmdlODdVWktqUzlaYjFSSGE2eDNr?oc=5",
+   "date": "2026-12-20T15:56:18+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
   {
    "id": "8c99a5db",
    "title": "Move Over, Prebiotics—Here’s Why Gut Health Experts Are Recommending Postbiotics",
@@ -4047,33 +4123,9 @@
    "topics": [
     "sports"
    ]
-  },
-  {
-   "id": "dd05a8f4",
-   "title": "Thorne Creatine Review: Did Our Testers Like It?",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sRWJ1VlFaRGlmd05qTWxocHNZQjM2QVgyNlh6NER1YzYzNXFnbFdxbGt6NkJkSlBobTNFUi1JWTRjM0dKbjd0dV95S21WNUlZWGJGSXdRZEs0SEJuT040Q1RLbzNZMW0xdmZZ?oc=5",
-   "date": "2026-12-15T18:15:10+00:00",
-   "source": "Healthline (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "b0ec4170",
-   "title": "Netherlands Withdraws Draft Decree That Would Have Limited Ashwagandha to Root in Herbal Preparations",
-   "link": "https://www.nutritionaloutlook.com/view/netherlands-withdraws-draft-decree-limited-ashwagandha-root-herbal-preparations",
-   "date": "2026-12-15T18:01:02+00:00",
-   "source": "Nutritional Outlook",
-   "category": "news",
-   "summary": "The Dutch health ministry's proposal, notified to the European Commission in September, also listed other plants and substances for prohibition.",
-   "topics": [
-    "ashwagandha"
-   ]
   }
  ],
- "itemCount": 2184,
+ "itemCount": 2161,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4121,15 +4173,15 @@
    "category": "news",
    "ok": true,
    "items": 33,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 72,
-   "new": 0
+   "items": 73,
+   "new": 1
   },
   {
    "name": "Google News: gut health",
@@ -4137,39 +4189,39 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 3
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 88,
-   "new": 3
+   "items": 90,
+   "new": 1
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 43,
-   "new": 1
+   "items": 52,
+   "new": 0
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 98,
-   "new": 0
+   "items": 100,
+   "new": 1
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 71,
-   "new": 1
+   "items": 72,
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4209,7 +4261,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 3
+   "new": 0
   },
   {
    "name": "FDA press releases",
@@ -4232,7 +4284,7 @@
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "new": 0
   },
   {
@@ -4240,8 +4292,8 @@
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 60,
-   "new": 5
+   "items": 61,
+   "new": 2
   },
   {
    "name": "Health-e News",
