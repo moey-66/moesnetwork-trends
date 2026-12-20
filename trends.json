@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:53:38.363665Z",
+ "generatedAt": "2026-12-20T08:03:28.064996Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -67,18 +67,70 @@
  },
  "trends": [
   {
+   "id": "weight",
+   "label": "Weight management",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 71,
+   "direction": "flat",
+   "growth": 1.42,
+   "recent": 11,
+   "baseline": 67,
+   "mentions": 78,
+   "sources": 19,
+   "recentSources": 7,
+   "categories": [
+    "news",
+    "pharma",
+    "sa"
+   ],
+   "spark": [
+    6,
+    3,
+    2,
+    3,
+    5,
+    0,
+    0,
+    4,
+    8,
+    3,
+    4,
+    5,
+    2,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Weight Loss Supplements GNC: What Actually Works When You're Trying to Shed Pounds",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEZCMjllNEJmbjFZMnI3aUFHbWd5Q1R6M1lhUVEtMlNkNjZVSUZEeHBNX183amtOSEd0SnJsd3k3OWtJdXNUMkNtc25hQnVUSDlwWUI1N01kSy1IbmpNWmZDRURIel9wSEFkM0d0M0JoYWJnX2dGUjhWOVdIUWJSZE00WnF1TUxZcHo3TXdMSUM3Z2VGMWU0?oc=5",
+     "source": "NTNU (via Google News)"
+    },
+    {
+     "title": "Supplements That Promote Weight Loss: What the Evidence Actually Supports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHpEWXhzdDVLa0drMmJuSzd0cTZEQUlnSzJtOERpa2FqRkVPYzV6dnB4UTBNalcyM1pMU0pnMERSbXljN3NIbW5mZXFqY2lTOHdLLWZOMm92SmQwSFI2aGxVcVZCMnpXdGNNeTROc1ItZ3FkelZETXFlOG5abXh1b25Rcl9TaGZpZFlqaVBIRnExUWFCT1ow?oc=5",
+     "source": "NTNU (via Google News)"
+    },
+    {
+     "title": "Novo to undercut Lilly on price with new obesity drug",
+     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+     "source": "BioPharma Dive"
+    }
+   ]
+  },
+  {
    "id": "gut-health",
    "label": "Gut health",
    "group": "Health area",
    "kind": "topic",
-   "score": 79,
-   "direction": "up",
-   "growth": 1.76,
-   "recent": 17,
-   "baseline": 83,
-   "mentions": 100,
-   "sources": 46,
-   "recentSources": 10,
+   "score": 65,
+   "direction": "flat",
+   "growth": 1.44,
+   "recent": 14,
+   "baseline": 85,
+   "mentions": 99,
+   "sources": 45,
+   "recentSources": 8,
    "categories": [
     "news"
    ],
@@ -117,70 +169,18 @@
    ]
   },
   {
-   "id": "weight",
-   "label": "Weight management",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 71,
-   "direction": "flat",
-   "growth": 1.42,
-   "recent": 11,
-   "baseline": 67,
-   "mentions": 78,
-   "sources": 18,
-   "recentSources": 7,
-   "categories": [
-    "news",
-    "pharma",
-    "sa"
-   ],
-   "spark": [
-    6,
-    3,
-    2,
-    3,
-    5,
-    0,
-    0,
-    4,
-    8,
-    2,
-    4,
-    5,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Weight Loss Supplements GNC: What Actually Works When You're Trying to Shed Pounds",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEZCMjllNEJmbjFZMnI3aUFHbWd5Q1R6M1lhUVEtMlNkNjZVSUZEeHBNX183amtOSEd0SnJsd3k3OWtJdXNUMkNtc25hQnVUSDlwWUI1N01kSy1IbmpNWmZDRURIel9wSEFkM0d0M0JoYWJnX2dGUjhWOVdIUWJSZE00WnF1TUxZcHo3TXdMSUM3Z2VGMWU0?oc=5",
-     "source": "NTNU (via Google News)"
-    },
-    {
-     "title": "Supplements That Promote Weight Loss: What the Evidence Actually Supports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHpEWXhzdDVLa0drMmJuSzd0cTZEQUlnSzJtOERpa2FqRkVPYzV6dnB4UTBNalcyM1pMU0pnMERSbXljN3NIbW5mZXFqY2lTOHdLLWZOMm92SmQwSFI2aGxVcVZCMnpXdGNNeTROc1ItZ3FkelZETXFlOG5abXh1b25Rcl9TaGZpZFlqaVBIRnExUWFCT1ow?oc=5",
-     "source": "NTNU (via Google News)"
-    },
-    {
-     "title": "Novo to undercut Lilly on price with new obesity drug",
-     "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-     "source": "BioPharma Dive"
-    }
-   ]
-  },
-  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 49,
+   "score": 39,
    "direction": "flat",
-   "growth": 1.01,
-   "recent": 14,
-   "baseline": 125,
-   "mentions": 139,
+   "growth": 0.87,
+   "recent": 12,
+   "baseline": 126,
+   "mentions": 138,
    "sources": 86,
-   "recentSources": 10,
+   "recentSources": 8,
    "categories": [
     "news"
    ],
@@ -219,61 +219,16 @@
    ]
   },
   {
-   "id": "creatine-women",
-   "label": "Creatine for women",
-   "group": "Topic",
-   "kind": "topic",
-   "score": 30,
-   "direction": "up",
-   "growth": 1.69,
-   "recent": 2,
-   "baseline": 7,
-   "mentions": 9,
-   "sources": 9,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
-     "source": "Harper's BAZAAR (via Google News)"
-    },
-    {
-     "title": "Creatine May Increase Lower-Body Strength in Postmenopausal Women, Clinical Analysis Finds",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1BBQUdPbFlCQmhiQUtEODhJa1Qyb0xlZ0lnanFsY2xONE5oQmZ5WDZReEFlRHQ3TFJSUEFGdlZEclRtdkI4VkczYWV5bTkyc3lvbEx2N1lFd0xFTUhCT2NCdXNPRGlNV0t0Ym5mSjMyT2I2aXhFaEk4RHpNdVkyR3diangxMjY0QVE?oc=5",
-     "source": "헬스조선 (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "glp1",
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
    "kind": "topic",
-   "score": 24,
+   "score": 23,
    "direction": "flat",
    "growth": 0.73,
    "recent": 7,
-   "baseline": 89,
-   "mentions": 96,
+   "baseline": 90,
+   "mentions": 97,
    "sources": 48,
    "recentSources": 6,
    "categories": [
@@ -282,7 +237,7 @@
    ],
    "spark": [
     8,
-    3,
+    4,
     3,
     5,
     8,
@@ -311,51 +266,6 @@
      "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
      "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
      "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
-   "id": "omega-3",
-   "label": "Omega-3",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 22,
-   "direction": "flat",
-   "growth": 1.42,
-   "recent": 2,
-   "baseline": 10,
-   "mentions": 12,
-   "sources": 9,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    2,
-    0,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Beyond Fish Oil: How Algal Omega-3s Are Reshaping Supplement Innovation",
-     "link": "https://www.nutritionaloutlook.com/view/beyond-fish-oil-how-algal-omega-3s-are-reshaping-supplement-innovation",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "3 Supplements Dietitians Recommend Pairing With Omega-3s",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTFZMZXF4XzdDNmxYNllGZlVxNFBGb1I5b3h3UjJibnlNN1ozSHFSc0VzZl9iT0JMX0FveW5Eb3lHZmNhYTRhalQtdWxZUE1mNHNBbnhsWGptS3gtUGhPUEhaVUhvQmJoUmVRRVVUeTJXcnM?oc=5",
-     "source": "Health.com (via Google News)"
     }
    ]
   },
@@ -406,6 +316,56 @@
      "title": "Beautrition: Is the beauty-from-within trend more than skin deep?",
      "link": "https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/",
      "source": "FoodNavigator"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports nutrition",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 12,
+   "direction": "flat",
+   "growth": 0.86,
+   "recent": 6,
+   "baseline": 64,
+   "mentions": 70,
+   "sources": 45,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    3,
+    3,
+    1,
+    0,
+    3,
+    0,
+    4,
+    3,
+    2,
+    2,
+    3,
+    3,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "‘Let’s go’: Liquid I.V. makes its move into evolved fitness category",
+     "link": "https://www.nutraingredients.com/Article/2026/12/18/lets-go-liquid-iv-makes-its-move-into-evolved-fitness-category/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
+     "source": "Harper's BAZAAR (via Google News)"
+    },
+    {
+     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
+     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
+     "source": "NutraIngredients"
     }
    ]
   },
@@ -506,52 +466,53 @@
    ]
   },
   {
-   "id": "sports",
-   "label": "Sports nutrition",
+   "id": "longevity",
+   "label": "Longevity & healthy ageing",
    "group": "Health area",
    "kind": "topic",
-   "score": 11,
-   "direction": "flat",
-   "growth": 0.85,
-   "recent": 6,
-   "baseline": 65,
-   "mentions": 71,
-   "sources": 45,
+   "score": 1,
+   "direction": "down",
+   "growth": 0.64,
+   "recent": 3,
+   "baseline": 47,
+   "mentions": 50,
+   "sources": 24,
    "recentSources": 3,
    "categories": [
-    "news"
+    "news",
+    "sa"
    ],
    "spark": [
-    3,
+    1,
     3,
     1,
+    1,
     0,
-    3,
+    0,
     0,
     4,
-    3,
     2,
-    2,
-    3,
+    1,
+    0,
     3,
     0,
     0
    ],
    "examples": [
     {
-     "title": "‘Let’s go’: Liquid I.V. makes its move into evolved fitness category",
-     "link": "https://www.nutraingredients.com/Article/2026/12/18/lets-go-liquid-iv-makes-its-move-into-evolved-fitness-category/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYm1oSk1WbGg1OHpPb1RBYlhua0diQkxBTTAyQ0xjOFh5LW8tRDdVdVRFakVfRnlMa2kwODBXam4xcVlpWHE4Zk5feFAxa0V4MGVsRmYyNlRydEJNVE8tZmlweHhheE5teVZTQmstdlpMSTFnam9SNmlTTG9CMXdFc2NyS3ZXSnZWbktzYVZmeHJORk1IU05RSA?oc=5",
-     "source": "Harper's BAZAAR (via Google News)"
+     "title": "Supplement Shorts: Telomeres, mitochondrial health and longevity — oh my!",
+     "link": "https://www.supplysidesj.com/healthy-aging/telomere-science-mitochondria-hype-and-fresh-launches-redefine-supplement-industry-longevity-talks",
+     "source": "SupplySide Supplement Journal"
     },
     {
      "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
      "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
      "source": "NutraIngredients"
+    },
+    {
+     "title": "Longevity Supplements Market Size, Share, Growth Report 2034",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEt1Q3o2LXgzOXZaeXpZMklLUjA5SUlweDV1UHlYVU1qX3VGejFvT0h2ZVlZSDJUOEFMNGNGZkp3bE4xYjBONEZLX0pkRWllRDVGWlVLRHlxSTJCbERZd1pkbU52b1Zsc09aOXdoUHdtdV82ZGlnUFRycmpCcVFqYw?oc=5",
+     "source": "Fortune Business Insights (via Google News)"
     }
    ]
   },
@@ -612,12 +573,12 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.57,
-   "recent": 4,
-   "baseline": 70,
+   "growth": 0.45,
+   "recent": 3,
+   "baseline": 71,
    "mentions": 74,
    "sources": 60,
-   "recentSources": 4,
+   "recentSources": 3,
    "categories": [
     "news"
    ],
@@ -652,57 +613,6 @@
      "title": "Spate forecasts beauty-from-within supplement trends for 2027",
      "link": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/",
      "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
-   "id": "longevity",
-   "label": "Longevity & healthy ageing",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.62,
-   "recent": 3,
-   "baseline": 49,
-   "mentions": 52,
-   "sources": 25,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "spark": [
-    1,
-    3,
-    1,
-    1,
-    0,
-    0,
-    0,
-    4,
-    2,
-    1,
-    0,
-    3,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Supplement Shorts: Telomeres, mitochondrial health and longevity — oh my!",
-     "link": "https://www.supplysidesj.com/healthy-aging/telomere-science-mitochondria-hype-and-fresh-launches-redefine-supplement-industry-longevity-talks",
-     "source": "SupplySide Supplement Journal"
-    },
-    {
-     "title": "Trend tracker: Beauty-from-within in 2027, GLP-1, microbiome supplement launches",
-     "link": "https://www.nutraingredients.com/Article/2026/12/18/beauty-from-within-in-2027-glp-1-microbiome-launches-in-nutra-trends-round-up/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Longevity Supplements Market Size, Share, Growth Report 2034",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEt1Q3o2LXgzOXZaeXpZMklLUjA5SUlweDV1UHlYVU1qX3VGejFvT0h2ZVlZSDJUOEFMNGNGZkp3bE4xYjBONEZLX0pkRWllRDVGWlVLRHlxSTJCbERZd1pkbU52b1Zsc09aOXdoUHdtdV82ZGlnUFRycmpCcVFqYw?oc=5",
-     "source": "Fortune Business Insights (via Google News)"
     }
    ]
   },
@@ -751,55 +661,20 @@
      "source": "Fierce Pharma (via Google News)"
     }
    ]
-  },
-  {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.34,
-   "recent": 2,
-   "baseline": 70,
-   "mentions": 72,
-   "sources": 59,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    2,
-    7,
-    10,
-    2,
-    1,
-    3,
-    2,
-    0,
-    2,
-    2,
-    2,
-    0,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "10 Magnesium-Rich Foods That Are Better Than Supplements",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1abXlUQnJWYk1LN2ZTUmhFUDBjeUVIeWhpbk9URldGNXlsT0JKYlNUQ3AzSVVtYVQwMVFXMm84VjNTM0M3QVlRWDVTWEh0azFfY1RKWllJU3VnNGxkSTEzVHhNYw?oc=5",
-     "source": "Bon Appétit: Recipes, Cooking, Entertaining, Restaurants | Bon Appétit (via Google News)"
-    },
-    {
-     "title": "The Truth About Magnesium and Sleep: Why Might the Most Popular Mineral Not Work the Way We Think It Does?",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHhfX3l6c0ZfdnNmTUdVbE45T0xyMkJKQm1GRDFxQ2k2cHREWXJmRnBiWElLdi00S1VoQ1hqQnRINDE3LTZvNmxQNG9PcjhtTWRvcXVVRU5adUV1b2VmTmlVd1lLM29xYUsybUNCSU5uaDUtU25WVVRJWGFlRjBQZ21ieVNOa01YcWNEbUFSSzExSUNLcG1xNjNycGFsc2pkeHBFRWJkQkVqYWtrcy0wbERiN1NGbTdyZXp0SW0xa3F1UHkxX3hJNldsZk5oUE1Yc1VOTGg5QTV0QXY2cWlYeWs5dXZPOGU4SHNZ?oc=5",
-     "source": "Kulturistika.com (via Google News)"
-    }
-   ]
   }
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "e2a7e99c",
+   "title": "Proanthocyanidin Extract Market Forecast Points Higher Toward 2035 on Nutraceutical Demand - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVlpM0wtMXcxc2tnR1RKenNLZ0NJNDBQNW1sSGN0cEZHMk9YZTZrTGhYa1VjY3hNNnhCd2IySV8tRmFzamF6SktwTmxsWTBOX3BVMUY5cy10SHFzQ0pZR1ZwRkY5THhtS1pScjlhZ1Q1bW5QM1lCblZOY2x5YnAycWIwdWZGcDVYTEdkUDFaeVA4aTVJbWFtMWVWVW00NExmTzlSM2hMR2ZYckx2M2tIUXYxRWx0YzJKbVpiSDF2N0tjd3lDdlBXMQ?oc=5",
+   "date": "2026-12-20T02:56:19+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
   {
    "id": "7f786861",
    "title": "World Ginger Root Extracts - Market Analysis, Forecast, Size, Trends and Insights",
@@ -2556,6 +2431,16 @@
    ]
   },
   {
+   "id": "c93a0c63",
+   "title": "Tablet Presses Market in Brazil: Size, Trends and Forecast to 2035",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkRMMlVkS0xRZkJUMVNrX05KXzV3V2R1RktKc1Brek5LMUlTcXZ4bmJWWmlhZ29ZU3dxeUpMdUhHV2dyWEMxNWtSWU5SUXpRbUNOeU1Sd3lGQUFXbENsbnl3X0xqeHJTVmFuSXAxQU9pa0xJbTN4aDg1MXhUcDRvMDVKWDMwYUtZcVIweV9ReUlWaS1fVUZVcVZnMTROWXQxM0JZYg?oc=5",
+   "date": "2026-12-17T08:00:00+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "0966cfcf",
    "title": "The Truth About Magnesium and Sleep: Why Might the Most Popular Mineral Not Work the Way We Think It Does?",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHhfX3l6c0ZfdnNmTUdVbE45T0xyMkJKQm1GRDFxQ2k2cHREWXJmRnBiWElLdi00S1VoQ1hqQnRINDE3LTZvNmxQNG9PcjhtTWRvcXVVRU5adUV1b2VmTmlVd1lLM29xYUsybUNCSU5uaDUtU25WVVRJWGFlRjBQZ21ieVNOa01YcWNEbUFSSzExSUNLcG1xNjNycGFsc2pkeHBFRWJkQkVqYWtrcy0wbERiN1NGbTdyZXp0SW0xa3F1UHkxX3hJNldsZk5oUE1Yc1VOTGg5QTV0QXY2cWlYeWs5dXZPOGU4SHNZ?oc=5",
@@ -2936,6 +2821,18 @@
    "summary": "Why are some consumers choosing chocolate over protein bars? New research reveals growing UPF fears, confusion and opportunities for food and beverage",
    "topics": [
     "protein"
+   ]
+  },
+  {
+   "id": "90da8504",
+   "title": "10 Best Online Weight Loss Medication Providers (2027)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaVNTZzltSVA4eTBHTUVKSlNwNWkxUU5DM0VmNHV5OEpmSm4xWmhNOWF6SzZjcU5vYkluT0k0Qk83NE10b2lyVmI2QXAzei1MVkRlU2x6cHp2QkxxR2RYQVh2YnlMTmhacXZJcGdGMGlPZjNreGRteExDX1JBM256NHlLZw?oc=5",
+   "date": "2026-12-16T17:30:00+00:00",
+   "source": "Forbes (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "weight"
    ]
   },
   {
@@ -4090,43 +3987,9 @@
    "topics": [
     "weight"
    ]
-  },
-  {
-   "id": "035c3839",
-   "title": "Mamelodi: a look at the South African club set to take on PSG in the Intercontinental Cup final",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThHT0xrT3ZROGVjeXpTYmxQNnNQM1ZBNThqWndMQVpEWEhMMFZPOF9nRmZHendwdW15ZEVLSGhhUjFhT3h1N21HM0lnYmlacDN1eU1SNnh1UkkzRjlMTlBQQ29XemJ3Ny1QdjF1ZEdrWHhydVZxRk56UVRITFRaX0tzQ244RDcyZlVZS1JBei11QUFCQmtSc0ZzMFY4U04tRUZHYTVsUTF1SExBa3lZWW9DejJwT0ROUGl1ZHdNcF91TzlVRUhhNExOR1R0YXZGRExROEtEY0JlbGlyRlNPYmlLTFNsYVF1V2llZkRYN2Mxb1ZPUUpMSQ?oc=5",
-   "date": "2026-12-15T16:25:31+00:00",
-   "source": "la Repubblica (via Google News)",
-   "category": "sa",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "77d1b167",
-   "title": "Probiota Americas sets its sights on Boston",
-   "link": "https://www.nutraingredients.com/Article/2026/12/15/probiota-americas-sets-its-sights-on-boston/",
-   "date": "2026-12-15T16:14:05+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Probiota Americas 2027 will be held June 9–11 at Encore Boston Harbor, focusing on advances in probiotics, prebiotics, and the microbiome industry, including scientific, business, and regulatory topics.",
-   "topics": [
-    "probiotics",
-    "prebiotics",
-    "gut-health"
-   ]
-  },
-  {
-   "id": "fec0955c",
-   "title": "Novartis wins first FDA approval for Sjögren’s in Khondaya—with a catch",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFpHZEU3bGxTUEIzU3pYcG4zTzJDM3o0UGcxcUg4MnIwdGV5Z0xaTlEzQVhhV04yRkhGVXlvdXl5TWphVXoxVlRXMm9YMnlQN0VNbDNncGNPWnEwRmZYa081Nlc0YWNUX0tTaWNGMnllZnB6NTFZaEJoMlFYcnltY1ZUUktBSHUtcGh1MlR6QmczMU1xY0Zv?oc=5",
-   "date": "2026-12-15T15:49:21+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
   }
  ],
- "itemCount": 2212,
+ "itemCount": 2197,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4173,15 +4036,15 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 32,
-   "new": 0
+   "items": 33,
+   "new": 3
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 77,
+   "items": 73,
    "new": 0
   },
   {
@@ -4197,7 +4060,7 @@
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 90,
+   "items": 86,
    "new": 0
   },
   {
@@ -4221,8 +4084,8 @@
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 69,
-   "new": 1
+   "items": 73,
+   "new": 2
   },
   {
    "name": "BioPharma Dive",
@@ -4293,8 +4156,8 @@
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 55,
-   "new": 1
+   "items": 58,
+   "new": 0
   },
   {
    "name": "Health-e News",
