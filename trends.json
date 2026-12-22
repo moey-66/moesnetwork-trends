@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:15:45.787536Z",
+ "generatedAt": "2026-12-22T23:50:50.042221Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -327,11 +327,11 @@
    "kind": "topic",
    "score": 36,
    "direction": "flat",
-   "growth": 0.85,
+   "growth": 0.86,
    "recent": 11,
-   "baseline": 118,
-   "mentions": 129,
-   "sources": 61,
+   "baseline": 117,
+   "mentions": 128,
+   "sources": 60,
    "recentSources": 8,
    "categories": [
     "news"
@@ -417,15 +417,66 @@
    ]
   },
   {
+   "id": "cognitive",
+   "label": "Brain & cognition",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 29,
+   "direction": "flat",
+   "growth": 1.24,
+   "recent": 3,
+   "baseline": 20,
+   "mentions": 23,
+   "sources": 18,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1,
+    1,
+    0,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Lion’s Mane may improve cognitive performance and wellbeing: Real-world human trial",
+     "link": "https://www.nutraingredients.com/Article/2026/12/21/lions-mane-may-improve-cognitive-performance-and-wellbeing/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
+     "source": "Healthline (via Google News)"
+    },
+    {
+     "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
+     "link": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+     "source": "STAT"
+    }
+   ]
+  },
+  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 32,
+   "score": 26,
    "direction": "flat",
-   "growth": 0.78,
-   "recent": 11,
-   "baseline": 130,
+   "growth": 0.71,
+   "recent": 10,
+   "baseline": 131,
    "mentions": 141,
    "sources": 90,
    "recentSources": 10,
@@ -463,57 +514,6 @@
      "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
      "source": "Healthline (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "cognitive",
-   "label": "Brain & cognition",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 28,
-   "direction": "flat",
-   "growth": 1.2,
-   "recent": 3,
-   "baseline": 21,
-   "mentions": 24,
-   "sources": 19,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    2,
-    1,
-    1,
-    0,
-    3,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Lion’s Mane may improve cognitive performance and wellbeing: Real-world human trial",
-     "link": "https://www.nutraingredients.com/Article/2026/12/21/lions-mane-may-improve-cognitive-performance-and-wellbeing/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
-     "source": "Healthline (via Google News)"
-    },
-    {
-     "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
-     "link": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
-     "source": "STAT"
     }
    ]
   },
@@ -659,6 +659,57 @@
      "title": "Vegan Probiotics Market Growth Through 2035 Supported by Rising Gut Health Focus - News and Statistics",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjhEM3lQdkFrajlYQ3NBa19zQWdlb0E1UGI5V21yUFBoY1hOUGZraVVFZFJoUkFUT0JmLWFZWVlycFdOSHpGNW5kUDRkblliR2hhTElfVk5xQnc1ZE8zT01fWEFBb0Rja3JSSVhpczU4NVVyalQyREZFOUcweUo2VXlhV0lRdG1yYkRwdFd1VDladFNFRHFlZXdteVltSHpkWkYtTC1ubw?oc=5",
      "source": "IndexBox (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
+   "kind": "topic",
+   "score": 15,
+   "direction": "flat",
+   "growth": 0.92,
+   "recent": 4,
+   "baseline": 40,
+   "mentions": 44,
+   "sources": 11,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "regulatory"
+   ],
+   "spark": [
+    4,
+    2,
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    0,
+    2,
+    2
+   ],
+   "examples": [
+    {
+     "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+     "source": "FDA recalls"
+    },
+    {
+     "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+     "source": "FDA recalls"
+    },
+    {
+     "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+     "source": "FDA recalls"
     }
    ]
   },
@@ -910,11 +961,11 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.54,
+   "growth": 0.55,
    "recent": 4,
-   "baseline": 74,
-   "mentions": 78,
-   "sources": 62,
+   "baseline": 73,
+   "mentions": 77,
+   "sources": 61,
    "recentSources": 4,
    "categories": [
     "news"
@@ -960,11 +1011,11 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.63,
+   "growth": 0.65,
    "recent": 3,
-   "baseline": 48,
-   "mentions": 51,
-   "sources": 24,
+   "baseline": 46,
+   "mentions": 49,
+   "sources": 22,
    "recentSources": 2,
    "categories": [
     "news"
@@ -1142,56 +1193,54 @@
      "source": "FoodNavigator"
     }
    ]
-  },
-  {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.55,
-   "recent": 2,
-   "baseline": 40,
-   "mentions": 42,
-   "sources": 11,
-   "recentSources": 2,
-   "categories": [
-    "news",
-    "regulatory"
-   ],
-   "spark": [
-    4,
-    2,
-    1,
-    0,
-    0,
-    1,
-    2,
-    1,
-    2,
-    2,
-    1,
-    0,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-     "source": "FDA recalls"
-    },
-    {
-     "title": "Nestlé, Danone & Lactalis infant formula crisis: Investigation findings",
-     "link": "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/",
-     "source": "FoodNavigator"
-    }
-   ]
   }
  ],
  "phrases": [],
  "items": [
+  {
+   "id": "d7ea0507",
+   "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+   "date": "2026-12-22T21:24:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious...",
+   "topics": [
+    "recalls"
+   ]
+  },
+  {
+   "id": "3243d71f",
+   "title": "AstraZeneca axes bispecific cancer drug in research setback",
+   "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "date": "2026-12-22T21:16:00+00:00",
+   "source": "BioPharma Dive",
+   "category": "pharma",
+   "summary": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+   "topics": []
+  },
+  {
+   "id": "a8dcb453",
+   "title": "2026 SupplySide Global Show Report",
+   "link": "https://www.nutritionaloutlook.com/view/2026-supplyside-global-show-report",
+   "date": "2026-12-22T20:10:12+00:00",
+   "source": "Nutritional Outlook",
+   "category": "news",
+   "summary": "The latest trends and developments from SupplySide Global 2026 curated by Nutritional Outlook",
+   "topics": []
+  },
+  {
+   "id": "e0a7e9c3",
+   "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+   "date": "2026-12-22T19:06:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an...",
+   "topics": [
+    "recalls"
+   ]
+  },
   {
    "id": "0f180f4e",
    "title": "Swimming Upstream: Male Fertility’s Evidence Problem",
@@ -1242,6 +1291,16 @@
    "source": "STAT",
    "category": "pharma",
    "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+   "topics": []
+  },
+  {
+   "id": "f13e135b",
+   "title": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTURtWkZiLW9jamE5MG1KeDJJcmRUajZKaGgyZW90ekJKTE16Q05DZHlXQ3JJQTRMSlRWYU1GODlkeHVpUlpNTUppam45RnVlUlhuUkdiWi11aUpOeGxzcWxFNHRRVWJONEdBdnlZUThVSFRMMlJHZ3FlR09ENjA0N0QzSTVpcGdHNXIzakpCS1MwNkl6aDNOX3VQYWg2UVJCQ3JOaWlJcXR6S0lkQ3FZRDdqdk8?oc=5",
+   "date": "2026-12-22T16:30:00+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
    "topics": []
   },
   {
@@ -1431,6 +1490,16 @@
    "topics": []
   },
   {
+   "id": "455e90bf",
+   "title": "MacroGenics cuts midstage cancer bispecific following serious side effects",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3lVdDZVQ1RiLVhTd3Z1dzgtOHdKQ0FvUG1Hek0xSEdVTVozSTRHaU1OSTMyYWxKMWFlUXh5blBpcDc2ZVVHUk85a2xTdlV3QWZJazlrb25nUXMzeENYQ3lMNExsTFVfSTRPSWdhZzRhMGVYcnpsdGxXOFI5ODJRRl9LV1A2QzJoZmRHMVp0c1pQVzhwakppYWEtMG85ZXR6UURsVGh4d1NtSmdrbTNlOUhSaw?oc=5",
+   "date": "2026-12-22T13:28:09+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "9a916550",
    "title": "AstraZeneca pens $440M licensing pact for SpliSense respiratory oligonucleotide",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkVTcnRQZ3FnYTZSanMxMl83am4zYkVqcHlFc2Q2WkxiQTJiMTdvcGxMYzA5NFBSVzItc2g3cmtJM09CTlF2NllQUzFKXy03Mldna1JBUVNYb3hla3JrcXBmUXUwSk9Fa25JTG1ma3JPSHZwci1wTmhWTnM2T1NZeHF0WnVoU3RkR3JSQ1FpWUhnNlY1MlhZb09IeFotQ3VRMk9LblhKMzk?oc=5",
@@ -1534,6 +1603,16 @@
    "source": "STAT",
    "category": "pharma",
    "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+   "topics": []
+  },
+  {
+   "id": "0462c2bb",
+   "title": "FSSAI grants licences to 7,324 manufacturers of health supplements, nutraceuticals",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlVNZm9UWHJFdHVDYXJHYXpSQVFaMlZCVFNWNTZpY2MtLUU3bTVJWVNmZElybFl1WkJPcjc0YnJnVzhGZ3laVE1XXzdWSXVvTThjeWNfMmZxR2VBNFFVam5LTnBWVTZwWEtaMHJlWmRmanZ2VkIyM2dvODUwb096cVFKM2hfWHdqdWRIaGdwMUduVFJxcmhYWnBFWWRNVU1CUVI4b2xXWDlGNmxCNUtRVXlKMG1JQQ?oc=5",
+   "date": "2026-12-22T10:49:17+00:00",
+   "source": "The Hawk (via Google News)",
+   "category": "sa",
+   "summary": "",
    "topics": []
   },
   {
@@ -4449,86 +4528,9 @@
    "category": "pharma",
    "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
    "topics": []
-  },
-  {
-   "id": "0e01baf9",
-   "title": "Shine rakes in $310M to fuel fusion technology for radiopharmaceutical isotopes and more",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREdMc2Y2NjlrTE11aGJ6cDdmMlhHWGdZOVBrNUI0OFVpNUxDWTloNnB5Y01sR1l5Y3NSOWxyMEsxX0JCa2piNDhKMklqRTdfMEhseXBhOVlDblhaaEw0Mjh5cl9XcWFOTmRMZXJaY2xFeFlpUlpsd1dSbXNnOTgwUGpPMndFbklwT3Zr?oc=5",
-   "date": "2026-12-17T13:15:33+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "8384d321",
-   "title": "NOW survey: Reviews and science boost supplement brand trust",
-   "link": "https://www.nutraingredients.com/Article/2026/12/17/now-survey-reviews-and-science-boost-dietary-supplement-brand-trust/",
-   "date": "2026-12-17T13:01:39+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "A consumer survey commissioned by supplement company NOW found that nearly 30% of dietary supplement users plan to increase their consumption in 2027, with adults aged 25 to 34 leading this trend. While overall wellness, energy, and...",
-   "topics": []
-  },
-  {
-   "id": "cde27f2b",
-   "title": "Precision biotics have a precision problem",
-   "link": "https://www.nutraingredients.com/Article/2026/12/17/precision-biotics-have-a-precision-problem/",
-   "date": "2026-12-17T13:01:09+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Precision biotics are marketed as targeted gut health ingredients designed for specific users and conditions, but current scientific evidence often fails to match this promise, with most research focusing on mechanisms rather than...",
-   "topics": [
-    "gut-health"
-   ]
-  },
-  {
-   "id": "9389633e",
-   "title": "Spate forecasts beauty-from-within supplement trends for 2027",
-   "link": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/",
-   "date": "2026-12-17T13:00:33+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Consumer interest in beauty-from-within supplements is shifting toward recognizable ingredients like glutathione, biotin, hyaluronic acid, and collagen, with notable growth in these categories and a preference for convenient delivery...",
-   "topics": [
-    "collagen",
-    "skin-beauty"
-   ]
-  },
-  {
-   "id": "7d22150a",
-   "title": "Everything, Everywhere, All at Once: Navigating the Biotics Multiverse in 2026",
-   "link": "https://www.nutraingredients.com/Article/2026/12/17/ipas-2026-review-navigating-the-biotics-multiverse/",
-   "date": "2026-12-17T12:59:59+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "In 2026, the global biotics industry, led by IPA, faced both scientific breakthroughs and persistent regulatory challenges, drawing parallels to navigating multiple realities as depicted in \"Everything Everywhere All at Once.\" Key...",
-   "topics": []
-  },
-  {
-   "id": "334e30c3",
-   "title": "New rules, new challenges – what’s in store for sports nutrition in 2027?",
-   "link": "https://www.nutraingredients.com/Article/2026/12/16/new-rules-new-challenges-whats-in-store-for-sports-nutrition-in-2027/",
-   "date": "2026-12-17T12:01:07+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "2026 was a busy year for food regulation. The UK and EU took a major step towards rebuilding their trading relationship, Europe’s packaging reforms entered into application, and food processing continued to make headlines and attract...",
-   "topics": [
-    "sports"
-   ]
-  },
-  {
-   "id": "4b0851b1",
-   "title": "J&J-backed Airfield Bio lands $285M series A ahead of phase 2 flight for COPD bispecific",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWxxb20tZkRwczFnWVFHc2VpSUdxMXRRMHZ6alVhcGl2dWdkY2JNU2lVQWNaeU1BRnVpX18yWEtheTRuOEsxMDJJb0p3dV95clhBSjA5allxd3Q3X3YwWVdoTFFIbXowSUtNcHEyWndPU2VNeTdEcUxhUnVnUTNzV2k5RGxPN3hwc2k0TXNTWWZpUFBKMjkyY3lFdXp0d3VmeDMxTjVkdw?oc=5",
-   "date": "2026-12-17T12:00:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
   }
  ],
- "itemCount": 2295,
+ "itemCount": 2299,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4536,7 +4538,7 @@
    "category": "news",
    "ok": true,
    "items": 20,
-   "new": 5
+   "new": 0
   },
   {
    "name": "FoodNavigator",
@@ -4544,7 +4546,7 @@
    "category": "news",
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Nutritional Outlook",
@@ -4552,7 +4554,7 @@
    "category": "news",
    "ok": true,
    "items": 30,
-   "new": 2
+   "new": 1
   },
   {
    "name": "SupplySide Supplement Journal",
@@ -4575,8 +4577,8 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 31,
-   "new": 2
+   "items": 32,
+   "new": 1
   },
   {
    "name": "Google News: probiotics",
@@ -4584,7 +4586,7 @@
    "category": "news",
    "ok": true,
    "items": 82,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News: gut health",
@@ -4592,22 +4594,23 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 80,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 52,
+   "items": 55,
    "new": 0
   },
   {
@@ -4615,16 +4618,16 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 95,
-   "new": 1
+   "items": 92,
+   "new": 0
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 70,
-   "new": 3
+   "items": 71,
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4632,7 +4635,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 3
+   "new": 1
   },
   {
    "name": "PharmaTimes",
@@ -4648,7 +4651,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 9
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4656,7 +4659,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News: Fierce Pharma / Fierce Biotech",
@@ -4664,7 +4667,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 3
+   "new": 2
   },
   {
    "name": "FDA press releases",
@@ -4680,14 +4683,14 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 2
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 25,
+   "items": 24,
    "new": 0
   },
   {
@@ -4696,7 +4699,7 @@
    "category": "sa",
    "ok": true,
    "items": 65,
-   "new": 3
+   "new": 1
   },
   {
    "name": "Health-e News",
