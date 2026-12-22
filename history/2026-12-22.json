@@ -1,68 +1,53 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T03:54:02.844194Z",
+ "generatedAt": "2026-12-22T11:30:22.357742Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
   {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "score": 48,
-   "direction": "flat",
-   "growth": 0.99,
-   "recent": 14,
-   "baseline": 128,
-   "recentSources": 12,
+   "id": "cognitive",
+   "label": "Brain & cognition",
+   "group": "Health area",
+   "score": 44,
+   "direction": "up",
+   "growth": 1.55,
+   "recent": 4,
+   "baseline": 20,
+   "recentSources": 4,
    "categories": [
-    "news"
+    "news",
+    "pharma"
    ],
    "articles": [
     {
-     "title": "Should you take creatine for memory? A neurologist explains",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjd3S21LTE96SnN6a2dXVzFSYTlKdHpZR0M2bVIzU1N6aExVcjYtN1pIb0QyRWQ5RWJnejhQTXYtV0NITWM0ZFc5a2VKQkVBSEdkRUJtdnlJUlNmUWpzd29rU3ZINDZ3ci1xbTdXa0RKbmNOZFZzTzNxalJ1NGNjWmNqeVB0bFkxaGRvejl3cE55N2RjS0d2dWJDZEdHWTdxckQzSEhXLU8?oc=5",
-     "source": "Medical News Today (via Google News)",
-     "date": "2026-12-21T15:55:38+00:00",
+     "title": "Lion’s Mane may improve cognitive performance and wellbeing: Real-world human trial",
+     "link": "https://www.nutraingredients.com/Article/2026/12/21/lions-mane-may-improve-cognitive-performance-and-wellbeing/",
+     "source": "NutraIngredients",
+     "date": "2026-12-21T14:40:21+00:00",
+     "category": "news",
+     "summary": "A decentralized, randomized, double-blind, placebo-controlled study found that daily supplementation with 2 g of Lion’s Mane mushroom (fruiting body and mycelial biomass) led to modest but clinically significant improvements in visual..."
+    },
+    {
+     "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
+     "source": "Healthline (via Google News)",
+     "date": "2026-12-21T13:30:26+00:00",
      "category": "news",
      "summary": ""
     },
     {
-     "title": "CrossFit Champ Kevin Koester, 60, Shares His 6 Daily Health Staples – From Sleep to Creatine",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFAwak1HNEZ5cGVDNVJCVHlSSHZyb2lJX2dFUHpXWW5YWWdNcGgzQzVqWTRPVXk4a3pPY0JnWWUydFJZdTZPem5ienhVR0kxU2ZTZENNZWZtdl9mWXc1U2ptY3hqbTFCRlJYUVNlZFpLS0VDR0g4cjREVHR1S3BIXzVrQTFITHd5YlE?oc=5",
-     "source": "Men's Health (via Google News)",
-     "date": "2026-12-21T15:02:26+00:00",
-     "category": "news",
-     "summary": ""
+     "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
+     "link": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+     "source": "STAT",
+     "date": "2026-12-21T09:30:00+00:00",
+     "category": "pharma",
+     "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims."
     },
     {
-     "title": "Does Creatine Actually Cause Hair Loss? Here's What the Science Says",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5",
-     "source": "Esquire India (via Google News)",
-     "date": "2026-12-21T10:36:23+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "All the Benefits of Creatine for Women, Explained by the Experts",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcm9tMlh6enRta29HaFhidW1LN2RfeUI2VFdoZVVxaE0wSWdnRkFqNEROcG16c2YxSDJ5ejFaeTRjQUlNUk1ZQmFSYTY4RndLSTBJaDFkZktNNzRoNlo2aEhkQjFYamYwbmwybm9BLUxhSGt2MFFfOTNQMVlMMjktTjZRS0Q5ejdJM2FMRUNlZ2R3aVJj?oc=5",
-     "source": "SSBCrack (via Google News)",
-     "date": "2026-12-21T09:50:17+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Should Women Take Creatine? Benefits for Strength, Memory, and Bone Density",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRE5yTExRdlJMTXNkaVFtUUN4cGtCOTlhTTN2c2l5ODlaMHRxcnpYZDZBVzZ6ZHZpRHVKazFLZUVoaUFRSktBUG1YaXlRSkt4bDE3MFRQZE5vcDlkNnJReWdydnFFb3ZoZ3JieWxON2JrU0JqTlpjbkJIelRia1EyU3g1eFAwcEFQb1BwcHc3WjdEem5OdGU0RDRwRWVJT0dCbUh1MnBIMA?oc=5",
-     "source": "Onlymyhealth (via Google News)",
-     "date": "2026-12-21T07:42:23+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Classic Supps teases Orange and Grape for Classic Creatine",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlA4cU9TMy11Vm14RW05QS1vVERSRXJ2aFRPTUcySzZfd3YwWnlwU1pNeVlEMHZwSmozblZMeXkwd2hWZjFnbEFIa1hJb09Rc2xzN0VOa0NKSVZpZnNLVzRraGdXWnl2dldJOVAtbDV6ZHpoWEVLTC1BeGVCbU9VMFpsSQ?oc=5",
-     "source": "Stack3d (via Google News)",
-     "date": "2026-12-20T20:54:00+00:00",
+     "title": "Your Patients Are Taking Brain Health Supplements. How Do They Know They’re Helping?",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmc5bkloQnRDeVNQMUUyNzMwckpUT25vZ09XNWVOZ2Qybk84RzF4MFFIaTRvRW05OHVoX010YVBpZEdjdEVvaFJkbDhkTDF3Qkh3QVFCV3NhQ0lMdlFrWDBvdlVYUEl6LTNWWkpVRlp5UVJQVjl0NTRxcEs4SzljVjhXSDR3RV9WdWVIXzdQTjRBWUU?oc=5",
+     "source": "Verywell Health (via Google News)",
+     "date": "2026-12-19T18:15:00+00:00",
      "category": "news",
      "summary": ""
     }
@@ -103,6 +88,70 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
      "source": "Marie Claire UK (via Google News)",
      "date": "2026-12-20T16:00:00+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "score": 43,
+   "direction": "flat",
+   "growth": 0.92,
+   "recent": 13,
+   "baseline": 128,
+   "recentSources": 11,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Should you take creatine for memory? A neurologist explains",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjd3S21LTE96SnN6a2dXVzFSYTlKdHpZR0M2bVIzU1N6aExVcjYtN1pIb0QyRWQ5RWJnejhQTXYtV0NITWM0ZFc5a2VKQkVBSEdkRUJtdnlJUlNmUWpzd29rU3ZINDZ3ci1xbTdXa0RKbmNOZFZzTzNxalJ1NGNjWmNqeVB0bFkxaGRvejl3cE55N2RjS0d2dWJDZEdHWTdxckQzSEhXLU8?oc=5",
+     "source": "Medical News Today (via Google News)",
+     "date": "2026-12-21T15:55:38+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "CrossFit Champ Kevin Koester, 60, Shares His 6 Daily Health Staples – From Sleep to Creatine",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFAwak1HNEZ5cGVDNVJCVHlSSHZyb2lJX2dFUHpXWW5YWWdNcGgzQzVqWTRPVXk4a3pPY0JnWWUydFJZdTZPem5ienhVR0kxU2ZTZENNZWZtdl9mWXc1U2ptY3hqbTFCRlJYUVNlZFpLS0VDR0g4cjREVHR1S3BIXzVrQTFITHd5YlE?oc=5",
+     "source": "Men's Health (via Google News)",
+     "date": "2026-12-21T15:02:26+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
+     "source": "Healthline (via Google News)",
+     "date": "2026-12-21T13:30:26+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Does Creatine Actually Cause Hair Loss? Here's What the Science Says",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5",
+     "source": "Esquire India (via Google News)",
+     "date": "2026-12-21T10:36:23+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "All the Benefits of Creatine for Women, Explained by the Experts",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcm9tMlh6enRta29HaFhidW1LN2RfeUI2VFdoZVVxaE0wSWdnRkFqNEROcG16c2YxSDJ5ejFaeTRjQUlNUk1ZQmFSYTY4RndLSTBJaDFkZktNNzRoNlo2aEhkQjFYamYwbmwybm9BLUxhSGt2MFFfOTNQMVlMMjktTjZRS0Q5ejdJM2FMRUNlZ2R3aVJj?oc=5",
+     "source": "SSBCrack (via Google News)",
+     "date": "2026-12-21T09:50:17+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Should Women Take Creatine? Benefits for Strength, Memory, and Bone Density",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRE5yTExRdlJMTXNkaVFtUUN4cGtCOTlhTTN2c2l5ODlaMHRxcnpYZDZBVzZ6ZHZpRHVKazFLZUVoaUFRSktBUG1YaXlRSkt4bDE3MFRQZE5vcDlkNnJReWdydnFFb3ZoZ3JieWxON2JrU0JqTlpjbkJIelRia1EyU3g1eFAwcEFQb1BwcHc3WjdEem5OdGU0RDRwRWVJT0dCbUh1MnBIMA?oc=5",
+     "source": "Onlymyhealth (via Google News)",
+     "date": "2026-12-21T07:42:23+00:00",
      "category": "news",
      "summary": ""
     }
@@ -150,75 +199,67 @@
    ]
   },
   {
-   "id": "immunity",
-   "label": "Immunity",
-   "group": "Health area",
-   "score": 35,
-   "direction": "up",
-   "growth": 1.93,
-   "recent": 2,
-   "baseline": 5,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "How microbiome science is shaping product development [Video]",
-     "link": "https://www.vitafoodsinsights.com/digestive-health/how-microbiome-science-is-shaping-product-development-video",
-     "source": "Vitafoods Insights",
-     "date": "2026-12-21T05:00:00+00:00",
-     "category": "news",
-     "summary": "This fireside chat from Vitafoods Europe brings together experts to explore current understanding of the gut microbiome and its role in digestion, immunity, and metabolic health."
-    },
-    {
-     "title": "wildwonder Strawberry Passion Sparkling Probiotic Drink, 12 Pack | Gut health & immune support | 5g prebiotic fiber | Live probiotics | Organic, vegan, low sugar | 12oz | Seen on Shark Tank",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlgtWlYtdTE0TmZvSkNUQUI3bmthaDNYQWppLXZJWHhKUXlIX01qS1Y5c0psRHlrZ3d4cXQyd2hLT0NPN3pUVUN5SFFZQ052Mkx3WkJZNnk5YjRvcDJjTno2RmY5bVp3VEVBSlFTZUk0NVFRc2I4V3ZyN0NQa01VSFJzbGc?oc=5",
-     "source": "Whole Foods Market (via Google News)",
-     "date": "2026-12-19T04:29:12+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "cognitive",
-   "label": "Brain & cognition",
-   "group": "Health area",
-   "score": 29,
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
+   "score": 33,
    "direction": "flat",
-   "growth": 1.24,
-   "recent": 3,
-   "baseline": 20,
-   "recentSources": 3,
+   "growth": 0.82,
+   "recent": 8,
+   "baseline": 90,
+   "recentSources": 7,
    "categories": [
     "news",
     "pharma"
    ],
    "articles": [
     {
-     "title": "Lion’s Mane may improve cognitive performance and wellbeing: Real-world human trial",
-     "link": "https://www.nutraingredients.com/Article/2026/12/21/lions-mane-may-improve-cognitive-performance-and-wellbeing/",
-     "source": "NutraIngredients",
-     "date": "2026-12-21T14:40:21+00:00",
-     "category": "news",
-     "summary": "A decentralized, randomized, double-blind, placebo-controlled study found that daily supplementation with 2 g of Lion’s Mane mushroom (fruiting body and mycelial biomass) led to modest but clinically significant improvements in visual..."
-    },
-    {
-     "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
-     "link": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
-     "source": "STAT",
-     "date": "2026-12-21T09:30:00+00:00",
-     "category": "pharma",
-     "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims."
-    },
-    {
-     "title": "Your Patients Are Taking Brain Health Supplements. How Do They Know They’re Helping?",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmc5bkloQnRDeVNQMUUyNzMwckpUT25vZ09XNWVOZ2Qybk84RzF4MFFIaTRvRW05OHVoX010YVBpZEdjdEVvaFJkbDhkTDF3Qkh3QVFCV3NhQ0lMdlFrWDBvdlVYUEl6LTNWWkpVRlp5UVJQVjl0NTRxcEs4SzljVjhXSDR3RV9WdWVIXzdQTjRBWUU?oc=5",
-     "source": "Verywell Health (via Google News)",
-     "date": "2026-12-19T18:15:00+00:00",
+     "title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1Z6X2p1WGhGbS1Mdzc4cWFIcWw0R1pDaTFUTVdKam4tdHhVSDU3Z0JCUVJ2VFBEMFhEWlFLNXZwbnl6UXdmdXpNSXQwRGZERl93dFpzR0szeHpQbXF4dEJ4U25PNXp5T2toTk1hREw3NllWZzRZMG9LUGEzXzZmRVVEMXEyTDlKbmRvZ2FDTlBTUnp1SnQ2bm5mNGdrZ2JYclVhbDAyclhXWTV3Z0Y3dFB3?oc=5",
+     "source": "New Scientist (via Google News)",
+     "date": "2026-12-22T10:32:00+00:00",
      "category": "news",
      "summary": ""
+    },
+    {
+     "title": "Suppliers back GLP-1 support, longevity & protein quality as 2027 nutrition trends",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODVDZTJYTGtDdy0wd1ZBUVdVU0FxOElCZE82YjExVUlQa0lxTHhUZzlyYkIxR3lydFYtemZ1MkwteFZyc3c1Mkp0S0hNQ0lTU2xaSTdOQ3BQTmZSNWR0Tl9YTk5iM0U2bWpvWXhLWDFEeE5OLWZoZndITFB6TkFhWXg4am9DZHFoWUhqNVNzQS1TRVZzN1liZlQ2YjcyR1k?oc=5",
+     "source": "Nutrition Insight (via Google News)",
+     "date": "2026-12-22T08:33:50+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
+     "link": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
+     "source": "Pharmaceutical Technology",
+     "date": "2026-12-21T16:47:34+00:00",
+     "category": "pharma",
+     "summary": "The deal includes a dual GLP-1/GIP receptor agonist, which is dosed once every two weeks."
+    },
+    {
+     "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+     "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+     "source": "BioPharma Dive",
+     "date": "2026-12-21T16:39:00+00:00",
+     "category": "pharma",
+     "summary": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
+    },
+    {
+     "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5",
+     "source": "Fierce Biotech (via Google News)",
+     "date": "2026-12-21T13:33:31+00:00",
+     "category": "pharma",
+     "summary": ""
+    },
+    {
+     "title": "聚焦中国：茅台下一步动作、原料供应风险、GLP-1与肠道健康",
+     "link": "https://www.foodnavigator.com/Article/2026/12/21/6NYGYFNDZZFDPMWPZW6CS5WLSU/",
+     "source": "FoodNavigator",
+     "date": "2026-12-21T08:08:05+00:00",
+     "category": "news",
+     "summary": "从茅台的数字化转型到欧洲对中国原料的依赖，本期探讨行业关键动态，以及 GLP-1 营养、植物基创新与肠道健康领域的新兴机遇"
     }
    ]
   },
@@ -255,15 +296,143 @@
    ]
   },
   {
+   "id": "probiotics",
+   "label": "Probiotics",
+   "group": "Ingredient",
+   "score": 18,
+   "direction": "flat",
+   "growth": 0.71,
+   "recent": 9,
+   "baseline": 118,
+   "recentSources": 6,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Skin Health Probiotic Supplement Market (2033): Gut-Skin",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGFLQVpBd2Q0X0x6TkpNMUxGNXdkb2UxM0lUQ3lCZWVOV0Rkb09HNTYyY3Fia0pjZ3Z1YURQaWQwRWhWUFl4X1ktWUVRTW1zSjh6X3NVT0w3djcyS2ppZDB4em9QcGJENmdUYUs5QkxkR096TDE1S1I1TUl5RnBxTjdvMFA0eUphRFpXQXY2am54UGM?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-22T07:20:27+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "World Freeze-Dried Probiotic Powders - Market Analysis, Forecast, Size, Trends and Insights",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXJKNHF6NjQzNUpjamttZEVKc2J3czFndUVvanc4N1FOREJBcmg3dVE3Yng3ZmJXbEY3VVNOQ2dMckdieU9hSDJoOHFURlBmemJyT0p0aEg2VjRBWkR2MTRETVN2VW1mS00xNUpGV3VDWmtOWGxTTms5UElkSHJ4WFBFQVNzcmF6OUE2MnV3X05HeU9kc0k3TWlRMUxpLXZmZkVENXdYcUQ0QkZ5VEpLWlEwSEJEa21GZ3N6bTFHZzNPaXRHR0t4YWx2X1RRakFU?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-22T01:42:52+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Biome Australia (ASX:BIO): ASX Listed Probiotics Group Makes a Probiotic Locally",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0pGdHFicUIxcmozVFpOVXExRkd2ZjdKTDNWNGthTzBPZ0pXVW1kbXdBMWtkbEhDRkpMSV9RWHFJV3F5eVhxLVpXWUtJemtzUld5NG5qa0dpUWVVc1dWTWdPTUNKdVJDN0xEWkRycm54V09lNE5WbzB4bm9hY2tmLXZqNW5kam9LUXZKX0JMN2F2Z3Y2RFFaWk91eHFFLTN0U2JTLTZDSmJZcTJnbHJlbjhLUTBJMk80S1paNVZWVQ?oc=5",
+     "source": "Kalkine Media (via Google News)",
+     "date": "2026-12-22T01:08:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "ProDentim Reviews: ProDentim Publishes Use Directions for Its Oral Probiotic Tablets, Confirms They Do Not Replace Dental Care",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSnRfbUhhVmtSMWRRbVFSdC13Q0lYWmtsZk40WjF4N3hwY2hRVk1WN0tOeklDN0VtbzJNaGdWczhzdHY2U2F0Q2xGQU44TmRTWEx2aHRwSFphdFVXVW5DM1Viejd4ZlgzeDhyZEk2Y3FWa21qYWZjb1hyMW9zcllTSVVIQ2N3UzQ5LWd0c0c2UXJtNW1uU1lub2taaXBYd2R6ZFlqc3pnRkdMOVJ0elE5OE9YaV96cWx4YlZNT3Buek1fcWd6RnRLRjU3U3loQy0wSHY3aFBLellnWVVwZFlFVHJ1OThFV0NSZHlWX216cFgwUXI4cjVzQWo0UWxkc2g4V3VVenRXWQ?oc=5",
+     "source": "USA Today (via Google News)",
+     "date": "2026-12-21T21:19:32+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Vegan Probiotics Market Growth Through 2035 Supported by Rising Gut Health Focus - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjhEM3lQdkFrajlYQ3NBa19zQWdlb0E1UGI5V21yUFBoY1hOUGZraVVFZFJoUkFUT0JmLWFZWVlycFdOSHpGNW5kUDRkblliR2hhTElfVk5xQnc1ZE8zT01fWEFBb0Rja3JSSVhpczU4NVVyalQyREZFOUcweUo2VXlhV0lRdG1yYkRwdFd1VDladFNFRHFlZXdteVltSHpkWkYtTC1ubw?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-21T14:11:26+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Why Is the Lactobacillus Probiotic Market Gaining Momentum Amid",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjkxckpxNkN6NTJFb1MtODJ1WlVYeW5lc2k4dkd2d1YtZ0FaaG1ud0dnc3ZjNXdiZjVjdHROeXNCSDNXX3VQa0M1YUlKSUlCaEpSNEtsWXdEYUFFMnpiTk5OVlg2dUQ1bDlUcTFidEZqNlNvUWtHSWZIQjctclVGMV8xRnhDek1JQ3RYVXBtMVFnRHhvUDJVMXZlY0xDeG15?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-21T12:30:00+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "supplement-reg",
+   "label": "Supplement regulation",
+   "group": "Regulatory",
+   "score": 16,
+   "direction": "flat",
+   "growth": 1.23,
+   "recent": 2,
+   "baseline": 13,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "New York Governor Hochul Signs Law With Food Date-Labeling Requirements Contingent on Dietary Supplement Exemption",
+     "link": "https://www.nutritionaloutlook.com/view/new-york-governor-hochul-signs-law-with-food-date-labeling-requirements-contingent-on-dietary-supplement-exemption",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-21T20:31:54+00:00",
+     "category": "news",
+     "summary": "The new law would place standardized food date-labeling requirements on food manufacturers. Hochul signed the law contingents on a chapter amendment that would exempt dietary supplements from the requirements."
+    },
+    {
+     "title": "Apricot kernel overdose prompts calls for warnings on supplement labels",
+     "link": "https://www.vitafoodsinsights.com/regulations/apricot-kernel-overdose-prompts-calls-for-warnings-on-supplement-labels",
+     "source": "Vitafoods Insights",
+     "date": "2026-12-21T05:00:00+00:00",
+     "category": "news",
+     "summary": "The father of a man who died from cyanide poisoning linked to apricot kernels is calling for the ingredient to be banned. What are the implications for the supplement industry?"
+    }
+   ]
+  },
+  {
+   "id": "m-and-a",
+   "label": "Deals & acquisitions",
+   "group": "Market",
+   "score": 12,
+   "direction": "up",
+   "growth": 1.59,
+   "recent": 2,
+   "baseline": 8,
+   "recentSources": 1,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Across the Nutraverse: Lemme acquisition, NMN in Europe, ingredient exclusivity in Australia",
+     "link": "https://www.nutraingredients.com/Article/2026/12/21/this-weeks-nutraverse-lemme-acquisition-nmn-in-europe-ingredient-exclusivity-in-australia/",
+     "source": "NutraIngredients",
+     "date": "2026-12-21T09:36:49+00:00",
+     "category": "news",
+     "summary": "The Quality Group plans to acquire Lemme, the supplement brand founded by Kourtney Kardashian Barker, highlighting continued strong growth and profitability, with the deal pending regulatory approval. In Europe, EffePharm’s NMN..."
+    },
+    {
+     "title": "Altor Equity Partners to acquire Swedish CDMO Wellma",
+     "link": "https://www.nutraingredients.com/Article/2026/12/21/altor-to-acquire-swedish-cdmo-wellma-from-systematic-growth/",
+     "source": "NutraIngredients",
+     "date": "2026-12-21T09:36:22+00:00",
+     "category": "news",
+     "summary": "Private equity firm Altor has agreed to acquire Wellma, a leading Swedish nutraceutical contract development and manufacturing organization (CDMO)."
+    }
+   ]
+  },
+  {
    "id": "gut-health",
    "label": "Gut health",
    "group": "Health area",
-   "score": 24,
-   "direction": "flat",
-   "growth": 0.79,
-   "recent": 8,
-   "baseline": 94,
-   "recentSources": 7,
+   "score": 5,
+   "direction": "down",
+   "growth": 0.6,
+   "recent": 6,
+   "baseline": 96,
+   "recentSources": 6,
    "categories": [
     "news"
    ],
@@ -319,212 +488,27 @@
    ]
   },
   {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "score": 19,
-   "direction": "flat",
-   "growth": 0.73,
-   "recent": 9,
-   "baseline": 115,
-   "recentSources": 6,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "World Freeze-Dried Probiotic Powders - Market Analysis, Forecast, Size, Trends and Insights",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXJKNHF6NjQzNUpjamttZEVKc2J3czFndUVvanc4N1FOREJBcmg3dVE3Yng3ZmJXbEY3VVNOQ2dMckdieU9hSDJoOHFURlBmemJyT0p0aEg2VjRBWkR2MTRETVN2VW1mS00xNUpGV3VDWmtOWGxTTms5UElkSHJ4WFBFQVNzcmF6OUE2MnV3X05HeU9kc0k3TWlRMUxpLXZmZkVENXdYcUQ0QkZ5VEpLWlEwSEJEa21GZ3N6bTFHZzNPaXRHR0t4YWx2X1RRakFU?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-22T01:42:52+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "ProDentim Reviews: ProDentim Publishes Use Directions for Its Oral Probiotic Tablets, Confirms They Do Not Replace Dental Care",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSnRfbUhhVmtSMWRRbVFSdC13Q0lYWmtsZk40WjF4N3hwY2hRVk1WN0tOeklDN0VtbzJNaGdWczhzdHY2U2F0Q2xGQU44TmRTWEx2aHRwSFphdFVXVW5DM1Viejd4ZlgzeDhyZEk2Y3FWa21qYWZjb1hyMW9zcllTSVVIQ2N3UzQ5LWd0c0c2UXJtNW1uU1lub2taaXBYd2R6ZFlqc3pnRkdMOVJ0elE5OE9YaV96cWx4YlZNT3Buek1fcWd6RnRLRjU3U3loQy0wSHY3aFBLellnWVVwZFlFVHJ1OThFV0NSZHlWX216cFgwUXI4cjVzQWo0UWxkc2g4V3VVenRXWQ?oc=5",
-     "source": "USA Today (via Google News)",
-     "date": "2026-12-21T21:19:32+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Vegan Probiotics Market Growth Through 2035 Supported by Rising Gut Health Focus - News and Statistics",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjhEM3lQdkFrajlYQ3NBa19zQWdlb0E1UGI5V21yUFBoY1hOUGZraVVFZFJoUkFUT0JmLWFZWVlycFdOSHpGNW5kUDRkblliR2hhTElfVk5xQnc1ZE8zT01fWEFBb0Rja3JSSVhpczU4NVVyalQyREZFOUcweUo2VXlhV0lRdG1yYkRwdFd1VDladFNFRHFlZXdteVltSHpkWkYtTC1ubw?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-21T14:11:26+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Why Is the Lactobacillus Probiotic Market Gaining Momentum Amid",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjkxckpxNkN6NTJFb1MtODJ1WlVYeW5lc2k4dkd2d1YtZ0FaaG1ud0dnc3ZjNXdiZjVjdHROeXNCSDNXX3VQa0M1YUlKSUlCaEpSNEtsWXdEYUFFMnpiTk5OVlg2dUQ1bDlUcTFidEZqNlNvUWtHSWZIQjctclVGMV8xRnhDek1JQ3RYVXBtMVFnRHhvUDJVMXZlY0xDeG15?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-21T12:30:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "BioGaia Plans 2027 Launch of Fast-Melting Probiotic Tablet Aimed at Digestive Discomfort",
-     "link": "https://www.nutritionaloutlook.com/view/biogaia-plans-2027-launch-fast-melting-probiotic-tablet-digestive-discomfort",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-21T11:00:00+00:00",
-     "category": "news",
-     "summary": "The tablet contains L. reuteri Protectis and is intended for adults and children from age 3, the company says."
-    },
-    {
-     "title": "United States Vaginal Health Probiotic Supplement Market Gains",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1luUU1NWlAxNXlhZWFnS1JZTVFJNmpWQU1mX1p5eXJtaXA0MjVfenpzSnQ2Z1duUEprc2pQa25aamZDb3VBejNIZ2U0OW5STXJPMTc1cnZsampJSHdKRlhtUHpPMGpSUnRJOWVDT1pLMF8za2JhVGEzYWEzUzJkR3A1ck5YeHd1REtWdy16dG5XVWVtRTA3X19PYktYNk0?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-21T10:16:30+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "supplement-reg",
-   "label": "Supplement regulation",
-   "group": "Regulatory",
-   "score": 16,
-   "direction": "flat",
-   "growth": 1.23,
-   "recent": 2,
-   "baseline": 13,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "New York Governor Hochul Signs Law With Food Date-Labeling Requirements Contingent on Dietary Supplement Exemption",
-     "link": "https://www.nutritionaloutlook.com/view/new-york-governor-hochul-signs-law-with-food-date-labeling-requirements-contingent-on-dietary-supplement-exemption",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-21T20:31:54+00:00",
-     "category": "news",
-     "summary": "The new law would place standardized food date-labeling requirements on food manufacturers. Hochul signed the law contingents on a chapter amendment that would exempt dietary supplements from the requirements."
-    },
-    {
-     "title": "Apricot kernel overdose prompts calls for warnings on supplement labels",
-     "link": "https://www.vitafoodsinsights.com/regulations/apricot-kernel-overdose-prompts-calls-for-warnings-on-supplement-labels",
-     "source": "Vitafoods Insights",
-     "date": "2026-12-21T05:00:00+00:00",
-     "category": "news",
-     "summary": "The father of a man who died from cyanide poisoning linked to apricot kernels is calling for the ingredient to be banned. What are the implications for the supplement industry?"
-    }
-   ]
-  },
-  {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
-   "score": 12,
-   "direction": "down",
-   "growth": 0.64,
-   "recent": 6,
-   "baseline": 90,
-   "recentSources": 5,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "articles": [
-    {
-     "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
-     "link": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
-     "source": "Pharmaceutical Technology",
-     "date": "2026-12-21T16:47:34+00:00",
-     "category": "pharma",
-     "summary": "The deal includes a dual GLP-1/GIP receptor agonist, which is dosed once every two weeks."
-    },
-    {
-     "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
-     "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-     "source": "BioPharma Dive",
-     "date": "2026-12-21T16:39:00+00:00",
-     "category": "pharma",
-     "summary": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
-    },
-    {
-     "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5",
-     "source": "Fierce Biotech (via Google News)",
-     "date": "2026-12-21T13:33:31+00:00",
-     "category": "pharma",
-     "summary": ""
-    },
-    {
-     "title": "聚焦中国：茅台下一步动作、原料供应风险、GLP-1与肠道健康",
-     "link": "https://www.foodnavigator.com/Article/2026/12/21/6NYGYFNDZZFDPMWPZW6CS5WLSU/",
-     "source": "FoodNavigator",
-     "date": "2026-12-21T08:08:05+00:00",
-     "category": "news",
-     "summary": "从茅台的数字化转型到欧洲对中国原料的依赖，本期探讨行业关键动态，以及 GLP-1 营养、植物基创新与肠道健康领域的新兴机遇"
-    },
-    {
-     "title": "China Focus: Moutai’s next moves, ingredient supply risks, GLP-1 and gut health",
-     "link": "https://www.foodnavigator.com/Article/2026/12/21/china-focus-moutais-next-moves-ingredient-supply-risks-glp-1-and-gut-health/",
-     "source": "FoodNavigator",
-     "date": "2026-12-21T08:05:43+00:00",
-     "category": "news",
-     "summary": "From Moutai’s digital transformation to Europe’s reliance on Chinese ingredients, this edition examines key industry developments alongside emerging opportunities in GLP-1 nutrition, plant-based innovation and gut health"
-    },
-    {
-     "title": "Best GLP-1 Weight Loss: What the Evidence Actually Shows in 2026",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVF95R3R4TzB0TVg2clladFdDcWFVcGt0TFFYclA1NnozdlROLUNNUW80MHJOaE9UajRLbHJzNnN1bnROV2J2bHhrR2FfRk1qUUg4TU14U1NFQXpDOGtXR25YV0M3MUV3LTRyNlpFWnZGMFBkQnlCMXdHWjh3MmVyQ2xiamhJc1JDSmc1WmRPQkpCeS1XQy00?oc=5",
-     "source": "NTNU (via Google News)",
-     "date": "2026-12-20T20:52:37+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "m-and-a",
-   "label": "Deals & acquisitions",
-   "group": "Market",
-   "score": 12,
-   "direction": "up",
-   "growth": 1.59,
-   "recent": 2,
-   "baseline": 8,
-   "recentSources": 1,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Across the Nutraverse: Lemme acquisition, NMN in Europe, ingredient exclusivity in Australia",
-     "link": "https://www.nutraingredients.com/Article/2026/12/21/this-weeks-nutraverse-lemme-acquisition-nmn-in-europe-ingredient-exclusivity-in-australia/",
-     "source": "NutraIngredients",
-     "date": "2026-12-21T09:36:49+00:00",
-     "category": "news",
-     "summary": "The Quality Group plans to acquire Lemme, the supplement brand founded by Kourtney Kardashian Barker, highlighting continued strong growth and profitability, with the deal pending regulatory approval. In Europe, EffePharm’s NMN..."
-    },
-    {
-     "title": "Altor Equity Partners to acquire Swedish CDMO Wellma",
-     "link": "https://www.nutraingredients.com/Article/2026/12/21/altor-to-acquire-swedish-cdmo-wellma-from-systematic-growth/",
-     "source": "NutraIngredients",
-     "date": "2026-12-21T09:36:22+00:00",
-     "category": "news",
-     "summary": "Private equity firm Altor has agreed to acquire Wellma, a leading Swedish nutraceutical contract development and manufacturing organization (CDMO)."
-    }
-   ]
-  },
-  {
    "id": "prebiotics",
    "label": "Prebiotics & fibre",
    "group": "Ingredient",
-   "score": 7,
+   "score": 5,
    "direction": "flat",
-   "growth": 1.0,
+   "growth": 0.96,
    "recent": 2,
-   "baseline": 18,
+   "baseline": 19,
    "recentSources": 2,
    "categories": [
     "news"
    ],
    "articles": [
+    {
+     "title": "Can prebiotics improve exercise performance? What the science says about feeding your gut bacteria",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9od2hrdXdNbl9ZZnZ1T0hwbTZNOC05VGJsWHU3eC0xWUtXZXNOQklOQndPUTNMYkdYQUFfT2dlUTVrS2p2d3VyZl9qY2FjN01oRktjdEs2TnJ2Y3BYd0xha3U5MXRIRDktQ3BNa1o3U0F4c1hLcEYzUGR5VQ?oc=5",
+     "source": "Men's Fitness (via Google News)",
+     "date": "2026-12-22T08:00:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
     {
      "title": "Move Over, Prebiotics—Here’s Why Gut Health Experts Are Recommending Postbiotics",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9raHdSV1NBU1Q3dmxTdmptclo2enhLNHoxcC05Ykk2dG9nb3ZJZWdOemtodHB0TjJCc1dGZXFFWFlyQUVneUVHZENsVGp5QVNaUWxXNXdfMHY2LXNFRkxQNnAyc0VtamNBMUJUd24wMEtaNnFZWU41WjdFdw?oc=5",
@@ -532,55 +516,46 @@
      "date": "2026-12-20T13:25:00+00:00",
      "category": "news",
      "summary": ""
-    },
-    {
-     "title": "wildwonder Strawberry Passion Sparkling Probiotic Drink, 12 Pack | Gut health & immune support | 5g prebiotic fiber | Live probiotics | Organic, vegan, low sugar | 12oz | Seen on Shark Tank",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlgtWlYtdTE0TmZvSkNUQUI3bmthaDNYQWppLXZJWHhKUXlIX01qS1Y5c0psRHlrZ3d4cXQyd2hLT0NPN3pUVUN5SFFZQ052Mkx3WkJZNnk5YjRvcDJjTno2RmY5bVp3VEVBSlFTZUk0NVFRc2I4V3ZyN0NQa01VSFJzbGc?oc=5",
-     "source": "Whole Foods Market (via Google News)",
-     "date": "2026-12-19T04:29:12+00:00",
-     "category": "news",
-     "summary": ""
     }
    ]
   },
   {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "score": 5,
+   "id": "skin-beauty",
+   "label": "Skin, hair & beauty",
+   "group": "Health area",
+   "score": 3,
    "direction": "flat",
-   "growth": 0.75,
+   "growth": 0.82,
    "recent": 3,
-   "baseline": 39,
-   "recentSources": 2,
+   "baseline": 35,
+   "recentSources": 3,
    "categories": [
-    "news",
-    "regulatory"
+    "news"
    ],
    "articles": [
     {
-     "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-     "source": "FDA recalls",
-     "date": "2026-12-21T22:29:00+00:00",
-     "category": "regulatory",
-     "summary": "Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if..."
-    },
-    {
-     "title": "Nestlé, Danone & Lactalis infant formula crisis: Investigation findings",
-     "link": "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/",
-     "source": "FoodNavigator",
-     "date": "2026-12-21T11:32:55+00:00",
+     "title": "Queen Camilla boosts her hair growth with 'incredibly fast working' supplement, says her facialist",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemE0WnVwV1g4akNzREQ0UWVKOWRrTTJYY2RvVXZlMzFySU02WWtpRmNYRTZPSnFXcXZ2VTFGS19FckZBTUdlc3p1SUNyekQ2Zm5EYTFzNnRZdEFldFZaMUZiMlZULXQ3X2VQLUxnVDhseHgySzM0elRxLWI1d0lCXzdaNXdEWW1oZEQzVnZ4dmxQU0hFVF9acUpRR3M?oc=5",
+     "source": "Good Housekeeping (via Google News)",
+     "date": "2026-12-22T09:22:30+00:00",
      "category": "news",
-     "summary": "UK investigation reveals the impact of the 2026 Nestlé, Danone and Lactalis infant formula contamination crisis, and four recommendations to strengthen future outbreak responses."
+     "summary": ""
     },
     {
-     "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-     "source": "FDA recalls",
-     "date": "2026-12-19T05:00:00+00:00",
-     "category": "regulatory",
-     "summary": "SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that..."
+     "title": "Skin Health Probiotic Supplement Market (2033): Gut-Skin",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGFLQVpBd2Q0X0x6TkpNMUxGNXdkb2UxM0lUQ3lCZWVOV0Rkb09HNTYyY3Fia0pjZ3Z1YURQaWQwRWhWUFl4X1ktWUVRTW1zSjh6X3NVT0w3djcyS2ppZDB4em9QcGJENmdUYUs5QkxkR096TDE1S1I1TUl5RnBxTjdvMFA0eUphRFpXQXY2am54UGM?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-22T07:20:27+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Does Creatine Actually Cause Hair Loss? Here's What the Science Says",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5",
+     "source": "Esquire India (via Google News)",
+     "date": "2026-12-21T10:36:23+00:00",
+     "category": "news",
+     "summary": ""
     }
    ]
   },
@@ -675,6 +650,55 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWk0MkR3dlJ6U3BFazNsUEpmVTBWa2ZPVlZIMDdUNEZ4emlXbHJrTUx6YjdfN29idzg5S21tcDdYdnVGd19NLV92LWg0NDFhM1pJYzQ5ajlGYTNHRDk2MUtxcDh3ZHVxS0dOVTF6b3BocTl5OU5ZUXBzQXhtZHZOejlIeXk0ek9aVnQ2WmpB?oc=5",
      "source": "SSBCrack (via Google News)",
      "date": "2026-12-20T21:50:12+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight management",
+   "group": "Health area",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.51,
+   "recent": 4,
+   "baseline": 79,
+   "recentSources": 4,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "articles": [
+    {
+     "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
+     "link": "https://www.pharmaceutical-technology.com/news/abbvie-licenses-chinas-raynovent-obesity-assets-in-2-2bn-deal/",
+     "source": "Pharmaceutical Technology",
+     "date": "2026-12-21T16:47:34+00:00",
+     "category": "pharma",
+     "summary": "The deal includes a dual GLP-1/GIP receptor agonist, which is dosed once every two weeks."
+    },
+    {
+     "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+     "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+     "source": "BioPharma Dive",
+     "date": "2026-12-21T16:39:00+00:00",
+     "category": "pharma",
+     "summary": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
+    },
+    {
+     "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5",
+     "source": "Fierce Biotech (via Google News)",
+     "date": "2026-12-21T13:33:31+00:00",
+     "category": "pharma",
+     "summary": ""
+    },
+    {
+     "title": "Best GLP-1 Weight Loss: What the Evidence Actually Shows in 2026",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVF95R3R4TzB0TVg2clladFdDcWFVcGt0TFFYclA1NnozdlROLUNNUW80MHJOaE9UajRLbHJzNnN1bnROV2J2bHhrR2FfRk1qUUg4TU14U1NFQXpDOGtXR25YV0M3MUV3LTRyNlpFWnZGMFBkQnlCMXdHWjh3MmVyQ2xiamhJc1JDSmc1WmRPQkpCeS1XQy00?oc=5",
+     "source": "NTNU (via Google News)",
+     "date": "2026-12-20T20:52:37+00:00",
      "category": "news",
      "summary": ""
     }
