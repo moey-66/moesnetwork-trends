@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T15:40:24.143127Z",
+ "generatedAt": "2026-12-24T21:16:52.948212Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
@@ -8,11 +8,11 @@
    "id": "claims",
    "label": "Health claims & labelling",
    "group": "Regulatory",
-   "score": 77,
+   "score": 66,
    "direction": "up",
-   "growth": 3.0,
-   "recent": 6,
-   "baseline": 12,
+   "growth": 2.45,
+   "recent": 5,
+   "baseline": 13,
    "recentSources": 4,
    "categories": [
     "news",
@@ -58,14 +58,159 @@
      "date": "2026-12-22T14:28:52+00:00",
      "category": "news",
      "summary": "Food manufacturers and public food suppliers face a changing regulatory landscape as New York adopts new requirements for date labeling and expands municipalities' flexibility to prioritize local and sustainable sourcing."
+    }
+   ]
+  },
+  {
+   "id": "recalls",
+   "label": "Recalls & safety alerts",
+   "group": "Regulatory",
+   "score": 58,
+   "direction": "up",
+   "growth": 1.91,
+   "recent": 9,
+   "baseline": 38,
+   "recentSources": 5,
+   "categories": [
+    "regulatory"
+   ],
+   "articles": [
+    {
+     "title": "SAHPRA recalls Arya Pharma medicines amid fears affected drugs reached Gauteng patients",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0NyUVBfZ2MzanpwdUlESlFxRjI1LWVlVC1IUWUyQ3VEVWptWkdDWE4tOVJDRTRrQ3VSY2V4NHNsOHdYSHc5Vl9nNTZQNk5lMWFoWjVjV0RoSlZGRjBYMXp1X1pqZXBFUTNZaXBtUFU2ZmxLRFVJVkx4bXFvUThCaFEweDVSeVBmR0hSb1l5Umt6eHNUWXhQc2ZPdWo0U1VobjAwVGdoYmdvMFZjZXEtTm1xcmthWGNILWxKZnhNbEhmMW5EWUJTUW03bmhQNzhJeURTRnpvaw?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-24T17:07:16+00:00",
+     "category": "regulatory",
+     "summary": ""
     },
     {
-     "title": "New York Governor Hochul Signs Law With Food Date-Labeling Requirements Contingent on Dietary Supplement Exemption",
-     "link": "https://www.nutritionaloutlook.com/view/new-york-governor-hochul-signs-law-with-food-date-labeling-requirements-contingent-on-dietary-supplement-exemption",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-21T20:31:54+00:00",
+     "title": "Sahpra recalls falsified blood pressure medication",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
+     "source": "TimesLIVE (via Google News)",
+     "date": "2026-12-24T16:15:51+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Urgent medicine recall – Class 1, Type A",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa01RbzRlbjlNUDBfSktCQVgweVlrYjRLZ0lOSk5GNWZsTm5JXzd3VTl3dFVBNEZ3LUxiRDJvYllPdU1PSV9EdXVoX09nT2hzT0wzZlUzbnNqOXZiaUQwRHZjZmtobmhXOG10RHlZakd0dmwwUzdDLV9zRF9Cckw3UFRxMWctaVVrSmc?oc=5",
+     "source": "Bizcommunity (via Google News)",
+     "date": "2026-12-24T14:40:40+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Urgent recall of two blood pressure medicines over falsified products",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-24T14:33:35+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
+     "source": "The Bulrushes (via Google News)",
+     "date": "2026-12-24T14:17:37+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+     "source": "FDA recalls",
+     "date": "2026-12-22T21:24:00+00:00",
+     "category": "regulatory",
+     "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious..."
+    }
+   ]
+  },
+  {
+   "id": "sahpra",
+   "label": "SAHPRA & SA regulation",
+   "group": "Regulatory",
+   "score": 50,
+   "direction": "up",
+   "growth": 2.4,
+   "recent": 3,
+   "baseline": 6,
+   "recentSources": 3,
+   "categories": [
+    "regulatory"
+   ],
+   "articles": [
+    {
+     "title": "SAHPRA recalls Arya Pharma medicines amid fears affected drugs reached Gauteng patients",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0NyUVBfZ2MzanpwdUlESlFxRjI1LWVlVC1IUWUyQ3VEVWptWkdDWE4tOVJDRTRrQ3VSY2V4NHNsOHdYSHc5Vl9nNTZQNk5lMWFoWjVjV0RoSlZGRjBYMXp1X1pqZXBFUTNZaXBtUFU2ZmxLRFVJVkx4bXFvUThCaFEweDVSeVBmR0hSb1l5Umt6eHNUWXhQc2ZPdWo0U1VobjAwVGdoYmdvMFZjZXEtTm1xcmthWGNILWxKZnhNbEhmMW5EWUJTUW03bmhQNzhJeURTRnpvaw?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-24T17:07:16+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Sahpra recalls falsified blood pressure medication",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
+     "source": "TimesLIVE (via Google News)",
+     "date": "2026-12-24T16:15:51+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
+     "source": "The Bulrushes (via Google News)",
+     "date": "2026-12-24T14:17:37+00:00",
+     "category": "regulatory",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "label": "Heart health",
+   "group": "Health area",
+   "score": 47,
+   "direction": "up",
+   "growth": 1.67,
+   "recent": 4,
+   "baseline": 18,
+   "recentSources": 4,
+   "categories": [
+    "news",
+    "regulatory"
+   ],
+   "articles": [
+    {
+     "title": "Sahpra recalls falsified blood pressure medication",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
+     "source": "TimesLIVE (via Google News)",
+     "date": "2026-12-24T16:15:51+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Urgent recall of two blood pressure medicines over falsified products",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-24T14:33:35+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
+     "source": "The Bulrushes (via Google News)",
+     "date": "2026-12-24T14:17:37+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU5NZXFqR2F6WUxQSGhtZ09OdkRtV2hjSXdPVm93R3pFZFBDZndCN0VEM2Y5bjZnajNmc0hKQkNlX0Y2aklyLWtYbjRJR0ZSZ0ZJRWcwWk9EaVlIRjJaZ0ZFT1VLV0JJXzdfeURDVko4aFRFazJ5cTU0OWZMLVNSRnlNWnB2SmFWSXo4M0RhcFZJS3dzLWdXakZtVXdqcG5Nd2c?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-23T11:30:37+00:00",
      "category": "news",
-     "summary": "The new law would place standardized food date-labeling requirements on food manufacturers. Hochul signed the law contingents on a chapter amendment that would exempt dietary supplements from the requirements."
+     "summary": ""
     }
    ]
   },
@@ -73,12 +218,12 @@
    "id": "glp1",
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
-   "score": 55,
+   "score": 42,
    "direction": "flat",
-   "growth": 1.1,
-   "recent": 11,
-   "baseline": 89,
-   "recentSources": 10,
+   "growth": 0.9,
+   "recent": 9,
+   "baseline": 91,
+   "recentSources": 8,
    "categories": [
     "news",
     "pharma"
@@ -131,111 +276,6 @@
      "date": "2026-12-22T15:46:59+00:00",
      "category": "pharma",
      "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China."
-    }
-   ]
-  },
-  {
-   "id": "vitamin-d",
-   "label": "Vitamin D",
-   "group": "Ingredient",
-   "score": 52,
-   "direction": "up",
-   "growth": 2.12,
-   "recent": 3,
-   "baseline": 8,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "articles": [
-    {
-     "title": "Vitamin D3 study on infants found equivocal results",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVQ2eWdQbml0UldCZmFZSGZ0b1B6dTAtLTlDd2lxYm9STEdOamVJWnBrRkNRQVdNZTdJM3ZhWmJmclJsSDdLVTFhZmxOZFBCeDVLOGM3N1VoTW4yd0VIdTlRYWYweWtfVGRXTUU0SnlyRGtBaU9DTHo4VklQRFVId09ENDk0OGpEMmEySl9aYjBYbllGWWEzZWZxQkY5Ykdt?oc=5",
-     "source": "SupplySide Supplement Journal (via Google News)",
-     "date": "2026-12-21T22:52:33+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Infant vitamin D3 study: Higher dose no better for bones",
-     "link": "https://www.supplysidesj.com/healthy-living/infant-vitamin-d3-study-higher-dose-no-better-for-bones",
-     "source": "SupplySide Supplement Journal",
-     "date": "2026-12-21T22:01:30+00:00",
-     "category": "news",
-     "summary": "A long-term study of infants and toddlers found that a higher vitamin D3 dose didn’t improve bone status and may have stunted growth. An expert says the result should not be overemphasized."
-    },
-    {
-     "title": "Plant-Based Vitamin D Market Size, Share & Growth Report, 2027-2036",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04Mk5mVUpER3owT21pQzNDNUh6RklzOGVxQ0lCdWpTTEhkZE5lQ21hQjdxQldtZ1ltblFXY0J6UWVxS21XRlFTX3NKZk1zOUgtaVZuT3hvaWNpZU0yMVBNblhkTFppODdqWUhnQjQ1TzlyUW9WUGowaQ?oc=5",
-     "source": "SNS Insider (via Google News)",
-     "date": "2026-12-21T18:30:00+00:00",
-     "category": "sa",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "recalls",
-   "label": "Recalls & safety alerts",
-   "group": "Regulatory",
-   "score": 41,
-   "direction": "up",
-   "growth": 1.5,
-   "recent": 7,
-   "baseline": 39,
-   "recentSources": 4,
-   "categories": [
-    "regulatory"
-   ],
-   "articles": [
-    {
-     "title": "Urgent medicine recall – Class 1, Type A",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa01RbzRlbjlNUDBfSktCQVgweVlrYjRLZ0lOSk5GNWZsTm5JXzd3VTl3dFVBNEZ3LUxiRDJvYllPdU1PSV9EdXVoX09nT2hzT0wzZlUzbnNqOXZiaUQwRHZjZmtobmhXOG10RHlZakd0dmwwUzdDLV9zRF9Cckw3UFRxMWctaVVrSmc?oc=5",
-     "source": "Bizcommunity (via Google News)",
-     "date": "2026-12-24T14:40:40+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "Urgent recall of two blood pressure medicines over falsified products",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-24T14:33:35+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
-     "source": "The Bulrushes (via Google News)",
-     "date": "2026-12-24T14:17:37+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-     "source": "FDA recalls",
-     "date": "2026-12-22T21:24:00+00:00",
-     "category": "regulatory",
-     "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious..."
-    },
-    {
-     "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-     "source": "FDA recalls",
-     "date": "2026-12-22T21:14:00+00:00",
-     "category": "regulatory",
-     "summary": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food..."
-    },
-    {
-     "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "source": "FDA recalls",
-     "date": "2026-12-22T19:06:00+00:00",
-     "category": "regulatory",
-     "summary": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an..."
     }
    ]
   },
@@ -338,157 +378,98 @@
    ]
   },
   {
-   "id": "clean-label",
-   "label": "Clean label & natural",
-   "group": "Market",
-   "score": 33,
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "score": 26,
+   "direction": "flat",
+   "growth": 0.7,
+   "recent": 10,
+   "baseline": 132,
+   "recentSources": 8,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Real Pharm Power Whey for Men pairs whey and creatine",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WSlZMbVFGQ1dHa2xEWEJ5b0hianVrSjBPekZYVnpacTVTX0Y1S2MwNXZmM1A5YldONzE4VjJWc0dUMl9KdHBMZWEwNjEzM2MycmVESHJDM1p4MkkwZFRoSk1JV2lZLU1mdFEtU0Jlcw?oc=5",
+     "source": "Stack3d (via Google News)",
+     "date": "2026-12-24T17:21:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "How creatine supplements could support strength, health, cognitive function",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEgyOG5OR09udGRGVmFFeXBfSHhQWWRYS1pxVTRvR1ViM0IySVFVY09nZmhCR3RkMU5hdWFHQnRoT1R4ZmtmS3RUUmVlVVp6OWg4WktXVHJaQlY2czhJYzNVbTNxN0pYMEt2VklJTEZYVy1SdVM5WllMX29qTjRKUEhXbFN4bGhhQTJ4UUFjQmdFdU41T0VQU01SSWprOFZkSXU2ODlSUVZqb3VpUEllbg?oc=5",
+     "source": "Los Angeles Daily News (via Google News)",
+     "date": "2026-12-24T16:30:05+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
+     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-24T11:00:00+00:00",
+     "category": "news",
+     "summary": "From shatavari and fenugreek to creatine and biotin, a year-in-review of the women's health articles readers turned to on Nutritional Outlook."
+    },
+    {
+     "title": "Creatine Distribution Across 500 Stores Raises Questions About Inventory and Stock Availability",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUHZTMnpiVjRORU5ncGxIdWZqdmN5NVctWDhaTDNjRTlrSnJWT0ZqQUNBb2paanFmT3NoWnhhOGNHWUl1ZXNLTXlCN0FDZWNQVE1XbEVmNXBMZlU1QWpkaXNwa3hvVXZnaEN5QmxFbjZLVXRtb1E5MUlRRy1VNXB2aFRmUXdETlVmSjZsQmYzWXpyQndoQ0YxNmxuOHJMUzg?oc=5",
+     "source": "openPR.com (via Google News)",
+     "date": "2026-12-23T15:44:07+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Jordan Survey Links Creatine Use With Exercise and Lower Uncertainty",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTF6aFJjUG9PVmZqQW1PUHRrUnlxcnNRWkxjbVhWcXdVTDYyNmpiemItc1dmWUJ1SDVlQTV2cnd0YzQyaVdmMmVHX3hXSW9tSEc5eG5vRnFaQmx1aXlOaDgyRVZMUDFaek9oUmRhcFpQOVh1ZlVBejJQRkZaSzRKUGJoTzZlSHJwNWllODR4YnFnUEQ4cmVBRQ?oc=5",
+     "source": "Bioengineer.org (via Google News)",
+     "date": "2026-12-23T10:11:21+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "CoreFX Marks 10th Anniversary With Awards, Irish Headquarters, and Shielded Creatine",
+     "link": "https://www.nutritionaloutlook.com/view/corefx-marks-10th-anniversary-awards-irish-headquarters-shielded-creatine",
+     "source": "Nutritional Outlook",
+     "date": "2026-12-22T23:48:00+00:00",
+     "category": "news",
+     "summary": "The company's year-in-review cites industry recognition, a new European headquarters, and a creatine ingredient designed for beverages and gummies."
+    }
+   ]
+  },
+  {
+   "id": "vitamin-d",
+   "label": "Vitamin D",
+   "group": "Ingredient",
+   "score": 25,
    "direction": "up",
    "growth": 1.5,
    "recent": 2,
    "baseline": 9,
    "recentSources": 2,
    "categories": [
-    "news",
-    "sa"
-   ],
-   "articles": [
-    {
-     "title": "Big health trends in food: How will they fare in 2027?",
-     "link": "https://www.foodnavigator.com/Article/2026/12/23/health-trends-in-food-in-2027/",
-     "source": "FoodNavigator",
-     "date": "2026-12-23T14:30:57+00:00",
-     "category": "news",
-     "summary": "Food is defined by health trends. Trends like fibre, collagen and clean label drive much of the food industry. But how will these trends fare in 2027?"
-    },
-    {
-     "title": "Plant-Based Vitamin D Market Size, Share & Growth Report, 2027-2036",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04Mk5mVUpER3owT21pQzNDNUh6RklzOGVxQ0lCdWpTTEhkZE5lQ21hQjdxQldtZ1ltblFXY0J6UWVxS21XRlFTX3NKZk1zOUgtaVZuT3hvaWNpZU0yMVBNblhkTFppODdqWUhnQjQ1TzlyUW9WUGowaQ?oc=5",
-     "source": "SNS Insider (via Google News)",
-     "date": "2026-12-21T18:30:00+00:00",
-     "category": "sa",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "label": "Heart health",
-   "group": "Health area",
-   "score": 32,
-   "direction": "flat",
-   "growth": 1.33,
-   "recent": 3,
-   "baseline": 18,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "regulatory"
-   ],
-   "articles": [
-    {
-     "title": "Urgent recall of two blood pressure medicines over falsified products",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-24T14:33:35+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
-     "source": "The Bulrushes (via Google News)",
-     "date": "2026-12-24T14:17:37+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU5NZXFqR2F6WUxQSGhtZ09OdkRtV2hjSXdPVm93R3pFZFBDZndCN0VEM2Y5bjZnajNmc0hKQkNlX0Y2aklyLWtYbjRJR0ZSZ0ZJRWcwWk9EaVlIRjJaZ0ZFT1VLV0JJXzdfeURDVko4aFRFazJ5cTU0OWZMLVNSRnlNWnB2SmFWSXo4M0RhcFZJS3dzLWdXakZtVXdqcG5Nd2c?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)",
-     "date": "2026-12-23T11:30:37+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "supplement-reg",
-   "label": "Supplement regulation",
-   "group": "Regulatory",
-   "score": 31,
-   "direction": "up",
-   "growth": 1.57,
-   "recent": 3,
-   "baseline": 14,
-   "recentSources": 3,
-   "categories": [
     "news"
    ],
    "articles": [
     {
-     "title": "Industry braces for fresh state rules on dietary supplements",
-     "link": "https://www.nutraingredients.com/Article/2026/12/23/state-supplement-regulations-whats-ahead-in-2027/",
-     "source": "NutraIngredients",
-     "date": "2026-12-23T14:59:31+00:00",
-     "category": "news",
-     "summary": "State-level dietary supplement regulations are expected to remain a key issue in 2027, with recent age restriction laws in California and New York possibly inspiring similar actions in other states."
-    },
-    {
-     "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU5NZXFqR2F6WUxQSGhtZ09OdkRtV2hjSXdPVm93R3pFZFBDZndCN0VEM2Y5bjZnajNmc0hKQkNlX0Y2aklyLWtYbjRJR0ZSZ0ZJRWcwWk9EaVlIRjJaZ0ZFT1VLV0JJXzdfeURDVko4aFRFazJ5cTU0OWZMLVNSRnlNWnB2SmFWSXo4M0RhcFZJS3dzLWdXakZtVXdqcG5Nd2c?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)",
-     "date": "2026-12-23T11:30:37+00:00",
+     "title": "Vitamin D3 study on infants found equivocal results",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVQ2eWdQbml0UldCZmFZSGZ0b1B6dTAtLTlDd2lxYm9STEdOamVJWnBrRkNRQVdNZTdJM3ZhWmJmclJsSDdLVTFhZmxOZFBCeDVLOGM3N1VoTW4yd0VIdTlRYWYweWtfVGRXTUU0SnlyRGtBaU9DTHo4VklQRFVId09ENDk0OGpEMmEySl9aYjBYbllGWWEzZWZxQkY5Ykdt?oc=5",
+     "source": "SupplySide Supplement Journal (via Google News)",
+     "date": "2026-12-21T22:52:33+00:00",
      "category": "news",
      "summary": ""
     },
     {
-     "title": "New York Governor Hochul Signs Law With Food Date-Labeling Requirements Contingent on Dietary Supplement Exemption",
-     "link": "https://www.nutritionaloutlook.com/view/new-york-governor-hochul-signs-law-with-food-date-labeling-requirements-contingent-on-dietary-supplement-exemption",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-21T20:31:54+00:00",
+     "title": "Infant vitamin D3 study: Higher dose no better for bones",
+     "link": "https://www.supplysidesj.com/healthy-living/infant-vitamin-d3-study-higher-dose-no-better-for-bones",
+     "source": "SupplySide Supplement Journal",
+     "date": "2026-12-21T22:01:30+00:00",
      "category": "news",
-     "summary": "The new law would place standardized food date-labeling requirements on food manufacturers. Hochul signed the law contingents on a chapter amendment that would exempt dietary supplements from the requirements."
-    }
-   ]
-  },
-  {
-   "id": "prebiotics",
-   "label": "Prebiotics & fibre",
-   "group": "Ingredient",
-   "score": 28,
-   "direction": "flat",
-   "growth": 1.2,
-   "recent": 3,
-   "baseline": 21,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "sa"
-   ],
-   "articles": [
-    {
-     "title": "Global Prebiotic Association targets credible growth for prebiotics in 2027",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWl9mUXdlZmxfUG8tZ2MyOVFtQ1pjQkJCdTFCZ3pBN0dZNFhZQk5qUUhRVWNyNFdaalFVT1VpTVJBVlhCb0FlaU9ZUXJfUUZMSmhxT3hOVDJKaHdyZ3ZuX0Y4YkpSZTN4LUpCN0ZwWW9adS1Fc2FoSjJ2c0UtelhUYThSTTItbHJCZWxPZmVWRF94R0twM1hB?oc=5",
-     "source": "Nutrition Insight (via Google News)",
-     "date": "2026-12-22T11:39:07+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Can prebiotics improve exercise performance? What the science says about feeding your gut bacteria",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9od2hrdXdNbl9ZZnZ1T0hwbTZNOC05VGJsWHU3eC0xWUtXZXNOQklOQndPUTNMYkdYQUFfT2dlUTVrS2p2d3VyZl9qY2FjN01oRktjdEs2TnJ2Y3BYd0xha3U5MXRIRDktQ3BNa1o3U0F4c1hLcEYzUGR5VQ?oc=5",
-     "source": "Men's Fitness (via Google News)",
-     "date": "2026-12-22T08:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Arabinoxylan Dietary Fiber Market Size, Share & Growth, 2027-2036",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Va0w3RnVpVnVlaEhaZlhIaGVSaVpGYWNTUHJOUm90V05qS0wyN0R3Y3kyY3JaaW4wNWprZGRVYUFKdHZpOVFiX2tRdHBuWjQ2elpYaHBEbV83RlVQQnRZdDJPWmxTRUtnUTIzSXNYbjU4a2NWMWhfSkduSkR4TDg?oc=5",
-     "source": "SNS Insider (via Google News)",
-     "date": "2026-12-21T18:30:00+00:00",
-     "category": "sa",
-     "summary": ""
+     "summary": "A long-term study of infants and toddlers found that a higher vitamin D3 dose didn’t improve bone status and may have stunted growth. An expert says the result should not be overemphasized."
     }
    ]
   },
@@ -496,12 +477,12 @@
    "id": "probiotics",
    "label": "Probiotics",
    "group": "Ingredient",
-   "score": 25,
-   "direction": "flat",
-   "growth": 0.75,
-   "recent": 8,
-   "baseline": 99,
-   "recentSources": 8,
+   "score": 14,
+   "direction": "down",
+   "growth": 0.66,
+   "recent": 7,
+   "baseline": 100,
+   "recentSources": 7,
    "categories": [
     "news"
    ],
@@ -557,112 +538,32 @@
    ]
   },
   {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "score": 19,
-   "direction": "down",
-   "growth": 0.63,
-   "recent": 9,
-   "baseline": 133,
-   "recentSources": 8,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
-     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-24T11:00:00+00:00",
-     "category": "news",
-     "summary": "From shatavari and fenugreek to creatine and biotin, a year-in-review of the women's health articles readers turned to on Nutritional Outlook."
-    },
-    {
-     "title": "Creatine Distribution Across 500 Stores Raises Questions About Inventory and Stock Availability",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUHZTMnpiVjRORU5ncGxIdWZqdmN5NVctWDhaTDNjRTlrSnJWT0ZqQUNBb2paanFmT3NoWnhhOGNHWUl1ZXNLTXlCN0FDZWNQVE1XbEVmNXBMZlU1QWpkaXNwa3hvVXZnaEN5QmxFbjZLVXRtb1E5MUlRRy1VNXB2aFRmUXdETlVmSjZsQmYzWXpyQndoQ0YxNmxuOHJMUzg?oc=5",
-     "source": "openPR.com (via Google News)",
-     "date": "2026-12-23T15:44:07+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Jordan Survey Links Creatine Use With Exercise and Lower Uncertainty",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTF6aFJjUG9PVmZqQW1PUHRrUnlxcnNRWkxjbVhWcXdVTDYyNmpiemItc1dmWUJ1SDVlQTV2cnd0YzQyaVdmMmVHX3hXSW9tSEc5eG5vRnFaQmx1aXlOaDgyRVZMUDFaek9oUmRhcFpQOVh1ZlVBejJQRkZaSzRKUGJoTzZlSHJwNWllODR4YnFnUEQ4cmVBRQ?oc=5",
-     "source": "Bioengineer.org (via Google News)",
-     "date": "2026-12-23T10:11:21+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "CoreFX Marks 10th Anniversary With Awards, Irish Headquarters, and Shielded Creatine",
-     "link": "https://www.nutritionaloutlook.com/view/corefx-marks-10th-anniversary-awards-irish-headquarters-shielded-creatine",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-22T23:48:00+00:00",
-     "category": "news",
-     "summary": "The company's year-in-review cites industry recognition, a new European headquarters, and a creatine ingredient designed for beverages and gummies."
-    },
-    {
-     "title": "We Asked a Doctor If Creatine Can Actually Help You Poop",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BWHEtaU9qelBOd0dsXzJzNU9ib192V0lYNVp6eXpHeU1KeUw4ZFB5MmdCYnd1RWhuWEd3clFBOFZFUlVoenlzaDlWbS1NVlhqZGx5cmVLV0t4VHFLc0dBdGFuWTEwVjlycklHY1lwbw?oc=5",
-     "source": "Verywell Health (via Google News)",
-     "date": "2026-12-22T22:35:36+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine Market in Canada: Size, Trends and Forecast to 2035",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcm5XVkF2UzRTWXZaYjJhRGxJWGdIdWFrTEkxOTlwLW5zXzNHX2xMS0ZHbk9hOVhhemNYSVRIYWxQbEprQVN4c3FYZ2l0ajVKa0pfc1JGZ0Vtb3R0VWRDYXhwSTl0WEliV1BOTTFXanRPOVNJYkMyT2FQT0Y1M090MHRWcHNZOXhPR3FJV2NaMTdhdWVlWXJxTXdnaDB3TXVWZ3JlUUJ3?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-22T21:33:50+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "longevity",
-   "label": "Longevity & healthy ageing",
-   "group": "Health area",
-   "score": 13,
+   "id": "supplement-reg",
+   "label": "Supplement regulation",
+   "group": "Regulatory",
+   "score": 12,
    "direction": "flat",
-   "growth": 0.98,
-   "recent": 4,
-   "baseline": 37,
-   "recentSources": 3,
+   "growth": 1.12,
+   "recent": 2,
+   "baseline": 15,
+   "recentSources": 2,
    "categories": [
     "news"
    ],
    "articles": [
     {
-     "title": "The Next Frontier in Healthy Aging May Start With Foundational Nutrition",
-     "link": "https://www.nutritionaloutlook.com/view/the-next-frontier-healthy-aging-may-start-foundational-nutrition",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-23T11:00:00+00:00",
+     "title": "Industry braces for fresh state rules on dietary supplements",
+     "link": "https://www.nutraingredients.com/Article/2026/12/23/state-supplement-regulations-whats-ahead-in-2027/",
+     "source": "NutraIngredients",
+     "date": "2026-12-23T14:59:31+00:00",
      "category": "news",
-     "summary": "Lauren Eisen,Senior Marketing and Business Development Manager, Minerals and Nutrients at Balchem, explains how methylation works, how it changes with age, and where folate and choline fit into healthy aging formulations."
+     "summary": "State-level dietary supplement regulations are expected to remain a key issue in 2027, with recent age restriction laws in California and New York possibly inspiring similar actions in other states."
     },
     {
-     "title": "Capsugel on Healthy Aging, GLP-1 Support, and the Science Brands Need to Stand Out",
-     "link": "https://www.nutritionaloutlook.com/view/capsugel-healthy-aging-glp-1-support-science-brands-need-stand-out",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-22T16:26:00+00:00",
-     "category": "news",
-     "summary": "Capsugel's Frank Romanski, PhD, explains how brands can meet demand with clinical science, advanced dosage forms, and delivery technologies."
-    },
-    {
-     "title": "Suppliers back GLP-1 support, longevity & protein quality as 2027 nutrition trends",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODVDZTJYTGtDdy0wd1ZBUVdVU0FxOElCZE82YjExVUlQa0lxTHhUZzlyYkIxR3lydFYtemZ1MkwteFZyc3c1Mkp0S0hNQ0lTU2xaSTdOQ3BQTmZSNWR0Tl9YTk5iM0U2bWpvWXhLWDFEeE5OLWZoZndITFB6TkFhWXg4am9DZHFoWUhqNVNzQS1TRVZzN1liZlQ2YjcyR1k?oc=5",
-     "source": "Nutrition Insight (via Google News)",
-     "date": "2026-12-22T08:33:50+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "NMN Authorization Is Boon To EU Longevity Supplements Market",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObUVndzFsNWl6ZHdjUjg5TFAwN09pMmYtYVZFcTU3R3B3QlBlQVZ2S01JWTFKTTRYRnRJaWlEZk12S2dGZ05rNGhOT1VrbkVpV2RzXzhVLWRUNzU4RlpQdFNGbkJkbEJwZnpFLVdzcXpYUkxwVWpJLXY3TWRoNWY2Umg4Y1BUYlFxaVR0RmtpUGIwTXhWVmVfZ1hHUFJZWTlwN2hrcFQxU2tvQ25zX3EtdWVmajRtMk9teV8xNWZNaENtYUZVRHpLVWRMY1FSV0RnRmhuM28wSFdDbHpyZHFaUzZ5ck5Pa0NIN3RIS25mdDZkTEU?oc=5",
-     "source": "HBW Insight (via Google News)",
-     "date": "2026-12-21T16:21:29+00:00",
+     "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU5NZXFqR2F6WUxQSGhtZ09OdkRtV2hjSXdPVm93R3pFZFBDZndCN0VEM2Y5bjZnajNmc0hKQkNlX0Y2aklyLWtYbjRJR0ZSZ0ZJRWcwWk9EaVlIRjJaZ0ZFT1VLV0JJXzdfeURDVko4aFRFazJ5cTU0OWZMLVNSRnlNWnB2SmFWSXo4M0RhcFZJS3dzLWdXakZtVXdqcG5Nd2c?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-23T11:30:37+00:00",
      "category": "news",
      "summary": ""
     }
@@ -740,7 +641,132 @@
      "summary": ""
     }
    ]
+  },
+  {
+   "id": "gut-health",
+   "label": "Gut health",
+   "group": "Health area",
+   "score": 6,
+   "direction": "down",
+   "growth": 0.66,
+   "recent": 6,
+   "baseline": 86,
+   "recentSources": 5,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "The affordable tea that can boost gut health and reduce inflammation",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3R0bldWa1g2bFE1ZW5BTXNwZkZkZ0lrT2ZQV0VTc3pwckMzRW05eGJHR0pZM28zZW9WM3RIbE5nM082R2JUZjBZYjlIOUZUOVpGbVNtdTQ5TjBxS3BBQzNOSkFvQm5hVjRJLUxhTGkyNG5qd2FaYkZuam5LRFFaTEdKVGp3S2pwOUxpQnpxa21XZUlGbndwM3dMTnVqa1VOS2pqMlhYdGg?oc=5",
+     "source": "The Independent (via Google News)",
+     "date": "2026-12-24T10:35:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "AI-assisted nutrition recommendations show potential for weight management",
+     "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
+     "source": "NutraIngredients",
+     "date": "2026-12-23T13:03:58+00:00",
+     "category": "news",
+     "summary": "An exploratory randomized controlled trial found that AI-powered nutrition recommendations based on gut health and microbiome science were associated with greater sustained weight loss than a control diet. The findings suggest that..."
+    },
+    {
+     "title": "Saliva Microbiome Patterns Linked to Anti-VEGF Response in Pilot Study",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazd6OHJ3TFlOUmRPQVEwTVhUOG5XTno0Q3NQcURkd1dIdEN6RG01NF9mTmIxbTJ6QWNWcDRtSEJuTDFXUUVnd3AyOTg5Z2E4Rkx4bUhlSXdWYVhaQkdCWm4xOXNSakVwMXBPR29xUmNCTkFLR0lOS2djN0hmOWdYZXNCM1lIMTFHNGZ6QWdNeWd3VlFscVBQbFpEWQ?oc=5",
+     "source": "Bioengineer.org (via Google News)",
+     "date": "2026-12-23T07:44:16+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Helaina’s Precision-Fermented Human Lactoferrin Beats Bovine Protein on Gut Health Measures",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWZ5cFpZTENrelZBOG9GVjJHeVhob1F5VG5VcS16bEluaGMyUl9FOTRXZFU3NTEwaXlkNVlNeXZ3RWJfWjdqczhkUjAzeTFXUmZtaHdJeEJfNGxZTFNqOWd1T3BDQVNGREJCdmdSazRodm1GRnc3X2lEUEprYi1qRndhcXZBamJRREh4NW5DRUQxZVAzS2tmZDF0QQ?oc=5",
+     "source": "Green Queen Media (via Google News)",
+     "date": "2026-12-22T16:12:21+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Seed helps Ulta gain ground on its wellness strategy with nationwide partnership",
+     "link": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/",
+     "source": "NutraIngredients",
+     "date": "2026-12-22T14:12:32+00:00",
+     "category": "news",
+     "summary": "Seed, a microbiome science company, has partnered with Ulta Beauty to launch its range of probiotics and Co-Biotic supplements nationwide, both online and in over 1,200 stores. The collaboration features Seed’s products in Ulta’s..."
+    },
+    {
+     "title": "Calm Down Man says poor gut health improves after adding vegetables",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUtCd2ZMVmhfUlNXLW02Z0tXODBFaFlhVldWMGl6dXNsUE5wRHFEMHFrVzhscGJFWVN0SUMwZktQeGZIdDJsUWJGRDB1UURSMVhtU1FhaTNhU3lWbnowcmQxcjBZWFJhMVVpYXFJM2Z4cnBNX0FKUlpYdlVOdEtGQ3djajdIb1ZK0gGcAUFVX3lxTE5mX3JqcjJJYTc4ZHk2Qk1LM1NyY19PYnZJbnIyUWR1RW9ENy1UcTFLU2RzWDRqLXNvMEJNUEFCU2RBVERUX3Q0b0paOWtCcVlHRElLN0RnMDJtNzRjNm5sLTl5c0F0TXVxR1BvOGRRU05lUkdNT1BFSGY2b0V6Q3J5T25jcm5rbTltRk8zTnF6dXFBd2VnX2g3YWlveg?oc=5",
+     "source": "Chosunbiz (via Google News)",
+     "date": "2026-12-22T07:10:00+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "magnesium",
+   "label": "Magnesium",
+   "group": "Ingredient",
+   "score": 6,
+   "direction": "flat",
+   "growth": 0.68,
+   "recent": 5,
+   "baseline": 70,
+   "recentSources": 5,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "4 in 5 Americans Aren't Getting Enough Magnesium. Are You One of Them?",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazh4bVNwbzFCY2JZTjJzWlJOSkJITXpjMFB2T1phdVdJU2FwYkd6OTRiWmlGbjBheFVqc2Y0eDZsQlNPSG43WVBTX3JnZFlwelljci16alVnYTEza3BYanV0N2NiR2gzVEJIWjNQR3RQRUNaWnl3QVBOLWZuN2tYNERjZXVBSnFYLUdLRnJoSnRRbC1VWHZ5TmJhRlp4SmtMSXlZTUZob2ROZFNyZVdQazhXVWprdVlDb0tEUVhJQ2c0R1ltSDlMOWU2VzlvOGxvVndacnpMaw?oc=5",
+     "source": "Newswire (via Google News)",
+     "date": "2026-12-24T12:45:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "How U.S. Supplement and Beverage Brands Evaluate a Magnesium Bisglycinate Supplier for 2027",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVducGZ0Ri14TXdETUNUZ0pxU0l4akdxc1kzYWFYOUVnOXBLdVk1VGNMZk5PMVFRbkt6WUMxcUE0djRYSk1pbFVsX2EtRmFWVThBR1psak5RRFc2MEF0cEhEQ3hlUTZqMTRzUF9NS25uWDJDN3VaSFBpRlFKOFpXT3dNdjdPMHZPbl9xellZZHgwaExxck1ndy12RkdmbVVTM3BvY0t6dk9vMHlsQ3cwcmNfMkRaYmJaWjFjNDF2YXZwQTJZU3ZXbldIOS1KeU0?oc=5",
+     "source": "The Hype Magazine (via Google News)",
+     "date": "2026-12-23T13:27:20+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Can Magnesium Help Libido, and How Much Should You Take?",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcG9fVU9Ndm11MDY4cWswS3NDUGNRNnlhdEQyb21obHM3SXV1ZDB5RTB2aFh5aGRGNGF4akw3UVU3TWdtV1hnOFZvSkU0U0loWWsyRGRJZGZqcG9tRVltZUxfb1VkMVl1Um5WaVRhLWluTGtEQlpldEZpZmM3Z29GcjVaOU9POGc4QklfZlA4NURNVFJET09yclUzR3NrSUEzS2czQ3U0V3laR3NyYW55MzU1bWRXUUdudWZOZFE0bmJhTUV3S2QyeHg2SVdrbkJJNkIxWA?oc=5",
+     "source": "Greater Milwaukee Today (via Google News)",
+     "date": "2026-12-22T22:16:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Magnesium supplement is no magic pill for BP, do not stop your medicines",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5",
+     "source": "The Indian Express (via Google News)",
+     "date": "2026-12-22T01:55:44+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Gluten Free Magnesium Supplement Market in Mexico: Size, Trends and Forecast to 2035",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTk5CU05QRzJEYnlTQkZ5bjBMa2o1cUl2UmZaQXlfWTVqRXQ4Mkw2Ti0zWjdienlYVVJNT1JlamJabnNRcy15dlNLemprV3kxRVhLai1jQXhsUWhfVm45XzlHcDZmdGxoeXotSTRXX01VV3libzVNR2lFWkp3LU9IVmZ1TGVUdDMwRDl6Q1JzWHJvZnFyU0hJQ2VnZnBjTjRhc0x6TVQwWEFwRDFXZHBFRVBzOHFWQVZQQTR5RzJnOWRNUUdjTWc?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-22T00:07:24+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
   }
  ],
- "phrases": []
+ "phrases": [
+  {
+   "label": "blood pressure",
+   "score": 53
+  }
+ ]
 }
