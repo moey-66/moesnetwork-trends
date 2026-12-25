@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:57:53.244288Z",
+ "generatedAt": "2026-12-25T16:32:23.963102Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -67,18 +67,69 @@
  },
  "trends": [
   {
+   "id": "heart",
+   "label": "Heart health",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 93,
+   "direction": "up",
+   "growth": 3.0,
+   "recent": 8,
+   "baseline": 18,
+   "mentions": 26,
+   "sources": 20,
+   "recentSources": 8,
+   "categories": [
+    "news",
+    "regulatory"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2,
+    3,
+    3
+   ],
+   "examples": [
+    {
+     "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+     "source": "SABC News (via Google News)"
+    },
+    {
+     "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
+     "source": "Cape Town ETC (via Google News)"
+    },
+    {
+     "title": "South Africa recalls Arya enalapril blood pressure tablets over falsified packs",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGlNeTdHRFlTNlpSR24xdWtRYWJDWFROaHRoNU1GMUtTcVlleEl3WnVrUGFzV2hWYjRmWHNxejJnUTVRcmR5LUdqVVlEWVpVNzRTZFJZalRWc0s0T3hIYXBFcTBWcUd1S3pMNVRHZDR5eUk2X3dVTTVvN1VPWW9wUlJ1djdySzMz?oc=5",
+     "source": "3News (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "recalls",
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 76,
+   "score": 84,
    "direction": "up",
-   "growth": 2.3,
-   "recent": 11,
+   "growth": 2.49,
+   "recent": 12,
    "baseline": 38,
-   "mentions": 49,
-   "sources": 16,
-   "recentSources": 7,
+   "mentions": 50,
+   "sources": 17,
+   "recentSources": 8,
    "categories": [
     "regulatory"
    ],
@@ -96,9 +147,14 @@
     3,
     0,
     5,
-    3
+    4
    ],
    "examples": [
+    {
+     "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+     "source": "SABC News (via Google News)"
+    },
     {
      "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
@@ -108,62 +164,56 @@
      "title": "South Africa recalls Arya enalapril blood pressure tablets over falsified packs",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGlNeTdHRFlTNlpSR24xdWtRYWJDWFROaHRoNU1GMUtTcVlleEl3WnVrUGFzV2hWYjRmWHNxejJnUTVRcmR5LUdqVVlEWVpVNzRTZFJZalRWc0s0T3hIYXBFcTBWcUd1S3pMNVRHZDR5eUk2X3dVTTVvN1VPWW9wUlJ1djdySzMz?oc=5",
      "source": "3News (via Google News)"
-    },
-    {
-     "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
-     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "source": "FDA recalls"
     }
    ]
   },
   {
-   "id": "heart",
-   "label": "Heart health",
-   "group": "Health area",
+   "id": "sahpra",
+   "label": "SAHPRA & SA regulation",
+   "group": "Regulatory",
    "kind": "topic",
-   "score": 72,
+   "score": 77,
    "direction": "up",
-   "growth": 2.33,
-   "recent": 6,
-   "baseline": 18,
-   "mentions": 24,
-   "sources": 19,
-   "recentSources": 6,
+   "growth": 3.6,
+   "recent": 5,
+   "baseline": 6,
+   "mentions": 11,
+   "sources": 10,
+   "recentSources": 5,
    "categories": [
-    "news",
     "regulatory"
    ],
    "spark": [
     0,
     0,
-    0,
-    0,
     2,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
     0,
     0,
-    1,
-    0,
-    1,
     3,
     2
    ],
    "examples": [
+    {
+     "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+     "source": "SABC News (via Google News)"
+    },
     {
      "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
      "source": "Cape Town ETC (via Google News)"
     },
     {
-     "title": "South Africa recalls Arya enalapril blood pressure tablets over falsified packs",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGlNeTdHRFlTNlpSR24xdWtRYWJDWFROaHRoNU1GMUtTcVlleEl3WnVrUGFzV2hWYjRmWHNxejJnUTVRcmR5LUdqVVlEWVpVNzRTZFJZalRWc0s0T3hIYXBFcTBWcUd1S3pMNVRHZDR5eUk2X3dVTTVvN1VPWW9wUlJ1djdySzMz?oc=5",
-     "source": "3News (via Google News)"
-    },
-    {
-     "title": "Sahpra recalls falsified blood pressure medication",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
-     "source": "TimesLIVE (via Google News)"
+     "title": "SAHPRA recalls Arya Pharma medicines amid fears affected drugs reached Gauteng patients",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0NyUVBfZ2MzanpwdUlESlFxRjI1LWVlVC1IUWUyQ3VEVWptWkdDWE4tOVJDRTRrQ3VSY2V4NHNsOHdYSHc5Vl9nNTZQNk5lMWFoWjVjV0RoSlZGRjBYMXp1X1pqZXBFUTNZaXBtUFU2ZmxLRFVJVkx4bXFvUThCaFEweDVSeVBmR0hSb1l5Umt6eHNUWXhQc2ZPdWo0U1VobjAwVGdoYmdvMFZjZXEtTm1xcmthWGNILWxKZnhNbEhmMW5EWUJTUW03bmhQNzhJeURTRnpvaw?oc=5",
+     "source": "IOL (via Google News)"
     }
    ]
   },
@@ -172,12 +222,12 @@
    "label": "Health claims & labelling",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 66,
+   "score": 56,
    "direction": "up",
-   "growth": 2.45,
-   "recent": 5,
+   "growth": 2.05,
+   "recent": 4,
    "baseline": 13,
-   "mentions": 18,
+   "mentions": 17,
    "sources": 10,
    "recentSources": 4,
    "categories": [
@@ -219,164 +269,17 @@
    ]
   },
   {
-   "id": "sahpra",
-   "label": "SAHPRA & SA regulation",
-   "group": "Regulatory",
-   "kind": "topic",
-   "score": 65,
-   "direction": "up",
-   "growth": 3.0,
-   "recent": 4,
-   "baseline": 6,
-   "mentions": 10,
-   "sources": 9,
-   "recentSources": 4,
-   "categories": [
-    "regulatory"
-   ],
-   "spark": [
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
-     "source": "Cape Town ETC (via Google News)"
-    },
-    {
-     "title": "SAHPRA recalls Arya Pharma medicines amid fears affected drugs reached Gauteng patients",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0NyUVBfZ2MzanpwdUlESlFxRjI1LWVlVC1IUWUyQ3VEVWptWkdDWE4tOVJDRTRrQ3VSY2V4NHNsOHdYSHc5Vl9nNTZQNk5lMWFoWjVjV0RoSlZGRjBYMXp1X1pqZXBFUTNZaXBtUFU2ZmxLRFVJVkx4bXFvUThCaFEweDVSeVBmR0hSb1l5Umt6eHNUWXhQc2ZPdWo0U1VobjAwVGdoYmdvMFZjZXEtTm1xcmthWGNILWxKZnhNbEhmMW5EWUJTUW03bmhQNzhJeURTRnpvaw?oc=5",
-     "source": "IOL (via Google News)"
-    },
-    {
-     "title": "Sahpra recalls falsified blood pressure medication",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
-     "source": "TimesLIVE (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "mens-health",
-   "label": "Men's health",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 40,
-   "direction": "up",
-   "growth": 1.8,
-   "recent": 2,
-   "baseline": 6,
-   "mentions": 8,
-   "sources": 5,
-   "recentSources": 2,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
-     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Opinion: Influencers promote testosterone for women. The science says something very different",
-     "link": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/",
-     "source": "STAT"
-    }
-   ]
-  },
-  {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
-   "kind": "topic",
-   "score": 35,
-   "direction": "flat",
-   "growth": 0.8,
-   "recent": 8,
-   "baseline": 92,
-   "mentions": 100,
-   "sources": 49,
-   "recentSources": 8,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    1,
-    3,
-    4,
-    3,
-    4,
-    4,
-    0,
-    1,
-    5,
-    6,
-    2,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)"
-    },
-    {
-     "title": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUV9WbGp2cXhNYWhrY1BaX3N3bmNaTFVGZFFab1NYTU1oLUpjV05WbjhMZW1mX0g4WjFNcGM0Y1U2RlJqYTFVeWZFUjZWaG1pRmg5VFRNUFZHSVlERE5hSmM1bU53cnhwbER5dHZlbG1zdTRMbjJqQU95OW90Xy1GZkNRT19DTkZjNkR4Q1ExOVdxWEc5UGhFT0pncmwwQ09KdGRoakNB?oc=5",
-     "source": "Fierce Pharma (via Google News)"
-    },
-    {
-     "title": "December in review: US UPF definition, GLP-1 nutrition & acquisition deals",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVVQb1Fvc0o0Rnh0dm8zMnhzSUlvZERxZEMtYVM4MkM4Z1VnZkN5Vl9IZXhCbVEweWpZcVg1TTN1V2x1UzNXcU9iX2k1UnZISFpuZEZ5YUppY01rUHBqcHczZUZabDNxWjdhUERwMzFBU21Rdk1vQW96U3FKOThEVzcyeFYtYU5LaVIxV3hib3ZoMFlWRWp2MWhrOHZSUQ?oc=5",
-     "source": "Nutrition Insight (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 31,
+   "score": 32,
    "direction": "flat",
-   "growth": 0.76,
+   "growth": 0.77,
    "recent": 11,
-   "baseline": 133,
-   "mentions": 144,
-   "sources": 90,
+   "baseline": 131,
+   "mentions": 142,
+   "sources": 88,
    "recentSources": 9,
    "categories": [
     "news"
@@ -412,56 +315,6 @@
      "title": "How creatine supplements could support strength, health, cognitive function",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEgyOG5OR09udGRGVmFFeXBfSHhQWWRYS1pxVTRvR1ViM0IySVFVY09nZmhCR3RkMU5hdWFHQnRoT1R4ZmtmS3RUUmVlVVp6OWg4WktXVHJaQlY2czhJYzNVbTNxN0pYMEt2VklJTEZYVy1SdVM5WllMX29qTjRKUEhXbFN4bGhhQTJ4UUFjQmdFdU41T0VQU01SSWprOFZkSXU2ODlSUVZqb3VpUEllbg?oc=5",
      "source": "Los Angeles Daily News (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "collagen",
-   "label": "Collagen",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 27,
-   "direction": "flat",
-   "growth": 0.89,
-   "recent": 7,
-   "baseline": 72,
-   "mentions": 79,
-   "sources": 64,
-   "recentSources": 7,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    2,
-    0,
-    4,
-    2,
-    5,
-    3,
-    1,
-    0,
-    2,
-    2,
-    2,
-    3,
-    1,
-    2
-   ],
-   "examples": [
-    {
-     "title": "TV doctor in collagen test result 'truth' warning as millions take supplement",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW55RGJEVG1DU1JjbXRYY05NZVd4d2ZXbGZUVlhBcHNnUmU0Ml9RNmlOc09hTG5mNDRzbm9sUEZGSFV0eDlFdjE2aUI0cXFVY1diWlBhbzZYcDRSWVkxekxNaHhiR19lUndETHB5c1VSQ1R5QzNybkRuc3dLZHViNnd0cEFCa3VR0gGOAUFVX3lxTE5WZEhWRmpDV2xvb1JjM3A0TTZFdDBLeTgySk9lNmtrWVdBdl9qaml2ZW1rUFR1bnNvUkRSVGtnNnNheHBMbTdDUE1OeUluUk5XcnpDdGNXUGxPSnhxZkdDSUNqb2lSNVBjSm5WRVFPN1B6Sk92SFJ6YTA5RWhzeVZwcUJCaTB1NEdyMVhYTEE?oc=5",
-     "source": "Daily Record (via Google News)"
-    },
-    {
-     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
-     "source": "News9live (via Google News)"
-    },
-    {
-     "title": "Holista CollTech (ASX:HCT): Where Do Supplements and Ovine Collagen Stand?",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NEc2NCb3NOb0hhLTlZdG5kb0dIOFhrY1pPZWI1aE9JQVZJVDUyR3dERy1JUzFYZDNZOU9RYjNiVG5XMHA2MHRvOUdrMHJJT3NJWTZweVJHdm9EQ2I4ZVZBU2NzTnVDcnMtTFQ4ODdVNHZ1ekdBYVcxeHFzTFhOTDhkYlFQU2VoS2luSXpqVGgyc3AyQVRjdktTdkNMa3Y4djkwY1RyMXNpZw?oc=5",
-     "source": "Kalkine (via Google News)"
     }
    ]
   },
@@ -511,6 +364,56 @@
    ]
   },
   {
+   "id": "collagen",
+   "label": "Collagen",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 16,
+   "direction": "flat",
+   "growth": 0.77,
+   "recent": 6,
+   "baseline": 73,
+   "mentions": 79,
+   "sources": 65,
+   "recentSources": 6,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    2,
+    0,
+    4,
+    2,
+    5,
+    3,
+    1,
+    0,
+    2,
+    3,
+    2,
+    3,
+    1,
+    2
+   ],
+   "examples": [
+    {
+     "title": "TV doctor in collagen test result 'truth' warning as millions take supplement",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW55RGJEVG1DU1JjbXRYY05NZVd4d2ZXbGZUVlhBcHNnUmU0Ml9RNmlOc09hTG5mNDRzbm9sUEZGSFV0eDlFdjE2aUI0cXFVY1diWlBhbzZYcDRSWVkxekxNaHhiR19lUndETHB5c1VSQ1R5QzNybkRuc3dLZHViNnd0cEFCa3VR0gGOAUFVX3lxTE5WZEhWRmpDV2xvb1JjM3A0TTZFdDBLeTgySk9lNmtrWVdBdl9qaml2ZW1rUFR1bnNvUkRSVGtnNnNheHBMbTdDUE1OeUluUk5XcnpDdGNXUGxPSnhxZkdDSUNqb2lSNVBjSm5WRVFPN1B6Sk92SFJ6YTA5RWhzeVZwcUJCaTB1NEdyMVhYTEE?oc=5",
+     "source": "Daily Record (via Google News)"
+    },
+    {
+     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
+     "source": "News9live (via Google News)"
+    },
+    {
+     "title": "Holista CollTech (ASX:HCT): Where Do Supplements and Ovine Collagen Stand?",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NEc2NCb3NOb0hhLTlZdG5kb0dIOFhrY1pPZWI1aE9JQVZJVDUyR3dERy1JUzFYZDNZOU9RYjNiVG5XMHA2MHRvOUdrMHJJT3NJWTZweVJHdm9EQ2I4ZVZBU2NzTnVDcnMtTFQ4ODdVNHZ1ekdBYVcxeHFzTFhOTDhkYlFQU2VoS2luSXpqVGgyc3AyQVRjdktTdkNMa3Y4djkwY1RyMXNpZw?oc=5",
+     "source": "Kalkine (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "supplement-reg",
    "label": "Supplement regulation",
    "group": "Regulatory",
@@ -556,67 +459,17 @@
    ]
   },
   {
-   "id": "womens-health",
-   "label": "Women's health",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 10,
-   "direction": "flat",
-   "growth": 1.03,
-   "recent": 3,
-   "baseline": 26,
-   "mentions": 29,
-   "sources": 12,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    1,
-    7,
-    0,
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
-     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Swimming Upstream: Male Fertility’s Evidence Problem",
-     "link": "https://www.nutritionaloutlook.com/view/swimming-upstream-male-fertilitys-evidence-problem",
-     "source": "Nutritional Outlook"
-    },
-    {
-     "title": "Could heavy metal disclosures drive prenatal reformulation?",
-     "link": "https://www.nutraingredients.com/Article/2026/12/22/could-heavy-metal-disclosures-drive-prenatal-reformulation/",
-     "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
    "id": "sports",
    "label": "Sports nutrition",
    "group": "Health area",
    "kind": "topic",
-   "score": 8,
+   "score": 10,
    "direction": "flat",
-   "growth": 0.68,
+   "growth": 0.7,
    "recent": 4,
-   "baseline": 57,
-   "mentions": 61,
-   "sources": 41,
+   "baseline": 55,
+   "mentions": 59,
+   "sources": 39,
    "recentSources": 4,
    "categories": [
     "news",
@@ -661,12 +514,12 @@
    "label": "Protein",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 5,
+   "score": 7,
    "direction": "flat",
-   "growth": 0.96,
+   "growth": 1.0,
    "recent": 2,
-   "baseline": 19,
-   "mentions": 21,
+   "baseline": 18,
+   "mentions": 20,
    "sources": 13,
    "recentSources": 2,
    "categories": [
@@ -702,52 +555,99 @@
    ]
   },
   {
-   "id": "gut-health",
-   "label": "Gut health",
+   "id": "stress-mood",
+   "label": "Stress & mood",
    "group": "Health area",
+   "kind": "topic",
+   "score": 6,
+   "direction": "flat",
+   "growth": 0.82,
+   "recent": 2,
+   "baseline": 24,
+   "mentions": 26,
+   "sources": 22,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "sa"
+   ],
+   "spark": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Can Gut-Targeted Supplements Ease Anxiety? New Review Weighs In",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUR4STBzWnJob0IxZWNuREo3RHZXZUhtT1hMRGZlcF9WYTVsRDI1TzZtTnB6Q0ZoSUUtMWdvbXNsYWQ4WUUzYXdoYm5yUGZqdnV0RWV3YUJBV3pMZUk1U2Vqb2ROTWQ1bVRFcnoyY3VEa19BR3lHd2NZMmx6elhRX2x6b2hmZm1HSW9GN2hnVVFkNVJuRkJEbWo2ZDhvWFpTZXJqWGZsSFNMdw?oc=5",
+     "source": "Dr. Axe (via Google News)"
+    },
+    {
+     "title": "Saffron studied for mood and sleep benefits",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmhRT1VjUUo1R2puSUdtc25sVTNTeVdwa1QyTHRBNjR6bHFlZEtBNnRDVUhmUUJfVl9hOVd1X01BRThvajYwNXZWM05mRU5zTUY4RUo4QWREVk9YaW5GVG5PdDR3aTBwanFEd0F5MUlXdUpPcGQzRjBNZ19JQnNFdXQ3YzROcWFL?oc=5",
+     "source": "CAJ News Africa (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.57,
-   "recent": 5,
-   "baseline": 86,
-   "mentions": 91,
-   "sources": 46,
-   "recentSources": 4,
+   "growth": 0.35,
+   "recent": 3,
+   "baseline": 95,
+   "mentions": 98,
+   "sources": 48,
+   "recentSources": 3,
    "categories": [
-    "news"
+    "news",
+    "pharma"
    ],
    "spark": [
-    4,
+    0,
     1,
+    3,
+    4,
+    3,
+    4,
+    4,
+    0,
     1,
-    3,
-    3,
-    9,
-    7,
-    4,
-    2,
-    4,
-    3,
+    5,
+    6,
     2,
     1,
     0
    ],
    "examples": [
     {
-     "title": "The affordable tea that can boost gut health and reduce inflammation",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3R0bldWa1g2bFE1ZW5BTXNwZkZkZ0lrT2ZQV0VTc3pwckMzRW05eGJHR0pZM28zZW9WM3RIbE5nM082R2JUZjBZYjlIOUZUOVpGbVNtdTQ5TjBxS3BBQzNOSkFvQm5hVjRJLUxhTGkyNG5qd2FaYkZuam5LRFFaTEdKVGp3S2pwOUxpQnpxa21XZUlGbndwM3dMTnVqa1VOS2pqMlhYdGg?oc=5",
-     "source": "The Independent (via Google News)"
+     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)"
     },
     {
-     "title": "AI-assisted nutrition recommendations show potential for weight management",
-     "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
-     "source": "NutraIngredients"
+     "title": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUV9WbGp2cXhNYWhrY1BaX3N3bmNaTFVGZFFab1NYTU1oLUpjV05WbjhMZW1mX0g4WjFNcGM0Y1U2RlJqYTFVeWZFUjZWaG1pRmg5VFRNUFZHSVlERE5hSmM1bU53cnhwbER5dHZlbG1zdTRMbjJqQU95OW90Xy1GZkNRT19DTkZjNkR4Q1ExOVdxWEc5UGhFT0pncmwwQ09KdGRoakNB?oc=5",
+     "source": "Fierce Pharma (via Google News)"
     },
     {
-     "title": "Saliva Microbiome Patterns Linked to Anti-VEGF Response in Pilot Study",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazd6OHJ3TFlOUmRPQVEwTVhUOG5XTno0Q3NQcURkd1dIdEN6RG01NF9mTmIxbTJ6QWNWcDRtSEJuTDFXUUVnd3AyOTg5Z2E4Rkx4bUhlSXdWYVhaQkdCWm4xOXNSakVwMXBPR29xUmNCTkFLR0lOS2djN0hmOWdYZXNCM1lIMTFHNGZ6QWdNeWd3VlFscVBQbFpEWQ?oc=5",
-     "source": "Bioengineer.org (via Google News)"
+     "title": "December in review: US UPF definition, GLP-1 nutrition & acquisition deals",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVVQb1Fvc0o0Rnh0dm8zMnhzSUlvZERxZEMtYVM4MkM4Z1VnZkN5Vl9IZXhCbVEweWpZcVg1TTN1V2x1UzNXcU9iX2k1UnZISFpuZEZ5YUppY01rUHBqcHczZUZabDNxWjdhUERwMzFBU21Rdk1vQW96U3FKOThEVzcyeFYtYU5LaVIxV3hib3ZoMFlWRWp2MWhrOHZSUQ?oc=5",
+     "source": "Nutrition Insight (via Google News)"
     }
    ]
   },
@@ -802,103 +702,97 @@
    ]
   },
   {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
+   "id": "gut-health",
+   "label": "Gut health",
+   "group": "Health area",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.32,
+   "growth": 0.37,
    "recent": 3,
-   "baseline": 102,
-   "mentions": 105,
-   "sources": 58,
+   "baseline": 88,
+   "mentions": 91,
+   "sources": 46,
    "recentSources": 3,
    "categories": [
     "news"
    ],
    "spark": [
-    2,
-    0,
-    2,
-    6,
-    2,
-    3,
     4,
-    2,
     1,
+    1,
+    3,
+    3,
+    9,
     7,
     4,
     2,
-    0,
+    4,
+    3,
+    2,
+    1,
     0
    ],
    "examples": [
     {
-     "title": "3 Florastor® Probiotics For The Whole Family Heading Into The Winter Season",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQVdUVVgwLXVTU0lMREVTR3lXWTBvRGtZVDNsYnB5elJ6US1TM2daaWdSZUhaTU9yMXRJZkNBUkNicFNIZjRlT0tERmZkaFB4dlRuNlpiQzNzRHFTYXc3X29QSjNXYjBwOEE?oc=5",
-     "source": "SheFinds (via Google News)"
+     "title": "The affordable tea that can boost gut health and reduce inflammation",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3R0bldWa1g2bFE1ZW5BTXNwZkZkZ0lrT2ZQV0VTc3pwckMzRW05eGJHR0pZM28zZW9WM3RIbE5nM082R2JUZjBZYjlIOUZUOVpGbVNtdTQ5TjBxS3BBQzNOSkFvQm5hVjRJLUxhTGkyNG5qd2FaYkZuam5LRFFaTEdKVGp3S2pwOUxpQnpxa21XZUlGbndwM3dMTnVqa1VOS2pqMlhYdGg?oc=5",
+     "source": "The Independent (via Google News)"
     },
-    {
-     "title": "Symra Announces Rise and Rest Daily Synbiotic Routine",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMERQXzlqQS05VnVOUWNzSFktWC14VnZkb2RBNUU1SU84dzlqYU9FZDB2MTdrQzM2eVYtMm9nQ1lFQklhSENsSzNlYlJvRTNQWUktNjZMajJESG1nMFBHbFFTNFBTM3lObzBhVTB5SnNYWl9rMVFuX2ZaMXI1cW9uZk5xRjVhNUM0UWFnWnBhZGlhbnJ6M21ZRzRMeHdHQUV4R2tCa1dFSXVsekZqNzd4OUpn?oc=5",
-     "source": "StreetInsider (via Google News)"
-    },
-    {
-     "title": "Seed helps Ulta gain ground on its wellness strategy with nationwide partnership",
-     "link": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/",
-     "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
-   "id": "weight",
-   "label": "Weight management",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.49,
-   "recent": 3,
-   "baseline": 64,
-   "mentions": 67,
-   "sources": 17,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    0,
-    4,
-    8,
-    3,
-    4,
-    5,
-    2,
-    1,
-    3,
-    1,
-    2,
-    0,
-    0
-   ],
-   "examples": [
     {
      "title": "AI-assisted nutrition recommendations show potential for weight management",
      "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
      "source": "NutraIngredients"
     },
     {
-     "title": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
-     "source": "Fierce Pharma (via Google News)"
+     "title": "Saliva Microbiome Patterns Linked to Anti-VEGF Response in Pilot Study",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazd6OHJ3TFlOUmRPQVEwTVhUOG5XTno0Q3NQcURkd1dIdEN6RG01NF9mTmIxbTJ6QWNWcDRtSEJuTDFXUUVnd3AyOTg5Z2E4Rkx4bUhlSXdWYVhaQkdCWm4xOXNSakVwMXBPR29xUmNCTkFLR0lOS2djN0hmOWdYZXNCM1lIMTFHNGZ6QWdNeWd3VlFscVBQbFpEWQ?oc=5",
+     "source": "Bioengineer.org (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "longevity",
+   "label": "Longevity & healthy ageing",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.56,
+   "recent": 2,
+   "baseline": 39,
+   "mentions": 41,
+   "sources": 22,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    4,
+    2,
+    1,
+    0,
+    3,
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    1
+   ],
+   "examples": [
+    {
+     "title": "Anti-Aging Skin Supplements Face Scientific Scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1dOTHQ3T2xNLTIxXzYyRGNLZHdVUWpyR2g0S2hjZE9vclF2YnFWVjQ1VUNhVEVFQTVDTEN4TkZpOWdTYy1KZ2lxUVY1d2t0ckNURUl6bno1Q242LThWeDY4TWZzTDdTZXJMLVdMRDYtQm5FaW9qRVNwdFRaMjgxU25EaXNJa292R1MyelNJRDhTb2c0RWVSUXhoc2xfYmQ2RlE?oc=5",
+     "source": "Bol News (via Google News)"
     },
     {
-     "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
-     "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/",
-     "source": "STAT"
+     "title": "The Next Frontier in Healthy Aging May Start With Foundational Nutrition",
+     "link": "https://www.nutritionaloutlook.com/view/the-next-frontier-healthy-aging-may-start-foundational-nutrition",
+     "source": "Nutritional Outlook"
     }
    ]
   },
@@ -993,17 +887,17 @@
    ]
   },
   {
-   "id": "longevity",
-   "label": "Longevity & healthy ageing",
+   "id": "womens-health",
+   "label": "Women's health",
    "group": "Health area",
    "kind": "topic",
    "score": 0,
-   "direction": "down",
-   "growth": 0.56,
+   "direction": "flat",
+   "growth": 0.75,
    "recent": 2,
-   "baseline": 39,
-   "mentions": 41,
-   "sources": 21,
+   "baseline": 27,
+   "mentions": 29,
+   "sources": 12,
    "recentSources": 1,
    "categories": [
     "news"
@@ -1011,44 +905,44 @@
    "spark": [
     0,
     0,
-    4,
-    2,
+    0,
+    1,
+    7,
+    0,
     1,
     0,
-    3,
     0,
     0,
     2,
-    2,
+    0,
     1,
-    0,
     0
    ],
    "examples": [
     {
-     "title": "The Next Frontier in Healthy Aging May Start With Foundational Nutrition",
-     "link": "https://www.nutritionaloutlook.com/view/the-next-frontier-healthy-aging-may-start-foundational-nutrition",
+     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
+     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
      "source": "Nutritional Outlook"
     },
     {
-     "title": "Capsugel on Healthy Aging, GLP-1 Support, and the Science Brands Need to Stand Out",
-     "link": "https://www.nutritionaloutlook.com/view/capsugel-healthy-aging-glp-1-support-science-brands-need-stand-out",
+     "title": "Swimming Upstream: Male Fertility’s Evidence Problem",
+     "link": "https://www.nutritionaloutlook.com/view/swimming-upstream-male-fertilitys-evidence-problem",
      "source": "Nutritional Outlook"
     }
    ]
   },
   {
-   "id": "skin-beauty",
-   "label": "Skin, hair & beauty",
-   "group": "Health area",
+   "id": "probiotics",
+   "label": "Probiotics",
+   "group": "Ingredient",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.63,
+   "growth": 0.25,
    "recent": 2,
-   "baseline": 34,
-   "mentions": 36,
-   "sources": 25,
+   "baseline": 101,
+   "mentions": 103,
+   "sources": 58,
    "recentSources": 2,
    "categories": [
     "news"
@@ -1056,29 +950,75 @@
    "spark": [
     2,
     0,
-    1,
-    1,
     2,
+    6,
     2,
     3,
-    0,
-    0,
+    4,
+    2,
     1,
-    3,
-    0,
+    7,
+    4,
+    2,
     0,
     0
    ],
    "examples": [
     {
-     "title": "Seed helps Ulta gain ground on its wellness strategy with nationwide partnership",
-     "link": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/",
+     "title": "3 Florastor® Probiotics For The Whole Family Heading Into The Winter Season",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQVdUVVgwLXVTU0lMREVTR3lXWTBvRGtZVDNsYnB5elJ6US1TM2daaWdSZUhaTU9yMXRJZkNBUkNicFNIZjRlT0tERmZkaFB4dlRuNlpiQzNzRHFTYXc3X29QSjNXYjBwOEE?oc=5",
+     "source": "SheFinds (via Google News)"
+    },
+    {
+     "title": "Symra Announces Rise and Rest Daily Synbiotic Routine",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMERQXzlqQS05VnVOUWNzSFktWC14VnZkb2RBNUU1SU84dzlqYU9FZDB2MTdrQzM2eVYtMm9nQ1lFQklhSENsSzNlYlJvRTNQWUktNjZMajJESG1nMFBHbFFTNFBTM3lObzBhVTB5SnNYWl9rMVFuX2ZaMXI1cW9uZk5xRjVhNUM0UWFnWnBhZGlhbnJ6M21ZRzRMeHdHQUV4R2tCa1dFSXVsekZqNzd4OUpn?oc=5",
+     "source": "StreetInsider (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight management",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.36,
+   "recent": 2,
+   "baseline": 65,
+   "mentions": 67,
+   "sources": 17,
+   "recentSources": 2,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    0,
+    4,
+    8,
+    3,
+    4,
+    5,
+    2,
+    1,
+    3,
+    1,
+    2,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "AI-assisted nutrition recommendations show potential for weight management",
+     "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
      "source": "NutraIngredients"
     },
     {
-     "title": "Queen Camilla boosts her hair growth with 'incredibly fast working' supplement, says her facialist",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemE0WnVwV1g4akNzREQ0UWVKOWRrTTJYY2RvVXZlMzFySU02WWtpRmNYRTZPSnFXcXZ2VTFGS19FckZBTUdlc3p1SUNyekQ2Zm5EYTFzNnRZdEFldFZaMUZiMlZULXQ3X2VQLUxnVDhseHgySzM0elRxLWI1d0lCXzdaNXdEWW1oZEQzVnZ4dmxQU0hFVF9acUpRR3M?oc=5",
-     "source": "Good Housekeeping (via Google News)"
+     "title": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
+     "source": "Fierce Pharma (via Google News)"
     }
    ]
   }
@@ -1089,15 +1029,16 @@
    "label": "blood pressure",
    "group": "New phrase",
    "kind": "phrase",
-   "score": 80,
+   "score": 111,
    "direction": "up",
-   "growth": 3.86,
-   "recent": 5,
+   "growth": 5.14,
+   "recent": 7,
    "baseline": 5,
-   "mentions": 10,
-   "sources": 9,
-   "recentSources": 5,
+   "mentions": 12,
+   "sources": 10,
+   "recentSources": 7,
    "categories": [
+    "news",
     "regulatory"
    ],
    "spark": [
@@ -1112,11 +1053,16 @@
     0,
     1,
     0,
-    0,
+    1,
     3,
-    2
+    3
    ],
    "examples": [
+    {
+     "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+     "source": "SABC News (via Google News)"
+    },
     {
      "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
@@ -1126,11 +1072,56 @@
      "title": "South Africa recalls Arya enalapril blood pressure tablets over falsified packs",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGlNeTdHRFlTNlpSR24xdWtRYWJDWFROaHRoNU1GMUtTcVlleEl3WnVrUGFzV2hWYjRmWHNxejJnUTVRcmR5LUdqVVlEWVpVNzRTZFJZalRWc0s0T3hIYXBFcTBWcUd1S3pMNVRHZDR5eUk2X3dVTTVvN1VPWW9wUlJ1djdySzMz?oc=5",
      "source": "3News (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "phrase:urgent recall",
+   "label": "urgent recall",
+   "group": "New phrase",
+   "kind": "phrase",
+   "score": 87,
+   "direction": "new",
+   "growth": 5.0,
+   "recent": 4,
+   "baseline": 0,
+   "mentions": 4,
+   "sources": 4,
+   "recentSources": 4,
+   "categories": [
+    "regulatory"
+   ],
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   "examples": [
+    {
+     "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+     "source": "SABC News (via Google News)"
     },
     {
-     "title": "Sahpra recalls falsified blood pressure medication",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEp5MWVtX3J5LWV0RXNEaUkyWS1DelpQUklSSkNxRmpPZlpUVUJfeXM4dTRqNFRSR0t2SEhiTlBQNk9YQnVCYVNOVlhlYmFlNkRpMGZsOW5UUHpaMjBzTnhYbzU2N0pwdVNrUkV6azBFMG1YMGZhWlVEV1NfWkFteEEtMDFfSVdBZ0RhQXg4RHQzNEdVNDJEWlZmQnJZZ1FELTZ2WFFoaHVPNVcx?oc=5",
-     "source": "TimesLIVE (via Google News)"
+     "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
+     "source": "Cape Town ETC (via Google News)"
+    },
+    {
+     "title": "Urgent recall of two blood pressure medicines over falsified products",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
+     "source": "IOL (via Google News)"
     }
    ]
   },
@@ -1183,59 +1174,57 @@
      "source": "The Bulrushes (via Google News)"
     }
    ]
-  },
-  {
-   "id": "phrase:urgent recall",
-   "label": "urgent recall",
-   "group": "New phrase",
-   "kind": "phrase",
-   "score": 72,
-   "direction": "new",
-   "growth": 4.0,
-   "recent": 3,
-   "baseline": 0,
-   "mentions": 3,
-   "sources": 3,
-   "recentSources": 3,
-   "categories": [
-    "regulatory"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    1
-   ],
-   "examples": [
-    {
-     "title": "SAHPRA issues urgent recall for falsified blood pressure medication in South Africa",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0hNU1lpRmcwTWxZQXVVNXJobXl3aEZUTlRFR3U4UkN5UWlGVWtjSU1oRHFEZ0dlVzREUzV6Q0t4MVBkTWhHOVdfWGhhV0NRanlPZTdjODdsY25qSlBYcDRMMXRIZTlNLUkySnRRREVKU2xHSFRkNkxKNzJhMTJSeVF0TzNELTBHWmpYcDZhSmQzSzVxdUcyeUFHUlpNeTJkU2RLanYxeHVRUnVMVncwM0U0SHE4bkhU?oc=5",
-     "source": "Cape Town ETC (via Google News)"
-    },
-    {
-     "title": "Urgent recall of two blood pressure medicines over falsified products",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWE1oNzRqM2IxeENTU1JpczlfVmV6ZFpsTnFsWEphSVBPRUctbEc0N3JscmxESXFHR0I4N0hYamprSkZWSXdvenBnc0JjWHpJWk5XaW1TQ1dBeE9xQjM4Q2tnTEQzSlRnMEJsWVFGYlFRQXdnRFdscWlHbTRXeE8wSVNUbGVucDh6WVNaUWhtVk8zMkU3V0FXRXJsYkhnRHRZNFZZM1J4ZzZEakJ4NWJ5QXVHME9FWUlP?oc=5",
-     "source": "IOL (via Google News)"
-    },
-    {
-     "title": "SAHPRA Orders Urgent Recall Of Falsified Blood Pressure Medicine",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZ4TWNTcFM1RzBnMzJDQzM2VEpodzlaTDFubWdic0FaT2E3cGpMZ2lOdUIxM3VVNFRRMERwMDdzYUNKTGxUSzl4LV8zYkg0OTcybHFOOVcwcURmTTBUVFVUdExJa0poZldfcVpURkhnUHdCN0Q4QUtSdHdlTWVsMHBscVJFN18ta2xtOHVJVU11SG9Da2VzLU1hamd6elVLRERV?oc=5",
-     "source": "The Bulrushes (via Google News)"
-    }
-   ]
   }
  ],
  "items": [
+  {
+   "id": "d15e9b10",
+   "title": "South Korea-Japan Summit Planned for January",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1dxbzZvQmxKZnVDTlZSQ0FzM3IzSlZmRWI5UTQ1SkM3U2F1dGNkRzNZY1AxdW03Q3ZuY2Q5ak56WkRyQTFWcU1wSkVRSkQzU0M3djNfSEdiRFpjUmFZd3F1NGJwb29CczJ6MEoxN2FtOXRPaDZVam9salNwUmVZdm4zWENmay1iWFBHdA?oc=5",
+   "date": "2026-12-25T15:22:51+00:00",
+   "source": "The Diplomatic Insight (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "fe3c0453",
+   "title": "Anti-Aging Skin Supplements Face Scientific Scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1dOTHQ3T2xNLTIxXzYyRGNLZHdVUWpyR2g0S2hjZE9vclF2YnFWVjQ1VUNhVEVFQTVDTEN4TkZpOWdTYy1KZ2lxUVY1d2t0ckNURUl6bno1Q242LThWeDY4TWZzTDdTZXJMLVdMRDYtQm5FaW9qRVNwdFRaMjgxU25EaXNJa292R1MyelNJRDhTb2c0RWVSUXhoc2xfYmQ2RlE?oc=5",
+   "date": "2026-12-25T14:18:10+00:00",
+   "source": "Bol News (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "longevity"
+   ]
+  },
+  {
+   "id": "d958685f",
+   "title": "Can Gut-Targeted Supplements Ease Anxiety? New Review Weighs In",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUR4STBzWnJob0IxZWNuREo3RHZXZUhtT1hMRGZlcF9WYTVsRDI1TzZtTnB6Q0ZoSUUtMWdvbXNsYWQ4WUUzYXdoYm5yUGZqdnV0RWV3YUJBV3pMZUk1U2Vqb2ROTWQ1bVRFcnoyY3VEa19BR3lHd2NZMmx6elhRX2x6b2hmZm1HSW9GN2hnVVFkNVJuRkJEbWo2ZDhvWFpTZXJqWGZsSFNMdw?oc=5",
+   "date": "2026-12-25T11:04:19+00:00",
+   "source": "Dr. Axe (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "stress-mood"
+   ]
+  },
+  {
+   "id": "ef0d0e71",
+   "title": "SAHPRA orders urgent recall of falsified Arya blood pressure medicine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVNMUWY4QWFUMk1PNUM2dDZ3WWhVYzJEeXU1NlVPRVNZODRqbHc4SEJWZTZWbE1xUnR0VFVZc3pXbGtuUWx1eTd4a1JIRW1WcGRxS3FFempfMldrVzR0SWpVd2lodFMzSUMtVzhxZVhfZ0lIMGpsZ1BlZXB2ME5obGdaYm1nS0g4NFBzNU0wYVduUFpXZEQ3N2VBZ1VkcFd4TnZYYk5ybw?oc=5",
+   "date": "2026-12-25T09:07:23+00:00",
+   "source": "SABC News (via Google News)",
+   "category": "regulatory",
+   "summary": "",
+   "topics": [
+    "heart",
+    "sahpra",
+    "recalls"
+   ]
+  },
   {
    "id": "dabe6e91",
    "title": "TV doctor in collagen test result 'truth' warning as millions take supplement",
@@ -1287,6 +1276,18 @@
     "creatine",
     "collagen",
     "creatine-women"
+   ]
+  },
+  {
+   "id": "f2d10511",
+   "title": "IBS sufferer 'now has no worries with eating what I want' with £1.07-a-day sachets",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1JKZmNnVVpGam1qNEEtektjR2IzNVEwcERFaEMtcHFfckJ5N3F1NVgtQnJvTXBVQmJ5cjZPMmM4VUxLTm04ajAxUkNZNE1XYWthWVo2WmNYb2JwZW1IX2FZTlBhcnVUeVRYMHNnTkRPSHF3YmZiQ3RtZ0lqb0xacdIBhgFBVV95cUxQNzU0QzVudWNuTmhIT2xQYWdvNHVVNWt0MGlpNHRsWWMtNkh0emtCU01idUo1YS1pR3Nyb1ViNkp0V0pJNjQ2OWJhQUQ1Wl90eDZaQXJSTG5MQXlTTGJlaUo5Y1lISjU4Qy1VZzQwRFRuRHFrdUdLaUpiakZQWmZFYlBGX1diZw?oc=5",
+   "date": "2026-12-25T05:33:00+00:00",
+   "source": "Daily Express (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "sachets"
    ]
   },
   {
@@ -2118,6 +2119,18 @@
    "category": "pharma",
    "summary": "Massive consumer interest in GLP-1RAs is leading drug developers to explore a consumer-oriented approach.",
    "topics": []
+  },
+  {
+   "id": "9cfa9679",
+   "title": "6 Doctors Agree on These Supplements for Helping to Lower Blood Pressure",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2dyQkhvM0NQZmJoQmNmb3lkMm1EdTJmMkdxakduM0htVlVKZGNMR0FsYkFjOFFNSHRzTm9Hc1o0emEyS09BRUJRdG5vVUNFaXRCTnpqQUxvMmMwLWNZc0lCSTNnVDBESWdnekw3NnhMQ0M1MmMwVE9MZ3ZGTkItMFRjQm0xR2R4?oc=5",
+   "date": "2026-12-23T08:00:00+00:00",
+   "source": "Verywell Health (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "heart"
+   ]
   },
   {
    "id": "8d121649",
@@ -3984,6 +3997,18 @@
    "topics": []
   },
   {
+   "id": "eb53f756",
+   "title": "South Korea's Nongshim Teams Up with Wanglaoji to Target China's CNY 6 Trillion Collagen Market",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ud3lXazJyOXdIenJGZ0dSWHlfQkNxaV95bUdDR0NZUmd6c0dlVmswZmluMkRfd2E0NmtmWnlodWduTFRkamxzWUVMUm9uRl82d2U1YlpESVFxWFFGMVBja0NSQ00xT1BEbC11SjJXSUNwVWpLTXc?oc=5",
+   "date": "2026-12-21T09:25:00+00:00",
+   "source": "finance.biggo.com (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
+  {
    "id": "b5b78db4",
    "title": "Innovent buys Bayer-partnered China biotech Puhe for $224M to add small-molecule capabilities",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXZ5ZFp0WGV6eHNNcnFzbkFobWJwa29pU29NWEhCY09pdEp4MkY5cDNQSHp0X2lsODhyZzZzOFRFcFlBTkhpR29ZU2VlYXdEZTFfYTV1cUZGQm14ajZHV3E3a2pSaDlyZGRINjQwSnNabHk4djZsaUk0T2hWbUlUcDllMm0xLTBBQzBocWNIcktzY01ucHpUemRXQ2JCQVNZUUFZWVJwLXEweTN5WnV0Ng?oc=5",
@@ -4513,91 +4538,9 @@
    "topics": [
     "gut-health"
    ]
-  },
-  {
-   "id": "61a249c2",
-   "title": "High Potency Probiotics Market Demand to Accelerate by 2035 as E-Commerce Expands Consumer Access",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUt5aVlmTkZuemdkc0ZER0RfeGh4MXhJVjFMMVpkRnZGZGswbmh1blVETklKZmJLRWx6Y09QZk9SdnBtaHRfYXkxelBpWVktdEhDTFFJMUVaNjltVXhnSkkyczUtRGRlTm1TeF9CQThMaWhGTHZrQ21NeUF5Y0Izc0Jmd3BRRDkwdmo0Wl9ZRnFjNW9EOGFrUlN5U0JqMzZHbkdvYzFDbFc0QklXS1lnY2pweWFYSjVZaERVdW9abHREUktuU2c?oc=5",
-   "date": "2026-12-19T06:51:12+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "22d1ee55",
-   "title": "Discuss cognitive health earlier, vets told",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0VnN2VZQ3lWQlMxLThrSlkwaVhZNUtjUVNSZ1VEX2M4NUJESXlRbTJwQkxNeVF0dXYtdVB6dVZxdEZPbU1sUHBWZUlTRlpYZFZZYUlRdi1FcTdFVEpPWUgwOTBDOG5ZTFNfTlFLMzMzVy1JM21xSl91elZLaTNKSzVkNy11TFdyMGQ5TWQyQU1TUUNwdGZxZ1o0MA?oc=5",
-   "date": "2026-12-19T06:30:22+00:00",
-   "source": "Vet Times (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "cognitive"
-   ]
-  },
-  {
-   "id": "1cb0bdff",
-   "title": "Enzymedica Digest Basic - Helps Gas & Bloating - 180 Caps | Digestive Enzyme Supplement for Women & Men, Enzyme Capsules for Digestion, Gut Health Support, for Sensitive Stomachs, Vegan",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNYVFkWGk5OWVmT2tpd2lzazZ5RGdiSjJ5QWEzcGxwRHBVRXNUV21rdXdmeGluOUo1U0FqVjMtVEdhYmJxSW9CQTE2U1J2ZzNJeVUxSTB3Sk5XQ0U0d3RmelFUNVZSbDQtdGIyN1RVUmg3UGVWWF9WQTltNGp5MGpCenRVME9fQW82YzVOdDZoUTRVSGJObzJoOWF6SC16WkFWSC1fWjRFWF9ON091eFg3dWpkNmRnY3FCNVZtNEZ0R085VGF6Y3ZwTnZPaEtoa01wZFBGMFR6WG44dzFyZk9SUkpma3dGWFFIampscEU1LXA0S0RtZWFYYk9BcHFmdHNodmJmaU45UTNxcEduRmdja21aYW5COGJXcVgwQmF4N1NjNVJzZllid044cGhfQWU3ZE1aZzJIYnJzLUNWSXpBaTFSS3ppU05lQkRiaEZyb205dTM2cFpiRkFmNWRUb2s?oc=5",
-   "date": "2026-12-19T05:28:43+00:00",
-   "source": "Whole Foods Market (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "gut-health"
-   ]
-  },
-  {
-   "id": "49dc2156",
-   "title": "How to look after your gut when you’re drinking more",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVlfX2dVMUJzQzQ5VUFCb2UtSmpXTGk3NDV5VW9uMENoU29IanRzTE9odHdQZGFYWTM5dDJHTVh6RVAyRXRSRVFERFJWaHhJdzVWNTdWQVhHNEZZTkR0TG9CakZ4NUoxQkRVUzhKSlRZdThza2NTU1ZEb1lJYjVuQUE5NnVDbXJ6YmZOcHNrWS16VUFTbE1v?oc=5",
-   "date": "2026-12-19T05:00:00+00:00",
-   "source": "The Telegraph (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "734618e8",
-   "title": "Your Health, Your Choice: Explaining creatine and its benefits",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkpCRlRoNmNHSEtPSHVKRktQLWRiMERsWmZibG1jMEpsejN3aTR6UHhiNW5makg4WV9XZ09NZkNacGRDeFpzWGU2eFMxWGJNM1VFVHh4QjJKeGFGT1E1S1Bfa1BDVVdQVmlVbWlhb1Y2LUsxME5iSlltYU1INWE4UnNjUWw4d1lJdHVKa2FR?oc=5",
-   "date": "2026-12-19T05:00:00+00:00",
-   "source": "Somerset County Gazette (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "1efd8352",
-   "title": "Your Health, Your Choice: What you need to know about creatine",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNG04el93ZW92cjhOUXAtR0JJV1B0WUZPYVdXWlVTc2lQQTVFNGdNdlpub0hxVFl4M2c2WV9LbHZCWWVVSjR3V3Z0QTE5VVpkUDhNYjBkS2hYQnkwQVh5T294OEZTMkJIX0Q2TXkyMVBzWlpkblpFUVhvWGdWM1hDTFFHNHNRV0o4M1lpR05IV09nck4yQkE?oc=5",
-   "date": "2026-12-19T05:00:00+00:00",
-   "source": "Chard and Ilminster News (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "f89940f1",
-   "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
-   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-   "date": "2026-12-19T05:00:00+00:00",
-   "source": "FDA recalls",
-   "category": "regulatory",
-   "summary": "SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that...",
-   "topics": [
-    "recalls"
-   ]
   }
  ],
- "itemCount": 2174,
+ "itemCount": 2135,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4644,16 +4587,16 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 30,
-   "new": 1
+   "items": 29,
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 67,
-   "new": 1
+   "items": 69,
+   "new": 2
   },
   {
    "name": "Google News: gut health",
@@ -4661,22 +4604,22 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 77,
-   "new": 2
+   "items": 76,
+   "new": 0
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 47,
+   "items": 48,
    "new": 0
   },
   {
@@ -4684,7 +4627,7 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 65,
+   "items": 67,
    "new": 2
   },
   {
@@ -4693,7 +4636,7 @@
    "category": "news",
    "ok": true,
    "items": 74,
-   "new": 2
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4733,7 +4676,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 5
+   "new": 0
   },
   {
    "name": "FDA press releases",
@@ -4749,23 +4692,23 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 31,
-   "new": 3
+   "items": 30,
+   "new": 1
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 67,
-   "new": 1
+   "items": 70,
+   "new": 4
   },
   {
    "name": "Health-e News",
@@ -4816,7 +4759,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4825,7 +4768,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
