@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:16:52.948212Z",
+ "generatedAt": "2026-12-25T01:22:44.518598Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -84,7 +84,6 @@
     "regulatory"
    ],
    "spark": [
-    2,
     0,
     0,
     0,
@@ -97,6 +96,7 @@
     1,
     2,
     3,
+    0,
     0
    ],
    "examples": [
@@ -122,11 +122,11 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 58,
+   "score": 51,
    "direction": "up",
-   "growth": 1.91,
-   "recent": 9,
-   "baseline": 38,
+   "growth": 1.69,
+   "recent": 8,
+   "baseline": 39,
    "mentions": 47,
    "sources": 14,
    "recentSources": 5,
@@ -134,7 +134,6 @@
     "regulatory"
    ],
    "spark": [
-    1,
     0,
     0,
     1,
@@ -147,7 +146,8 @@
     2,
     3,
     0,
-    5
+    5,
+    0
    ],
    "examples": [
     {
@@ -184,7 +184,6 @@
     "regulatory"
    ],
    "spark": [
-    1,
     0,
     0,
     2,
@@ -197,7 +196,8 @@
     1,
     0,
     0,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -235,7 +235,6 @@
     "regulatory"
    ],
    "spark": [
-    2,
     0,
     0,
     0,
@@ -248,7 +247,8 @@
     1,
     0,
     1,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -286,7 +286,6 @@
     "pharma"
    ],
    "spark": [
-    8,
     0,
     1,
     3,
@@ -299,7 +298,8 @@
     5,
     6,
     2,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -340,7 +340,6 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     1,
@@ -350,7 +349,8 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -370,12 +370,12 @@
    "label": "Sports nutrition",
    "group": "Health area",
    "kind": "topic",
-   "score": 33,
+   "score": 34,
    "direction": "flat",
-   "growth": 0.95,
+   "growth": 0.97,
    "recent": 6,
-   "baseline": 57,
-   "mentions": 63,
+   "baseline": 56,
+   "mentions": 62,
    "sources": 42,
    "recentSources": 6,
    "categories": [
@@ -383,7 +383,6 @@
     "pharma"
    ],
    "spark": [
-    3,
     0,
     4,
     3,
@@ -396,6 +395,7 @@
     0,
     4,
     2,
+    0,
     0
    ],
    "examples": [
@@ -421,19 +421,18 @@
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 26,
+   "score": 25,
    "direction": "flat",
    "growth": 0.7,
    "recent": 10,
-   "baseline": 132,
-   "mentions": 142,
+   "baseline": 133,
+   "mentions": 143,
    "sources": 89,
    "recentSources": 8,
    "categories": [
     "news"
    ],
    "spark": [
-    1,
     6,
     4,
     8,
@@ -446,7 +445,8 @@
     6,
     5,
     2,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -467,118 +467,22 @@
    ]
   },
   {
-   "id": "vitamin-d",
-   "label": "Vitamin D",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 25,
-   "direction": "up",
-   "growth": 1.5,
-   "recent": 2,
-   "baseline": 9,
-   "mentions": 11,
-   "sources": 11,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Vitamin D3 study on infants found equivocal results",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVQ2eWdQbml0UldCZmFZSGZ0b1B6dTAtLTlDd2lxYm9STEdOamVJWnBrRkNRQVdNZTdJM3ZhWmJmclJsSDdLVTFhZmxOZFBCeDVLOGM3N1VoTW4yd0VIdTlRYWYweWtfVGRXTUU0SnlyRGtBaU9DTHo4VklQRFVId09ENDk0OGpEMmEySl9aYjBYbllGWWEzZWZxQkY5Ykdt?oc=5",
-     "source": "SupplySide Supplement Journal (via Google News)"
-    },
-    {
-     "title": "Infant vitamin D3 study: Higher dose no better for bones",
-     "link": "https://www.supplysidesj.com/healthy-living/infant-vitamin-d3-study-higher-dose-no-better-for-bones",
-     "source": "SupplySide Supplement Journal"
-    }
-   ]
-  },
-  {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 14,
-   "direction": "down",
-   "growth": 0.66,
-   "recent": 7,
-   "baseline": 100,
-   "mentions": 107,
-   "sources": 58,
-   "recentSources": 7,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    7,
-    2,
-    0,
-    2,
-    6,
-    2,
-    3,
-    4,
-    2,
-    1,
-    7,
-    4,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "3 Florastor® Probiotics For The Whole Family Heading Into The Winter Season",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQVdUVVgwLXVTU0lMREVTR3lXWTBvRGtZVDNsYnB5elJ6US1TM2daaWdSZUhaTU9yMXRJZkNBUkNicFNIZjRlT0tERmZkaFB4dlRuNlpiQzNzRHFTYXc3X29QSjNXYjBwOEE?oc=5",
-     "source": "SheFinds (via Google News)"
-    },
-    {
-     "title": "Symra Announces Rise and Rest Daily Synbiotic Routine",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMERQXzlqQS05VnVOUWNzSFktWC14VnZkb2RBNUU1SU84dzlqYU9FZDB2MTdrQzM2eVYtMm9nQ1lFQklhSENsSzNlYlJvRTNQWUktNjZMajJESG1nMFBHbFFTNFBTM3lObzBhVTB5SnNYWl9rMVFuX2ZaMXI1cW9uZk5xRjVhNUM0UWFnWnBhZGlhbnJ6M21ZRzRMeHdHQUV4R2tCa1dFSXVsekZqNzd4OUpn?oc=5",
-     "source": "StreetInsider (via Google News)"
-    },
-    {
-     "title": "Seed helps Ulta gain ground on its wellness strategy with nationwide partnership",
-     "link": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/",
-     "source": "NutraIngredients"
-    }
-   ]
-  },
-  {
    "id": "supplement-reg",
    "label": "Supplement regulation",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 12,
+   "score": 14,
    "direction": "flat",
-   "growth": 1.12,
+   "growth": 1.17,
    "recent": 2,
-   "baseline": 15,
-   "mentions": 17,
+   "baseline": 14,
+   "mentions": 16,
    "sources": 11,
    "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
-    1,
     0,
     0,
     2,
@@ -591,6 +495,7 @@
     2,
     0,
     2,
+    0,
     0
    ],
    "examples": [
@@ -623,7 +528,6 @@
     "news"
    ],
    "spark": [
-    2,
     0,
     0,
     0,
@@ -636,7 +540,8 @@
     0,
     2,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -674,7 +579,6 @@
     "sa"
    ],
    "spark": [
-    0,
     1,
     0,
     1,
@@ -687,6 +591,7 @@
     1,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -707,19 +612,18 @@
    "label": "Gut health",
    "group": "Health area",
    "kind": "topic",
-   "score": 6,
-   "direction": "down",
-   "growth": 0.66,
+   "score": 7,
+   "direction": "flat",
+   "growth": 0.67,
    "recent": 6,
-   "baseline": 86,
-   "mentions": 92,
+   "baseline": 85,
+   "mentions": 91,
    "sources": 46,
    "recentSources": 5,
    "categories": [
     "news"
    ],
    "spark": [
-    4,
     4,
     1,
     1,
@@ -732,7 +636,8 @@
     4,
     3,
     2,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -753,56 +658,6 @@
    ]
   },
   {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 6,
-   "direction": "flat",
-   "growth": 0.68,
-   "recent": 5,
-   "baseline": 70,
-   "mentions": 75,
-   "sources": 58,
-   "recentSources": 5,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    3,
-    2,
-    0,
-    2,
-    2,
-    2,
-    1,
-    0,
-    1,
-    1,
-    3,
-    1,
-    1
-   ],
-   "examples": [
-    {
-     "title": "4 in 5 Americans Aren't Getting Enough Magnesium. Are You One of Them?",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazh4bVNwbzFCY2JZTjJzWlJOSkJITXpjMFB2T1phdVdJU2FwYkd6OTRiWmlGbjBheFVqc2Y0eDZsQlNPSG43WVBTX3JnZFlwelljci16alVnYTEza3BYanV0N2NiR2gzVEJIWjNQR3RQRUNaWnl3QVBOLWZuN2tYNERjZXVBSnFYLUdLRnJoSnRRbC1VWHZ5TmJhRlp4SmtMSXlZTUZob2ROZFNyZVdQazhXVWprdVlDb0tEUVhJQ2c0R1ltSDlMOWU2VzlvOGxvVndacnpMaw?oc=5",
-     "source": "Newswire (via Google News)"
-    },
-    {
-     "title": "How U.S. Supplement and Beverage Brands Evaluate a Magnesium Bisglycinate Supplier for 2027",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVducGZ0Ri14TXdETUNUZ0pxU0l4akdxc1kzYWFYOUVnOXBLdVk1VGNMZk5PMVFRbkt6WUMxcUE0djRYSk1pbFVsX2EtRmFWVThBR1psak5RRFc2MEF0cEhEQ3hlUTZqMTRzUF9NS25uWDJDN3VaSFBpRlFKOFpXT3dNdjdPMHZPbl9xellZZHgwaExxck1ndy12RkdmbVVTM3BvY0t6dk9vMHlsQ3cwcmNfMkRaYmJaWjFjNDF2YXZwQTJZU3ZXbldIOS1KeU0?oc=5",
-     "source": "The Hype Magazine (via Google News)"
-    },
-    {
-     "title": "Can Magnesium Help Libido, and How Much Should You Take?",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcG9fVU9Ndm11MDY4cWswS3NDUGNRNnlhdEQyb21obHM3SXV1ZDB5RTB2aFh5aGRGNGF4akw3UVU3TWdtV1hnOFZvSkU0U0loWWsyRGRJZGZqcG9tRVltZUxfb1VkMVl1Um5WaVRhLWluTGtEQlpldEZpZmM3Z29GcjVaOU9POGc4QklfZlA4NURNVFJET09yclUzR3NrSUEzS2czQ3U0V3laR3NyYW55MzU1bWRXUUdudWZOZFE0bmJhTUV3S2QyeHg2SVdrbkJJNkIxWA?oc=5",
-     "source": "Greater Milwaukee Today (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "powders",
    "label": "Powders & drink mixes",
    "group": "Format",
@@ -819,7 +674,6 @@
     "news"
    ],
    "spark": [
-    2,
     3,
     1,
     0,
@@ -832,7 +686,8 @@
     1,
     1,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -869,7 +724,6 @@
     "news"
    ],
    "spark": [
-    3,
     2,
     0,
     1,
@@ -881,6 +735,7 @@
     0,
     1,
     3,
+    0,
     0,
     0
    ],
@@ -919,7 +774,6 @@
     "news"
    ],
    "spark": [
-    0,
     1,
     0,
     1,
@@ -932,7 +786,8 @@
     1,
     0,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -954,17 +809,16 @@
    "kind": "topic",
    "score": 4,
    "direction": "down",
-   "growth": 0.66,
+   "growth": 0.67,
    "recent": 5,
-   "baseline": 73,
-   "mentions": 78,
-   "sources": 61,
+   "baseline": 72,
+   "mentions": 77,
+   "sources": 62,
    "recentSources": 5,
    "categories": [
     "news"
    ],
    "spark": [
-    4,
     2,
     0,
     4,
@@ -974,10 +828,11 @@
     1,
     0,
     2,
-    1,
+    2,
     1,
     3,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -994,6 +849,157 @@
      "title": "Big health trends in food: How will they fare in 2027?",
      "link": "https://www.foodnavigator.com/Article/2026/12/23/health-trends-in-food-in-2027/",
      "source": "FoodNavigator"
+    }
+   ]
+  },
+  {
+   "id": "probiotics",
+   "label": "Probiotics",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.49,
+   "recent": 5,
+   "baseline": 101,
+   "mentions": 106,
+   "sources": 58,
+   "recentSources": 5,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    2,
+    0,
+    2,
+    6,
+    2,
+    3,
+    4,
+    2,
+    1,
+    7,
+    4,
+    2,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "3 Florastor® Probiotics For The Whole Family Heading Into The Winter Season",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQVdUVVgwLXVTU0lMREVTR3lXWTBvRGtZVDNsYnB5elJ6US1TM2daaWdSZUhaTU9yMXRJZkNBUkNicFNIZjRlT0tERmZkaFB4dlRuNlpiQzNzRHFTYXc3X29QSjNXYjBwOEE?oc=5",
+     "source": "SheFinds (via Google News)"
+    },
+    {
+     "title": "Symra Announces Rise and Rest Daily Synbiotic Routine",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMERQXzlqQS05VnVOUWNzSFktWC14VnZkb2RBNUU1SU84dzlqYU9FZDB2MTdrQzM2eVYtMm9nQ1lFQklhSENsSzNlYlJvRTNQWUktNjZMajJESG1nMFBHbFFTNFBTM3lObzBhVTB5SnNYWl9rMVFuX2ZaMXI1cW9uZk5xRjVhNUM0UWFnWnBhZGlhbnJ6M21ZRzRMeHdHQUV4R2tCa1dFSXVsekZqNzd4OUpn?oc=5",
+     "source": "StreetInsider (via Google News)"
+    },
+    {
+     "title": "Seed helps Ulta gain ground on its wellness strategy with nationwide partnership",
+     "link": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/",
+     "source": "NutraIngredients"
+    }
+   ]
+  },
+  {
+   "id": "magnesium",
+   "label": "Magnesium",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.58,
+   "recent": 4,
+   "baseline": 69,
+   "mentions": 73,
+   "sources": 57,
+   "recentSources": 4,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    3,
+    2,
+    0,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    3,
+    1,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "4 in 5 Americans Aren't Getting Enough Magnesium. Are You One of Them?",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazh4bVNwbzFCY2JZTjJzWlJOSkJITXpjMFB2T1phdVdJU2FwYkd6OTRiWmlGbjBheFVqc2Y0eDZsQlNPSG43WVBTX3JnZFlwelljci16alVnYTEza3BYanV0N2NiR2gzVEJIWjNQR3RQRUNaWnl3QVBOLWZuN2tYNERjZXVBSnFYLUdLRnJoSnRRbC1VWHZ5TmJhRlp4SmtMSXlZTUZob2ROZFNyZVdQazhXVWprdVlDb0tEUVhJQ2c0R1ltSDlMOWU2VzlvOGxvVndacnpMaw?oc=5",
+     "source": "Newswire (via Google News)"
+    },
+    {
+     "title": "How U.S. Supplement and Beverage Brands Evaluate a Magnesium Bisglycinate Supplier for 2027",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVducGZ0Ri14TXdETUNUZ0pxU0l4akdxc1kzYWFYOUVnOXBLdVk1VGNMZk5PMVFRbkt6WUMxcUE0djRYSk1pbFVsX2EtRmFWVThBR1psak5RRFc2MEF0cEhEQ3hlUTZqMTRzUF9NS25uWDJDN3VaSFBpRlFKOFpXT3dNdjdPMHZPbl9xellZZHgwaExxck1ndy12RkdmbVVTM3BvY0t6dk9vMHlsQ3cwcmNfMkRaYmJaWjFjNDF2YXZwQTJZU3ZXbldIOS1KeU0?oc=5",
+     "source": "The Hype Magazine (via Google News)"
+    },
+    {
+     "title": "Can Magnesium Help Libido, and How Much Should You Take?",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcG9fVU9Ndm11MDY4cWswS3NDUGNRNnlhdEQyb21obHM3SXV1ZDB5RTB2aFh5aGRGNGF4akw3UVU3TWdtV1hnOFZvSkU0U0loWWsyRGRJZGZqcG9tRVltZUxfb1VkMVl1Um5WaVRhLWluTGtEQlpldEZpZmM3Z29GcjVaOU9POGc4QklfZlA4NURNVFJET09yclUzR3NrSUEzS2czQ3U0V3laR3NyYW55MzU1bWRXUUdudWZOZFE0bmJhTUV3S2QyeHg2SVdrbkJJNkIxWA?oc=5",
+     "source": "Greater Milwaukee Today (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Weight management",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.49,
+   "recent": 3,
+   "baseline": 64,
+   "mentions": 67,
+   "sources": 17,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    0,
+    0,
+    4,
+    8,
+    3,
+    4,
+    5,
+    2,
+    1,
+    3,
+    1,
+    2,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "AI-assisted nutrition recommendations show potential for weight management",
+     "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
+     "source": "NutraIngredients"
+    },
+    {
+     "title": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
+     "source": "Fierce Pharma (via Google News)"
+    },
+    {
+     "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+     "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/",
+     "source": "STAT"
     }
    ]
   },
@@ -1016,7 +1022,6 @@
    "spark": [
     0,
     0,
-    0,
     4,
     2,
     1,
@@ -1027,6 +1032,7 @@
     2,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -1066,7 +1072,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -1077,7 +1082,8 @@
     3,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -1089,52 +1095,6 @@
      "title": "Research Shows Creatine May Help Build Muscle and Boost Cognitive Function—If You Take It the Right Way",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2dtNWMxbGN6aHlrc2hKalZsdWNNQnVzaVFTekRRS2t0MGdnOEViMEhCdVQ4SlAtTk9XUk5tcDFsVkVQdE16TzFPNkd1ZkhmSDk2NUw4cmI0ZjgzWnk1dDRBVlpmT2ljdm13YXIwY1lfTzB6WTNFT1Y5ZjNNRzkzNWVUcTA?oc=5",
      "source": "Women's Health (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "weight",
-   "label": "Weight management",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.37,
-   "recent": 2,
-   "baseline": 64,
-   "mentions": 66,
-   "sources": 17,
-   "recentSources": 2,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    5,
-    0,
-    0,
-    4,
-    8,
-    3,
-    4,
-    5,
-    2,
-    1,
-    3,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "AI-assisted nutrition recommendations show potential for weight management",
-     "link": "https://www.nutraingredients.com/Article/2026/12/23/ai-driven-diet-recommendations-show-promise-for-weight-loss/",
-     "source": "NutraIngredients"
-    },
-    {
-     "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
-     "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/",
-     "source": "STAT"
     }
    ]
   },
@@ -1158,7 +1118,6 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
@@ -1167,6 +1126,7 @@
     1,
     2,
     2,
+    0,
     0,
     0
    ],
@@ -1211,11 +1171,11 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -1841,6 +1801,18 @@
    "topics": []
   },
   {
+   "id": "5914cf6d",
+   "title": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
+   "date": "2026-12-23T12:25:41+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": [
+    "weight"
+   ]
+  },
+  {
    "id": "72864e70",
    "title": "Priority review countdown begins for Moderna and MSD’s personalised cancer vaccine",
    "link": "https://www.pharmaceutical-technology.com/news/priority-review-countdown-begins-for-moderna-and-msds-personalised-cancer-vaccine/",
@@ -1910,6 +1882,16 @@
     "creatine",
     "sports"
    ]
+  },
+  {
+   "id": "e0de9675",
+   "title": "Are Vegan Capsules Gaining Ground in the MEA Region?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdm5xQWF6c05PbHdseWN4aEtyT0RkSGJ2YjVJOWlWMzZxRUJQZ1MxTUw1SEVJZm9lXzkxZVhGX2ozOUpuWnFZZC1jWVZDXy1lNzktV0trcUJhS3FRU2Z6VDljOV9WajZVTjQ5R3JLQk5jWE03NWpHVk9ZcDVVYzZvTENnUEdKSWJWTTVxakR4ekxLUVVpZ284SDAzZE5vd0JUSjdDQlRkaUpnRlU?oc=5",
+   "date": "2026-12-23T10:06:29+00:00",
+   "source": "NUFFOODS Spectrum ASIA (via Google News)",
+   "category": "sa",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "dd2ea5e9",
@@ -2716,6 +2698,16 @@
    "source": "STAT",
    "category": "pharma",
    "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+   "topics": []
+  },
+  {
+   "id": "69338eb9",
+   "title": "Medtech 2026: An annus horribilis for cyberattacks, but M&A pace a bright spot",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTVCSFQ2M3RtRVJhN0hXbnlXR05GcFZzTExHZWpVcEVfTDVzWkZCbWM5N2tQQTF6aXJjb0FvYVgwMzFyRmJZMHpxcmdLSnhsc1lYZDBtZHVLMUhrZm9vZkJfbGFjZzhrTjdzc1dJQW51c2NZRU01UTFvZGdhZzVBTGFvdmItVVJ2S2VqVkprcmg3a1JodGxNLUFYWDNGaHZWSEE?oc=5",
+   "date": "2026-12-22T11:00:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
    "topics": []
   },
   {
@@ -3850,6 +3842,18 @@
    "topics": []
   },
   {
+   "id": "4abbf92f",
+   "title": "Beyond Ramyeon and Into Collagen: Nongshim Takes on China’s 6 Trillion-Won Market",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IX0VyQ3lwRWRsckN1MEhzemo0dzNldjN0ODdaNHdiVGZfdjBhdUNab2hIOU9vLUtVaWEtMGVGQWlxQVFoNEpsVi1UTVpyX3ZKZWNrcV9QdUpxeDRkNXc?oc=5",
+   "date": "2026-12-21T08:35:36+00:00",
+   "source": "뉴스톱 (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
+  {
    "id": "835b282b",
    "title": "聚焦中国：茅台下一步动作、原料供应风险、GLP-1与肠道健康",
    "link": "https://www.foodnavigator.com/Article/2026/12/21/6NYGYFNDZZFDPMWPZW6CS5WLSU/",
@@ -4549,52 +4553,6 @@
    "topics": [
     "collagen"
    ]
-  },
-  {
-   "id": "c0c43fc2",
-   "title": "ProFuel debuts Creatine Ultra Fine 500 Mesh in a 1kg pouch",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yM2pfUXl5VjQweFM3cExhZ3JxaFVUeWlnRVVmX0toVWM0eFpsdFdhSWZsNmFQVzVEckUtSjVnS0hOa0p2ZWZ1bnRqWE9FUjZFcWNzbmt5Wm05SEFOQ1JOSWVlcFYtQ18yQ0hLcldWX0xXVDdyNnNTUQ?oc=5",
-   "date": "2026-12-18T19:01:00+00:00",
-   "source": "Stack3d (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "eac670ea",
-   "title": "Helaina: Ambition, Transparency and Scientific Integrity in Building a Groundbreaking Ingredient",
-   "link": "https://www.nutritionaloutlook.com/view/helaina-ambition-transparency-and-scientific-integrity-in-building-a-groundbreaking-ingredient",
-   "date": "2026-12-18T17:41:00+00:00",
-   "source": "Nutritional Outlook",
-   "category": "news",
-   "summary": "From early-life nutrition to gut health and beyond, Helaina’s human-identical lactoferrin, effera, has enormous potential across multiple need states and applications.",
-   "topics": [
-    "gut-health"
-   ]
-  },
-  {
-   "id": "a6912de2",
-   "title": "Brits set to go wild for cheeky 'probiotics with attitude' BIOTCH launch",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3VrS1QxYWduT21tNTB1SkhSNU9lbHhLeVRLNlZHMDJpdjhEa1RLWU4zMVlMejVDRGxZY1hKYXFGYjdmSGV3VTNGa3lvTzNCdjBHYzduWDlXYndMMWUxUG5rdndEanVHLUhRYldNNUFFUVZJTE5ieC1DaUNGaUNfWWNTZ1A?oc=5",
-   "date": "2026-12-18T17:38:00+00:00",
-   "source": "Daily Star (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
-  },
-  {
-   "id": "37e2e430",
-   "title": "Momentous Supplements Review: We Tested It",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQzBLV0dzYXJYNWpCR3pnTDVDTGh6OEUyOWdUTE5yOXBvT2c2YnFEckVkSDZ6MFdNVDFMUWZJTGlOTHRYMjdfUE5XVndDcmVLMXcxTXRTa2FUeFE5aVcwV1A4bHhpbGR5RkZEWUZWSWtxNms?oc=5",
-   "date": "2026-12-18T17:31:07+00:00",
-   "source": "Healthline (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
   }
  ],
  "itemCount": 2170,
@@ -4644,7 +4602,7 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 29,
+   "items": 30,
    "new": 0
   },
   {
@@ -4652,8 +4610,8 @@
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 71,
-   "new": 1
+   "items": 69,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
@@ -4661,22 +4619,22 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 4
+   "new": 1
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 79,
-   "new": 3
+   "items": 78,
+   "new": 1
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 49,
+   "items": 48,
    "new": 0
   },
   {
@@ -4684,15 +4642,15 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 69,
-   "new": 0
+   "items": 70,
+   "new": 1
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 71,
+   "items": 72,
    "new": 1
   },
   {
@@ -4717,7 +4675,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4733,7 +4691,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 3
+   "new": 2
   },
   {
    "name": "FDA press releases",
@@ -4756,15 +4714,15 @@
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 29,
-   "new": 2
+   "items": 28,
+   "new": 0
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 66,
+   "items": 68,
    "new": 1
   },
   {
