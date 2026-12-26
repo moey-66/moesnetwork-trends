@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:56:33.084066Z",
+ "generatedAt": "2026-12-26T02:18:50.494362Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -87,7 +87,6 @@
     0,
     0,
     0,
-    0,
     2,
     0,
     1,
@@ -97,7 +96,8 @@
     0,
     2,
     3,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -135,7 +135,6 @@
    ],
    "spark": [
     0,
-    0,
     2,
     0,
     0,
@@ -147,7 +146,8 @@
     0,
     0,
     3,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -172,19 +172,18 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 71,
+   "score": 72,
    "direction": "up",
-   "growth": 2.02,
+   "growth": 2.06,
    "recent": 10,
-   "baseline": 40,
-   "mentions": 50,
+   "baseline": 39,
+   "mentions": 49,
    "sources": 17,
    "recentSources": 9,
    "categories": [
     "regulatory"
    ],
    "spark": [
-    0,
     0,
     1,
     2,
@@ -197,7 +196,8 @@
     3,
     0,
     5,
-    5
+    5,
+    0
    ],
    "examples": [
     {
@@ -218,23 +218,72 @@
    ]
   },
   {
-   "id": "claims",
-   "label": "Health claims & labelling",
-   "group": "Regulatory",
+   "id": "collagen",
+   "label": "Collagen",
+   "group": "Ingredient",
    "kind": "topic",
-   "score": 31,
-   "direction": "up",
-   "growth": 1.57,
-   "recent": 3,
-   "baseline": 14,
-   "mentions": 17,
-   "sources": 10,
-   "recentSources": 3,
+   "score": 36,
+   "direction": "flat",
+   "growth": 0.99,
+   "recent": 8,
+   "baseline": 73,
+   "mentions": 81,
+   "sources": 64,
+   "recentSources": 8,
    "categories": [
     "news"
    ],
    "spark": [
     0,
+    4,
+    2,
+    5,
+    3,
+    1,
+    0,
+    2,
+    3,
+    2,
+    4,
+    1,
+    3,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Low Carb Collagen Powder Market Forecast Points Higher by 2035 on Broader Wellness Demand - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm40WF80amNZUnotWmxrbUdaSHg1Z2cweWVqQUhkT0pBa2pQSi1ZNE5CYnVRVXlmX1FyYXM2YXZ2bDVOb3lMSElyNzdfellPYTA1eG1meDFoUkZncHA0UF9XVkoxOWpibm9kMThkMnNtUDNTQllRME5YWldjZEdfeU54R1pud2EwSlpKcUxfLWxqZkYzSXIzUUR3N1hacUIyLUhnRFM4REw5TkM1NDR0R1VBc0lqTk9jVHc?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "TV doctor in collagen test result 'truth' warning as millions take supplement",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW55RGJEVG1DU1JjbXRYY05NZVd4d2ZXbGZUVlhBcHNnUmU0Ml9RNmlOc09hTG5mNDRzbm9sUEZGSFV0eDlFdjE2aUI0cXFVY1diWlBhbzZYcDRSWVkxekxNaHhiR19lUndETHB5c1VSQ1R5QzNybkRuc3dLZHViNnd0cEFCa3VR0gGOAUFVX3lxTE5WZEhWRmpDV2xvb1JjM3A0TTZFdDBLeTgySk9lNmtrWVdBdl9qaml2ZW1rUFR1bnNvUkRSVGtnNnNheHBMbTdDUE1OeUluUk5XcnpDdGNXUGxPSnhxZkdDSUNqb2lSNVBjSm5WRVFPN1B6Sk92SFJ6YTA5RWhzeVZwcUJCaTB1NEdyMVhYTEE?oc=5",
+     "source": "Daily Record (via Google News)"
+    },
+    {
+     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
+     "source": "News9live (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "claims",
+   "label": "Health claims & labelling",
+   "group": "Regulatory",
+   "kind": "topic",
+   "score": 33,
+   "direction": "up",
+   "growth": 1.64,
+   "recent": 3,
+   "baseline": 13,
+   "mentions": 16,
+   "sources": 9,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "spark": [
     0,
     0,
     2,
@@ -246,6 +295,7 @@
     1,
     2,
     3,
+    0,
     0,
     0
    ],
@@ -284,7 +334,6 @@
     "news"
    ],
    "spark": [
-    1,
     0,
     1,
     0,
@@ -297,7 +346,8 @@
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -313,74 +363,23 @@
    ]
   },
   {
-   "id": "collagen",
-   "label": "Collagen",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 15,
-   "direction": "flat",
-   "growth": 0.76,
-   "recent": 6,
-   "baseline": 74,
-   "mentions": 80,
-   "sources": 65,
-   "recentSources": 6,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    2,
-    0,
-    4,
-    2,
-    5,
-    3,
-    1,
-    0,
-    2,
-    3,
-    2,
-    3,
-    1,
-    2
-   ],
-   "examples": [
-    {
-     "title": "TV doctor in collagen test result 'truth' warning as millions take supplement",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW55RGJEVG1DU1JjbXRYY05NZVd4d2ZXbGZUVlhBcHNnUmU0Ml9RNmlOc09hTG5mNDRzbm9sUEZGSFV0eDlFdjE2aUI0cXFVY1diWlBhbzZYcDRSWVkxekxNaHhiR19lUndETHB5c1VSQ1R5QzNybkRuc3dLZHViNnd0cEFCa3VR0gGOAUFVX3lxTE5WZEhWRmpDV2xvb1JjM3A0TTZFdDBLeTgySk9lNmtrWVdBdl9qaml2ZW1rUFR1bnNvUkRSVGtnNnNheHBMbTdDUE1OeUluUk5XcnpDdGNXUGxPSnhxZkdDSUNqb2lSNVBjSm5WRVFPN1B6Sk92SFJ6YTA5RWhzeVZwcUJCaTB1NEdyMVhYTEE?oc=5",
-     "source": "Daily Record (via Google News)"
-    },
-    {
-     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
-     "source": "News9live (via Google News)"
-    },
-    {
-     "title": "Holista CollTech (ASX:HCT): Where Do Supplements and Ovine Collagen Stand?",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NEc2NCb3NOb0hhLTlZdG5kb0dIOFhrY1pPZWI1aE9JQVZJVDUyR3dERy1JUzFYZDNZOU9RYjNiVG5XMHA2MHRvOUdrMHJJT3NJWTZweVJHdm9EQ2I4ZVZBU2NzTnVDcnMtTFQ4ODdVNHZ1ekdBYVcxeHFzTFhOTDhkYlFQU2VoS2luSXpqVGgyc3AyQVRjdktTdkNMa3Y4djkwY1RyMXNpZw?oc=5",
-     "source": "Kalkine (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "supplement-reg",
    "label": "Supplement regulation",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 14,
+   "score": 16,
    "direction": "flat",
-   "growth": 1.17,
+   "growth": 1.23,
    "recent": 2,
-   "baseline": 14,
-   "mentions": 16,
-   "sources": 11,
+   "baseline": 13,
+   "mentions": 15,
+   "sources": 10,
    "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
     0,
-    0,
     2,
     0,
     1,
@@ -391,6 +390,7 @@
     2,
     0,
     2,
+    0,
     0,
     0
    ],
@@ -404,56 +404,6 @@
      "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU5NZXFqR2F6WUxQSGhtZ09OdkRtV2hjSXdPVm93R3pFZFBDZndCN0VEM2Y5bjZnajNmc0hKQkNlX0Y2aklyLWtYbjRJR0ZSZ0ZJRWcwWk9EaVlIRjJaZ0ZFT1VLV0JJXzdfeURDVko4aFRFazJ5cTU0OWZMLVNSRnlNWnB2SmFWSXo4M0RhcFZJS3dzLWdXakZtVXdqcG5Nd2c?oc=5",
      "source": "Nutraceutical Business Review (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 10,
-   "direction": "down",
-   "growth": 0.57,
-   "recent": 8,
-   "baseline": 132,
-   "mentions": 140,
-   "sources": 88,
-   "recentSources": 7,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    6,
-    4,
-    8,
-    4,
-    6,
-    6,
-    3,
-    6,
-    5,
-    7,
-    5,
-    2,
-    3,
-    1
-   ],
-   "examples": [
-    {
-     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
-     "source": "News9live (via Google News)"
-    },
-    {
-     "title": "Real Pharm Power Whey for Men pairs whey and creatine",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WSlZMbVFGQ1dHa2xEWEJ5b0hianVrSjBPekZYVnpacTVTX0Y1S2MwNXZmM1A5YldONzE4VjJWc0dUMl9KdHBMZWEwNjEzM2MycmVESHJDM1p4MkkwZFRoSk1JV2lZLU1mdFEtU0Jlcw?oc=5",
-     "source": "Stack3d (via Google News)"
-    },
-    {
-     "title": "How creatine supplements could support strength, health, cognitive function",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEgyOG5OR09udGRGVmFFeXBfSHhQWWRYS1pxVTRvR1ViM0IySVFVY09nZmhCR3RkMU5hdWFHQnRoT1R4ZmtmS3RUUmVlVVp6OWg4WktXVHJaQlY2czhJYzNVbTNxN0pYMEt2VklJTEZYVy1SdVM5WllMX29qTjRKUEhXbFN4bGhhQTJ4UUFjQmdFdU41T0VQU01SSWprOFZkSXU2ODlSUVZqb3VpUEllbg?oc=5",
-     "source": "Los Angeles Daily News (via Google News)"
     }
    ]
   },
@@ -474,7 +424,6 @@
     "news"
    ],
    "spark": [
-    1,
     0,
     1,
     2,
@@ -487,6 +436,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -520,7 +470,6 @@
     "sa"
    ],
    "spark": [
-    1,
     0,
     1,
     0,
@@ -533,7 +482,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -549,53 +499,153 @@
    ]
   },
   {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
+   "id": "powders",
+   "label": "Powders & drink mixes",
+   "group": "Format",
    "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.43,
-   "recent": 4,
-   "baseline": 95,
-   "mentions": 99,
-   "sources": 50,
-   "recentSources": 4,
+   "score": 4,
+   "direction": "flat",
+   "growth": 0.84,
+   "recent": 3,
+   "baseline": 34,
+   "mentions": 37,
+   "sources": 27,
+   "recentSources": 3,
    "categories": [
-    "news",
-    "pharma"
+    "news"
    ],
    "spark": [
+    1,
+    0,
+    2,
+    2,
+    1,
+    2,
+    0,
     0,
     1,
-    3,
-    4,
-    3,
-    4,
-    5,
-    0,
     1,
-    5,
-    6,
-    3,
+    1,
+    1,
     1,
     0
    ],
    "examples": [
+    {
+     "title": "Low Carb Collagen Powder Market Forecast Points Higher by 2035 on Broader Wellness Demand - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm40WF80amNZUnotWmxrbUdaSHg1Z2cweWVqQUhkT0pBa2pQSi1ZNE5CYnVRVXlmX1FyYXM2YXZ2bDVOb3lMSElyNzdfellPYTA1eG1meDFoUkZncHA0UF9XVkoxOWpibm9kMThkMnNtUDNTQllRME5YWldjZEdfeU54R1pud2EwSlpKcUxfLWxqZkYzSXIzUUR3N1hacUIyLUhnRFM4REw5TkM1NDR0R1VBc0lqTk9jVHc?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
     {
      "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
      "source": "Nutraceutical Business Review (via Google News)"
     },
     {
-     "title": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUV9WbGp2cXhNYWhrY1BaX3N3bmNaTFVGZFFab1NYTU1oLUpjV05WbjhMZW1mX0g4WjFNcGM0Y1U2RlJqYTFVeWZFUjZWaG1pRmg5VFRNUFZHSVlERE5hSmM1bU53cnhwbER5dHZlbG1zdTRMbjJqQU95OW90Xy1GZkNRT19DTkZjNkR4Q1ExOVdxWEc5UGhFT0pncmwwQ09KdGRoakNB?oc=5",
-     "source": "Fierce Pharma (via Google News)"
+     "title": "Quince Protein Powder Review (2026): Tasted and Reviewed",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hWjZRYmtjRWJrLVlKNTI3UXJPb19sTUIyS09jNjFTempmWjNTZ3hXb2tDcEFyanpqOHVZYXd6SkRheXA0TkgxamRwX2VjZWtyQ09LX244ZHF3M1kyNTBmc0lub1ZRNjV4?oc=5",
+     "source": "Fortune (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 2,
+   "direction": "down",
+   "growth": 0.5,
+   "recent": 7,
+   "baseline": 134,
+   "mentions": 141,
+   "sources": 88,
+   "recentSources": 7,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    4,
+    8,
+    4,
+    6,
+    6,
+    3,
+    6,
+    5,
+    7,
+    5,
+    2,
+    3,
+    2,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Chocolate Creatine Market Demand Expands Toward 2035 as Everyday Wellness Broadens Beyond Workout Use",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlSUklJQnMzak1Jc282d2FNaEk5bmExSnpuaWFJRzNvNFVvakRLRkw4eWp5ek1WQXJnN3BrTl9xcEh1X2lwY3ZsaXhWNjZ6clhHem1VdTlZRWNfMXBkVGFVYTJkY0g4OVM5aVUxczFCaFd5THFjbUQ3Y01rVk9vUF9mbnFCUFN2eVFqb2toNXA4S3YwNEMta2x1SXVSd1pOU2xZbGdvTHVrMHp0c2Jva19PTHMwdEo3OGdaRnhYX1pJdVFEcjk4N01vdw?oc=5",
+     "source": "IndexBox (via Google News)"
     },
     {
-     "title": "Laboratoire PYC launches GLP-1 nutrition product with protein and micronutrients",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHc1Rzc2ODdITmZ3NHJfZDZ4Y0JPLUN6UjJCcDBFN3MxTzFHNmhIM1VLMmlVZERWbF9Zc0hWTEtTVm5PY0FUWE9tS0s3T05weGl2V05XTEczSU5rMXV0MlFqQkgyeU0yNVNmeVN2aFp6YTA5VlE1dU42Rlc4ZkhlekcybXRUMnBqeDdSYVBnTTlPWk1rd2FSOU9iR05IYm8wM2ZxQmtiTXQ0MmJuZmc?oc=5",
-     "source": "FoodBev Media (via Google News)"
+     "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
+     "source": "News9live (via Google News)"
+    },
+    {
+     "title": "Real Pharm Power Whey for Men pairs whey and creatine",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WSlZMbVFGQ1dHa2xEWEJ5b0hianVrSjBPekZYVnpacTVTX0Y1S2MwNXZmM1A5YldONzE4VjJWc0dUMl9KdHBMZWEwNjEzM2MycmVESHJDM1p4MkkwZFRoSk1JV2lZLU1mdFEtU0Jlcw?oc=5",
+     "source": "Stack3d (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports nutrition",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.55,
+   "recent": 3,
+   "baseline": 56,
+   "mentions": 59,
+   "sources": 38,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "pharma"
+   ],
+   "spark": [
+    4,
+    3,
+    2,
+    2,
+    3,
+    3,
+    0,
+    1,
+    0,
+    4,
+    2,
+    0,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Chocolate Creatine Market Demand Expands Toward 2035 as Everyday Wellness Broadens Beyond Workout Use",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlSUklJQnMzak1Jc282d2FNaEk5bmExSnpuaWFJRzNvNFVvakRLRkw4eWp5ek1WQXJnN3BrTl9xcEh1X2lwY3ZsaXhWNjZ6clhHem1VdTlZRWNfMXBkVGFVYTJkY0g4OVM5aVUxczFCaFd5THFjbUQ3Y01rVk9vUF9mbnFCUFN2eVFqb2toNXA4S3YwNEMta2x1SXVSd1pOU2xZbGdvTHVrMHp0c2Jva19PTHMwdEo3OGdaRnhYX1pJdVFEcjk4N01vdw?oc=5",
+     "source": "IndexBox (via Google News)"
+    },
+    {
+     "title": "Where does Duchenne drug research go from here?",
+     "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+     "source": "BioPharma Dive"
+    },
+    {
+     "title": "Jordan Survey Links Creatine Use With Exercise and Lower Uncertainty",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTF6aFJjUG9PVmZqQW1PUHRrUnlxcnNRWkxjbVhWcXdVTDYyNmpiemItc1dmWUJ1SDVlQTV2cnd0YzQyaVdmMmVHX3hXSW9tSEc5eG5vRnFaQmx1aXlOaDgyRVZMUDFaek9oUmRhcFpQOVh1ZlVBejJQRkZaSzRKUGJoTzZlSHJwNWllODR4YnFnUEQ4cmVBRQ?oc=5",
+     "source": "Bioengineer.org (via Google News)"
     }
    ]
   },
@@ -617,7 +667,6 @@
    ],
    "spark": [
     0,
-    0,
     4,
     2,
     1,
@@ -629,7 +678,8 @@
     2,
     1,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -650,52 +700,53 @@
    ]
   },
   {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.46,
+   "growth": 0.34,
    "recent": 3,
-   "baseline": 69,
-   "mentions": 72,
-   "sources": 57,
+   "baseline": 96,
+   "mentions": 99,
+   "sources": 50,
    "recentSources": 3,
    "categories": [
-    "news"
+    "news",
+    "pharma"
    ],
    "spark": [
-    3,
-    2,
-    0,
-    2,
-    2,
-    2,
-    1,
-    0,
-    1,
     1,
     3,
+    4,
+    3,
+    4,
+    5,
+    0,
     1,
+    5,
+    6,
+    3,
     1,
+    0,
     0
    ],
    "examples": [
     {
-     "title": "4 in 5 Americans Aren't Getting Enough Magnesium. Are You One of Them?",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazh4bVNwbzFCY2JZTjJzWlJOSkJITXpjMFB2T1phdVdJU2FwYkd6OTRiWmlGbjBheFVqc2Y0eDZsQlNPSG43WVBTX3JnZFlwelljci16alVnYTEza3BYanV0N2NiR2gzVEJIWjNQR3RQRUNaWnl3QVBOLWZuN2tYNERjZXVBSnFYLUdLRnJoSnRRbC1VWHZ5TmJhRlp4SmtMSXlZTUZob2ROZFNyZVdQazhXVWprdVlDb0tEUVhJQ2c0R1ltSDlMOWU2VzlvOGxvVndacnpMaw?oc=5",
-     "source": "Newswire (via Google News)"
+     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)"
     },
     {
-     "title": "How U.S. Supplement and Beverage Brands Evaluate a Magnesium Bisglycinate Supplier for 2027",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVducGZ0Ri14TXdETUNUZ0pxU0l4akdxc1kzYWFYOUVnOXBLdVk1VGNMZk5PMVFRbkt6WUMxcUE0djRYSk1pbFVsX2EtRmFWVThBR1psak5RRFc2MEF0cEhEQ3hlUTZqMTRzUF9NS25uWDJDN3VaSFBpRlFKOFpXT3dNdjdPMHZPbl9xellZZHgwaExxck1ndy12RkdmbVVTM3BvY0t6dk9vMHlsQ3cwcmNfMkRaYmJaWjFjNDF2YXZwQTJZU3ZXbldIOS1KeU0?oc=5",
-     "source": "The Hype Magazine (via Google News)"
+     "title": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUV9WbGp2cXhNYWhrY1BaX3N3bmNaTFVGZFFab1NYTU1oLUpjV05WbjhMZW1mX0g4WjFNcGM0Y1U2RlJqYTFVeWZFUjZWaG1pRmg5VFRNUFZHSVlERE5hSmM1bU53cnhwbER5dHZlbG1zdTRMbjJqQU95OW90Xy1GZkNRT19DTkZjNkR4Q1ExOVdxWEc5UGhFT0pncmwwQ09KdGRoakNB?oc=5",
+     "source": "Fierce Pharma (via Google News)"
     },
     {
-     "title": "Can Magnesium Help Libido, and How Much Should You Take?",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcG9fVU9Ndm11MDY4cWswS3NDUGNRNnlhdEQyb21obHM3SXV1ZDB5RTB2aFh5aGRGNGF4akw3UVU3TWdtV1hnOFZvSkU0U0loWWsyRGRJZGZqcG9tRVltZUxfb1VkMVl1Um5WaVRhLWluTGtEQlpldEZpZmM3Z29GcjVaOU9POGc4QklfZlA4NURNVFJET09yclUzR3NrSUEzS2czQ3U0V3laR3NyYW55MzU1bWRXUUdudWZOZFE0bmJhTUV3S2QyeHg2SVdrbkJJNkIxWA?oc=5",
-     "source": "Greater Milwaukee Today (via Google News)"
+     "title": "Laboratoire PYC launches GLP-1 nutrition product with protein and micronutrients",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHc1Rzc2ODdITmZ3NHJfZDZ4Y0JPLUN6UjJCcDBFN3MxTzFHNmhIM1VLMmlVZERWbF9Zc0hWTEtTVm5PY0FUWE9tS0s3T05weGl2V05XTEczSU5rMXV0MlFqQkgyeU0yNVNmeVN2aFp6YTA5VlE1dU42Rlc4ZkhlekcybXRUMnBqeDdSYVBnTTlPWk1rd2FSOU9iR05IYm8wM2ZxQmtiTXQ0MmJuZmc?oc=5",
+     "source": "FoodBev Media (via Google News)"
     }
    ]
   },
@@ -716,7 +767,6 @@
     "news"
    ],
    "spark": [
-    4,
     1,
     1,
     3,
@@ -729,6 +779,7 @@
     3,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -750,113 +801,17 @@
    ]
   },
   {
-   "id": "sports",
-   "label": "Sports nutrition",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.56,
-   "recent": 3,
-   "baseline": 55,
-   "mentions": 58,
-   "sources": 38,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "pharma"
-   ],
-   "spark": [
-    0,
-    4,
-    3,
-    2,
-    2,
-    3,
-    3,
-    0,
-    1,
-    0,
-    4,
-    2,
-    0,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Where does Duchenne drug research go from here?",
-     "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
-     "source": "BioPharma Dive"
-    },
-    {
-     "title": "Jordan Survey Links Creatine Use With Exercise and Lower Uncertainty",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTF6aFJjUG9PVmZqQW1PUHRrUnlxcnNRWkxjbVhWcXdVTDYyNmpiemItc1dmWUJ1SDVlQTV2cnd0YzQyaVdmMmVHX3hXSW9tSEc5eG5vRnFaQmx1aXlOaDgyRVZMUDFaek9oUmRhcFpQOVh1ZlVBejJQRkZaSzRKUGJoTzZlSHJwNWllODR4YnFnUEQ4cmVBRQ?oc=5",
-     "source": "Bioengineer.org (via Google News)"
-    },
-    {
-     "title": "Lilly leans into fitness clichés in Pacers athlete-partnered campaign",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1ozTmpLNTFuQ05hOGt0cGZmZFduRDIwc2ZPTTNmMVh1VlZmTU02VXhZN29aZGVVQ3pwcHBadENFcG1kQ1R6a1VqNmlkNEJEQ3F2dEtYeU91SkVDczBSLVlsYlp1amJ1NHFEZW1IUkhDeVg5R3lwb2hSaUhtMTJsOFJ5MzhoNDFYOFNscjlzZ3JuR2ZoWWNnbHpfbWdjbjc2R1E?oc=5",
-     "source": "Fierce Pharma (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "powders",
-   "label": "Powders & drink mixes",
-   "group": "Format",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.63,
-   "recent": 2,
-   "baseline": 34,
-   "mentions": 36,
-   "sources": 27,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    3,
-    1,
-    0,
-    2,
-    2,
-    1,
-    2,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)"
-    },
-    {
-     "title": "Quince Protein Powder Review (2026): Tasted and Reviewed",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hWjZRYmtjRWJrLVlKNTI3UXJPb19sTUIyS09jNjFTempmWjNTZ3hXb2tDcEFyanpqOHVZYXd6SkRheXA0TkgxamRwX2VjZWtyQ09LX244ZHF3M1kyNTBmc0lub1ZRNjV4?oc=5",
-     "source": "Fortune (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "probiotics",
-   "label": "Probiotics",
+   "id": "magnesium",
+   "label": "Magnesium",
    "group": "Ingredient",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.24,
+   "growth": 0.34,
    "recent": 2,
-   "baseline": 102,
-   "mentions": 104,
-   "sources": 59,
+   "baseline": 70,
+   "mentions": 72,
+   "sources": 57,
    "recentSources": 2,
    "categories": [
     "news"
@@ -865,28 +820,28 @@
     2,
     0,
     2,
-    6,
     2,
-    3,
-    4,
     2,
     1,
-    8,
-    4,
-    2,
+    0,
+    1,
+    1,
+    3,
+    1,
+    1,
     0,
     0
    ],
    "examples": [
     {
-     "title": "3 Florastor® Probiotics For The Whole Family Heading Into The Winter Season",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQVdUVVgwLXVTU0lMREVTR3lXWTBvRGtZVDNsYnB5elJ6US1TM2daaWdSZUhaTU9yMXRJZkNBUkNicFNIZjRlT0tERmZkaFB4dlRuNlpiQzNzRHFTYXc3X29QSjNXYjBwOEE?oc=5",
-     "source": "SheFinds (via Google News)"
+     "title": "4 in 5 Americans Aren't Getting Enough Magnesium. Are You One of Them?",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazh4bVNwbzFCY2JZTjJzWlJOSkJITXpjMFB2T1phdVdJU2FwYkd6OTRiWmlGbjBheFVqc2Y0eDZsQlNPSG43WVBTX3JnZFlwelljci16alVnYTEza3BYanV0N2NiR2gzVEJIWjNQR3RQRUNaWnl3QVBOLWZuN2tYNERjZXVBSnFYLUdLRnJoSnRRbC1VWHZ5TmJhRlp4SmtMSXlZTUZob2ROZFNyZVdQazhXVWprdVlDb0tEUVhJQ2c0R1ltSDlMOWU2VzlvOGxvVndacnpMaw?oc=5",
+     "source": "Newswire (via Google News)"
     },
     {
-     "title": "Symra Announces Rise and Rest Daily Synbiotic Routine",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMERQXzlqQS05VnVOUWNzSFktWC14VnZkb2RBNUU1SU84dzlqYU9FZDB2MTdrQzM2eVYtMm9nQ1lFQklhSENsSzNlYlJvRTNQWUktNjZMajJESG1nMFBHbFFTNFBTM3lObzBhVTB5SnNYWl9rMVFuX2ZaMXI1cW9uZk5xRjVhNUM0UWFnWnBhZGlhbnJ6M21ZRzRMeHdHQUV4R2tCa1dFSXVsekZqNzd4OUpn?oc=5",
-     "source": "StreetInsider (via Google News)"
+     "title": "How U.S. Supplement and Beverage Brands Evaluate a Magnesium Bisglycinate Supplier for 2027",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVducGZ0Ri14TXdETUNUZ0pxU0l4akdxc1kzYWFYOUVnOXBLdVk1VGNMZk5PMVFRbkt6WUMxcUE0djRYSk1pbFVsX2EtRmFWVThBR1psak5RRFc2MEF0cEhEQ3hlUTZqMTRzUF9NS25uWDJDN3VaSFBpRlFKOFpXT3dNdjdPMHZPbl9xellZZHgwaExxck1ndy12RkdmbVVTM3BvY0t6dk9vMHlsQ3cwcmNfMkRaYmJaWjFjNDF2YXZwQTJZU3ZXbldIOS1KeU0?oc=5",
+     "source": "The Hype Magazine (via Google News)"
     }
    ]
   },
@@ -909,7 +864,6 @@
    ],
    "spark": [
     0,
-    0,
     4,
     8,
     3,
@@ -920,6 +874,7 @@
     3,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -964,12 +919,12 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
     3,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -1017,9 +972,9 @@
     0,
     0,
     0,
-    0,
     2,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -1067,9 +1022,9 @@
     0,
     0,
     0,
-    0,
     2,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -1101,6 +1056,32 @@
    "summary": "",
    "topics": [
     "recalls"
+   ]
+  },
+  {
+   "id": "7ad5c5e7",
+   "title": "Chocolate Creatine Market Demand Expands Toward 2035 as Everyday Wellness Broadens Beyond Workout Use",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlSUklJQnMzak1Jc282d2FNaEk5bmExSnpuaWFJRzNvNFVvakRLRkw4eWp5ek1WQXJnN3BrTl9xcEh1X2lwY3ZsaXhWNjZ6clhHem1VdTlZRWNfMXBkVGFVYTJkY0g4OVM5aVUxczFCaFd5THFjbUQ3Y01rVk9vUF9mbnFCUFN2eVFqb2toNXA4S3YwNEMta2x1SXVSd1pOU2xZbGdvTHVrMHp0c2Jva19PTHMwdEo3OGdaRnhYX1pJdVFEcjk4N01vdw?oc=5",
+   "date": "2026-12-25T19:01:18+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine",
+    "sports"
+   ]
+  },
+  {
+   "id": "19208c2b",
+   "title": "Low Carb Collagen Powder Market Forecast Points Higher by 2035 on Broader Wellness Demand - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm40WF80amNZUnotWmxrbUdaSHg1Z2cweWVqQUhkT0pBa2pQSi1ZNE5CYnVRVXlmX1FyYXM2YXZ2bDVOb3lMSElyNzdfellPYTA1eG1meDFoUkZncHA0UF9XVkoxOWpibm9kMThkMnNtUDNTQllRME5YWldjZEdfeU54R1pud2EwSlpKcUxfLWxqZkYzSXIzUUR3N1hacUIyLUhnRFM4REw5TkM1NDR0R1VBc0lqTk9jVHc?oc=5",
+   "date": "2026-12-25T18:46:19+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen",
+    "powders"
    ]
   },
   {
@@ -2090,6 +2071,18 @@
    "summary": "",
    "topics": [
     "heart"
+   ]
+  },
+  {
+   "id": "ea95d7e0",
+   "title": "14 best collagen supplements 2027, tested by 350 panellists",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2owSlloMmdmYU9tQWk5UmxEV2RaR2p6WTVjR1ZxVXg3dnM1a090UHBRMzg0NFlKQjRhZnhHdGVERG1CRHZhUnJkcGNtWF9pSHQxekw4WlJodmlwaGFEVndDV2pFcnN4OXZxdDBrX1FzVG5EYmtjb3N6YUNvQWxBZng1MzdjbkxkN2Q1NVRVRlBQUQ?oc=5",
+   "date": "2026-12-23T08:00:00+00:00",
+   "source": "Good Housekeeping (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
    ]
   },
   {
@@ -4415,43 +4408,9 @@
    "category": "news",
    "summary": "",
    "topics": []
-  },
-  {
-   "id": "8755679f",
-   "title": "Rule One adds three flavors to its micronized Creatine",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTlETDJNc0JvekNMRXh0MDZsVG1hcFZPTjN3U3l1Rk5VblVCczA3SkJrRnhORWs1OE9MRHJuT1AxSnI3SWQ4THkta0VrUmxIUzFhR181RmdlXzNaSGFDcXo0Ukd4VWx4RnJVUnVIWGxFRGNFYUtCZnIxWVJ4UUJLMUM5RWtUUnRjLXhyNmJLNWNjV1pz?oc=5",
-   "date": "2026-12-19T20:35:00+00:00",
-   "source": "Stack3d (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "71f4e0c4",
-   "title": "What creatine actually does to your body and the daily dose this doctor recommends",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFDYW9xc3p3YkVkLXFsbklBR251bi1oZFBfMUFibm9iWnU0WTFKU2dOOVlXQi16QVdHMWxWeUc1bzQtTUN2VUZvcV9uS1RDWnBULWNDTkZmZTBMNVMtQnNYMWJzTVltem95REFqQ2FMVlA4UDQydFNkYXdJVWw3WEs1bnAyNG53M2U1YzlHY3l4OHk0U0tOemNLUnQ3MUY2UHF5SnN3ejIwbXhXSTBSeWhaWTUxRi1odER2ZVJ2UTE1SmJmZWN4dGkyeHRuNGVCVE9VdFhqT1dmbmNkWWJUNXhueUg?oc=5",
-   "date": "2026-12-19T18:36:16+00:00",
-   "source": "The Australian (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine"
-   ]
-  },
-  {
-   "id": "dba1c79e",
-   "title": "Pharmacist-Backed Tips for Choosing High-Quality Supplements",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFU2djRMeGtkLVZxTENtMTN2VFIwTU9PSnY3NUg0cWRYa2lvWnhrenpIQ3hJZlBCLWkzMFJDVWlpd0ZtX2pJQXN2T3RXNHJvU1R0OHZUMkljOE9fN001LUxiMllqZm1iVDQ3ZHpkUW9raG1ZWUViLUQ3SUo5YmZXZS11RHNrellOQ1d0LVVBejE2aHF1Z0lWaDJpMVdtbjQ5b1BzUFFR?oc=5",
-   "date": "2026-12-19T18:33:25+00:00",
-   "source": "GoodRx (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
   }
  ],
- "itemCount": 2137,
+ "itemCount": 2139,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4499,15 +4458,15 @@
    "category": "news",
    "ok": true,
    "items": 35,
-   "new": 3
+   "new": 1
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 70,
-   "new": 1
+   "items": 69,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
@@ -4515,22 +4474,22 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 78,
-   "new": 0
+   "items": 76,
+   "new": 1
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 46,
+   "items": 44,
    "new": 0
   },
   {
@@ -4538,7 +4497,7 @@
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 67,
+   "items": 68,
    "new": 2
   },
   {
@@ -4547,7 +4506,7 @@
    "category": "news",
    "ok": true,
    "items": 74,
-   "new": 2
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4587,23 +4546,25 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 2
+   "new": 0
   },
   {
    "name": "FDA press releases",
    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
    "category": "regulatory",
-   "ok": true,
-   "items": 20,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 401"
   },
   {
    "name": "FDA recalls",
    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
    "category": "regulatory",
-   "ok": true,
-   "items": 20,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 401"
   },
   {
    "name": "Google News: SAHPRA",
@@ -4611,15 +4572,15 @@
    "category": "regulatory",
    "ok": true,
    "items": 33,
-   "new": 3
+   "new": 0
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 70,
-   "new": 1
+   "items": 65,
+   "new": 0
   },
   {
    "name": "Health-e News",
@@ -4670,7 +4631,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4679,7 +4640,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
