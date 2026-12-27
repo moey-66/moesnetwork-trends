@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T00:41:52.741904Z",
+ "generatedAt": "2026-12-27T07:08:56.835434Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
@@ -232,12 +232,12 @@
    "id": "collagen",
    "label": "Collagen",
    "group": "Ingredient",
-   "score": 17,
+   "score": 6,
    "direction": "flat",
-   "growth": 0.79,
-   "recent": 6,
-   "baseline": 71,
-   "recentSources": 6,
+   "growth": 0.68,
+   "recent": 5,
+   "baseline": 70,
+   "recentSources": 5,
    "categories": [
     "news"
    ],
@@ -281,14 +281,6 @@
      "date": "2026-12-25T07:04:51+00:00",
      "category": "news",
      "summary": ""
-    },
-    {
-     "title": "Holista CollTech (ASX:HCT): Where Do Supplements and Ovine Collagen Stand?",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0NEc2NCb3NOb0hhLTlZdG5kb0dIOFhrY1pPZWI1aE9JQVZJVDUyR3dERy1JUzFYZDNZOU9RYjNiVG5XMHA2MHRvOUdrMHJJT3NJWTZweVJHdm9EQ2I4ZVZBU2NzTnVDcnMtTFQ4ODdVNHZ1ekdBYVcxeHFzTFhOTDhkYlFQU2VoS2luSXpqVGgyc3AyQVRjdktTdkNMa3Y4djkwY1RyMXNpZw?oc=5",
-     "source": "Kalkine (via Google News)",
-     "date": "2026-12-24T05:52:00+00:00",
-     "category": "news",
-     "summary": ""
     }
    ]
   },
@@ -296,11 +288,11 @@
    "id": "protein",
    "label": "Protein",
    "group": "Ingredient",
-   "score": 1,
+   "score": 2,
    "direction": "flat",
-   "growth": 0.96,
+   "growth": 1.0,
    "recent": 2,
-   "baseline": 19,
+   "baseline": 18,
    "recentSources": 1,
    "categories": [
     "news"
@@ -332,7 +324,7 @@
    "direction": "down",
    "growth": 0.45,
    "recent": 6,
-   "baseline": 131,
+   "baseline": 130,
    "recentSources": 6,
    "categories": [
     "news"
@@ -389,6 +381,46 @@
    ]
   },
   {
+   "id": "glp1",
+   "label": "GLP-1 (and 'GLP-1 support')",
+   "group": "Topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.34,
+   "recent": 3,
+   "baseline": 96,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "articles": [
+    {
+     "title": "Natural GLP-1 Boost From Food Has Limits Compared With Weight-Loss Drugs",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUFXdjFJRTNtVlZrUkNzeWR5UGNYaWVjT0NvY3EzUFotNG1vN3BFbXFCN05UXzFwQW1LUjZha1JiUUpUWGFRSEJ0ZUh2ZGlHUmFCb3N5eG5BVlRZbWdBdTFUUlRmNE53a1FGZG9zM3VnRExSR1hNeGdEcFNpWjd6OXBFZm03V091TVZvUlI0SVA?oc=5",
+     "source": "gadget.qoo10.co.id (via Google News)",
+     "date": "2026-12-27T04:55:13+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Could a Gut Bacteria Byproduct Boost Your Own GLP-1?",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3JTTlZPNkR3N0VBYnZqY1l2U01yTHhLY3dWUTYxR3ZjOGwyZHNxY3RUOF9DNU5NQ29DTWVvV3FRUVlnNEp1NUdjN044Q3NzSVVTTDhKVVRuTm1yMUpSSXYwQ2ZtMEgtay1FOVFFajBQX0VEeThYY3E4QlNsOGcweTRqbGtZajhJQUpIVkxScmJCTndGTGdRVl9WYw?oc=5",
+     "source": "Dr. Axe (via Google News)",
+     "date": "2026-12-26T12:05:01+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-24T13:42:50+00:00",
+     "category": "news",
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "gut-health",
    "label": "Gut health",
    "group": "Health area",
@@ -396,7 +428,7 @@
    "direction": "down",
    "growth": 0.37,
    "recent": 3,
-   "baseline": 88,
+   "baseline": 87,
    "recentSources": 3,
    "categories": [
     "news"
@@ -493,38 +525,6 @@
    ]
   },
   {
-   "id": "glp1",
-   "label": "GLP-1 (and 'GLP-1 support')",
-   "group": "Topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.26,
-   "recent": 2,
-   "baseline": 96,
-   "recentSources": 2,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Could a Gut Bacteria Byproduct Boost Your Own GLP-1?",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3JTTlZPNkR3N0VBYnZqY1l2U01yTHhLY3dWUTYxR3ZjOGwyZHNxY3RUOF9DNU5NQ29DTWVvV3FRUVlnNEp1NUdjN044Q3NzSVVTTDhKVVRuTm1yMUpSSXYwQ2ZtMEgtay1FOVFFajBQX0VEeThYY3E4QlNsOGcweTRqbGtZajhJQUpIVkxScmJCTndGTGdRVl9WYw?oc=5",
-     "source": "Dr. Axe (via Google News)",
-     "date": "2026-12-26T12:05:01+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Laboratoire PYC targets GLP-1 users with protein and fibre powder",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21OSGJFbi1hX25ITnJBMkNpVjRkUWFDM0ticlE0TFg4OXJLTTRRcnVFRVhQWm5XVXdYSE4yYmpJcXNnOXdLLV9nc3Z6NDE4c3kzWDVxQ2h3LXR1NmVrVjhrcHFpQ0FsZzBFeXdMWjFoT3lyZHQzZjdCMmVGaEZldjhFMmlfbXhGS05lZzF2djNfdw?oc=5",
-     "source": "Nutraceutical Business Review (via Google News)",
-     "date": "2026-12-24T13:42:50+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "sports",
    "label": "Sports nutrition",
    "group": "Health area",
@@ -563,9 +563,9 @@
    "group": "Format",
    "score": 0,
    "direction": "down",
-   "growth": 0.61,
+   "growth": 0.63,
    "recent": 2,
-   "baseline": 35,
+   "baseline": 34,
    "recentSources": 2,
    "categories": [
     "news"
