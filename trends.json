@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:50:40.704055Z",
+ "generatedAt": "2026-12-27T00:41:52.741904Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -83,7 +83,6 @@
     "regulatory"
    ],
    "spark": [
-    0,
     2,
     0,
     0,
@@ -96,7 +95,8 @@
     0,
     3,
     2,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -135,7 +135,6 @@
    "spark": [
     0,
     0,
-    0,
     2,
     0,
     1,
@@ -146,7 +145,8 @@
     2,
     3,
     3,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -171,19 +171,18 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 88,
+   "score": 87,
    "direction": "up",
-   "growth": 2.57,
+   "growth": 2.52,
    "recent": 13,
-   "baseline": 40,
-   "mentions": 53,
+   "baseline": 41,
+   "mentions": 54,
    "sources": 20,
    "recentSources": 11,
    "categories": [
     "regulatory"
    ],
    "spark": [
-    0,
     1,
     2,
     1,
@@ -193,10 +192,11 @@
     0,
     2,
     3,
-    0,
+    1,
     5,
     5,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -233,7 +233,6 @@
     "news"
    ],
    "spark": [
-    0,
     1,
     0,
     0,
@@ -246,6 +245,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -266,19 +266,18 @@
    "label": "Collagen",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 16,
+   "score": 17,
    "direction": "flat",
-   "growth": 0.78,
+   "growth": 0.79,
    "recent": 6,
-   "baseline": 72,
-   "mentions": 78,
-   "sources": 62,
+   "baseline": 71,
+   "mentions": 77,
+   "sources": 61,
    "recentSources": 6,
    "categories": [
     "news"
    ],
    "spark": [
-    0,
     4,
     2,
     5,
@@ -291,7 +290,8 @@
     4,
     1,
     4,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -328,7 +328,6 @@
     "news"
    ],
    "spark": [
-    0,
     2,
     2,
     2,
@@ -341,7 +340,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -363,17 +363,16 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.38,
-   "recent": 5,
-   "baseline": 132,
+   "growth": 0.45,
+   "recent": 6,
+   "baseline": 131,
    "mentions": 137,
    "sources": 86,
-   "recentSources": 5,
+   "recentSources": 6,
    "categories": [
     "news"
    ],
    "spark": [
-    4,
     8,
     4,
     6,
@@ -386,9 +385,15 @@
     2,
     3,
     2,
+    1,
     0
    ],
    "examples": [
+    {
+     "title": "From menopause to weight gain: The facts and fiction about taking creatine",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd056VnVfcFM5TkI4dEV1QUlZVWJLbWVUMGJPTzhsYjZLZkZKaV95OE9YSk5CTVlnenhtSXROV0ZRM19vcVFrVXJyS2RpRVZ1b1l1ZE9TRTc1bTRrT2I5VVNrZHQwV2lybTAxSGVFTFVHSGJxdkdHcXU0b2o1YVpMMzNNVjJsRTFGQkNMRXRVdklONkxHbEdvWUhlakNXbGpfX2pFa3dLbXNCVlJhdTI3Zzd6aUhvTWM4bG9wWnpSSVQ3dmZsWFRJNk1Lb1c2dm5Ubm1pZ2E0SU1Tcl9PWV9tZ2hCZlVjb0NSdWtFckNmWkNjUk80Y18xYm1WbDJOTXBkZDVRNGlmU3I?oc=5",
+     "source": "NZ Herald (via Google News)"
+    },
     {
      "title": "Chocolate Creatine Market Demand Expands Toward 2035 as Everyday Wellness Broadens Beyond Workout Use",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlSUklJQnMzak1Jc282d2FNaEk5bmExSnpuaWFJRzNvNFVvakRLRkw4eWp5ek1WQXJnN3BrTl9xcEh1X2lwY3ZsaXhWNjZ6clhHem1VdTlZRWNfMXBkVGFVYTJkY0g4OVM5aVUxczFCaFd5THFjbUQ3Y01rVk9vUF9mbnFCUFN2eVFqb2toNXA4S3YwNEMta2x1SXVSd1pOU2xZbGdvTHVrMHp0c2Jva19PTHMwdEo3OGdaRnhYX1pJdVFEcjk4N01vdw?oc=5",
@@ -398,11 +403,6 @@
      "title": "Women’s supplements: Creatine, collagen gain popularity; general physician flags who needs caution",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FiVzdKWS1hNEU4ZlVpdDFvUnVwSmlha0FSVjhJdld5RmtOUmxSZHhLY0FOOS1USUhVRWg3V1dUYjdkaDRaSUdlbWZKcTV1eUdwZ1owdmlNMml2NTI3Uk5YWWxVVzFneEVwU01CdDlDSURoTjZyMnY5eFJpU1FKVWx6M2RtZHBXR1NwUtIBkgFBVV95cUxPWVR2R1N0WHhKRl9VeUN2bnlzUkotaW5wMUdRWGJqYmZHa0RIZGR0a3g0N2pLajcyNktaS3ZiRGNFUGFvX3NFYWFObmcycXd2U2duWE9DYzNQR2N5and1RE1VQkIxSnJPclFOa0xYaHhVWjJTdFQ3aWQ1SnlQcXNhTEdZWlhhU3ZRbHdpckJ2WUFuUQ?oc=5",
      "source": "News9live (via Google News)"
-    },
-    {
-     "title": "Real Pharm Power Whey for Men pairs whey and creatine",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WSlZMbVFGQ1dHa2xEWEJ5b0hianVrSjBPekZYVnpacTVTX0Y1S2MwNXZmM1A5YldONzE4VjJWc0dUMl9KdHBMZWEwNjEzM2MycmVESHJDM1p4MkkwZFRoSk1JV2lZLU1mdFEtU0Jlcw?oc=5",
-     "source": "Stack3d (via Google News)"
     }
    ]
   },
@@ -424,7 +424,6 @@
    ],
    "spark": [
     1,
-    1,
     3,
     3,
     9,
@@ -436,7 +435,8 @@
     2,
     1,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -457,6 +457,51 @@
    ]
   },
   {
+   "id": "womens-health",
+   "label": "Women's health",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "flat",
+   "growth": 0.75,
+   "recent": 2,
+   "baseline": 27,
+   "mentions": 29,
+   "sources": 13,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    1,
+    7,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "examples": [
+    {
+     "title": "From menopause to weight gain: The facts and fiction about taking creatine",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd056VnVfcFM5TkI4dEV1QUlZVWJLbWVUMGJPTzhsYjZLZkZKaV95OE9YSk5CTVlnenhtSXROV0ZRM19vcVFrVXJyS2RpRVZ1b1l1ZE9TRTc1bTRrT2I5VVNrZHQwV2lybTAxSGVFTFVHSGJxdkdHcXU0b2o1YVpMMzNNVjJsRTFGQkNMRXRVdklONkxHbEdvWUhlakNXbGpfX2pFa3dLbXNCVlJhdTI3Zzd6aUhvTWM4bG9wWnpSSVQ3dmZsWFRJNk1Lb1c2dm5Ubm1pZ2E0SU1Tcl9PWV9tZ2hCZlVjb0NSdWtFckNmWkNjUk80Y18xYm1WbDJOTXBkZDVRNGlmU3I?oc=5",
+     "source": "NZ Herald (via Google News)"
+    },
+    {
+     "title": "Women's Health in 2026: How the Nutraceutical Industry Is Moving From Single Ingredients to Targeted, Evidence-Based Formulas",
+     "link": "https://www.nutritionaloutlook.com/view/womens-health-2026-how-nutraceutical-industry-moving-from-single-ingredients-targeted-evidence-based-formulas",
+     "source": "Nutritional Outlook"
+    }
+   ]
+  },
+  {
    "id": "probiotics",
    "label": "Probiotics",
    "group": "Ingredient",
@@ -473,7 +518,6 @@
     "news"
    ],
    "spark": [
-    0,
     2,
     6,
     2,
@@ -486,7 +530,8 @@
     2,
     0,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -518,7 +563,6 @@
     "news"
    ],
    "spark": [
-    1,
     3,
     4,
     3,
@@ -531,7 +575,8 @@
     3,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -555,8 +600,8 @@
    "direction": "down",
    "growth": 0.4,
    "recent": 2,
-   "baseline": 59,
-   "mentions": 61,
+   "baseline": 58,
+   "mentions": 60,
    "sources": 41,
    "recentSources": 2,
    "categories": [
@@ -564,7 +609,6 @@
     "sa"
    ],
    "spark": [
-    4,
     4,
     2,
     2,
@@ -577,6 +621,7 @@
     2,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -610,7 +655,6 @@
    ],
    "spark": [
     1,
-    1,
     2,
     2,
     1,
@@ -622,6 +666,7 @@
     1,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -644,17 +689,16 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.56,
+   "growth": 0.55,
    "recent": 2,
-   "baseline": 39,
-   "mentions": 41,
-   "sources": 21,
+   "baseline": 40,
+   "mentions": 42,
+   "sources": 22,
    "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
-    0,
     4,
     2,
     1,
@@ -664,9 +708,10 @@
     0,
     2,
     2,
-    1,
+    2,
     0,
     2,
+    0,
     0
    ],
    "examples": [
@@ -708,13 +753,13 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
     3,
     3,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -761,10 +806,10 @@
     0,
     0,
     0,
-    0,
     2,
     2,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -811,10 +856,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -861,10 +906,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -911,10 +956,10 @@
     0,
     0,
     0,
-    0,
     2,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -961,10 +1006,10 @@
     0,
     0,
     0,
-    0,
     1,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -1011,10 +1056,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -1037,6 +1082,20 @@
  ],
  "items": [
   {
+   "id": "29bd7668",
+   "title": "From menopause to weight gain: The facts and fiction about taking creatine",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd056VnVfcFM5TkI4dEV1QUlZVWJLbWVUMGJPTzhsYjZLZkZKaV95OE9YSk5CTVlnenhtSXROV0ZRM19vcVFrVXJyS2RpRVZ1b1l1ZE9TRTc1bTRrT2I5VVNrZHQwV2lybTAxSGVFTFVHSGJxdkdHcXU0b2o1YVpMMzNNVjJsRTFGQkNMRXRVdklONkxHbEdvWUhlakNXbGpfX2pFa3dLbXNCVlJhdTI3Zzd6aUhvTWM4bG9wWnpSSVQ3dmZsWFRJNk1Lb1c2dm5Ubm1pZ2E0SU1Tcl9PWV9tZ2hCZlVjb0NSdWtFckNmWkNjUk80Y18xYm1WbDJOTXBkZDVRNGlmU3I?oc=5",
+   "date": "2026-12-26T23:00:00+00:00",
+   "source": "NZ Herald (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine",
+    "womens-health",
+    "menopause"
+   ]
+  },
+  {
    "id": "45cd8211",
    "title": "Exploratory HIV Analysis Finds Later Bacterial Acquisition in Probiotic Group",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUFScVZnUW9Yem1NUmR2YjUya1hvLXUzOU5IN1hIWGNkNUVFNlpLcVExbVZCX3NrOHVKaWJ2MUxuaFo1Skl3UHg3OUFfMUxVNFR0UUk2V2hrbGJXajRmLXFYeVhKME4zMHJaTDNWcG5vV04zakpSeGYzQk9LanNpYWNMbF9SWTZTV0xZMlBDOVdfMVM0TU96dW94WW9KcXhhM1U1ag?oc=5",
@@ -1047,6 +1106,18 @@
    "topics": [
     "probiotics",
     "m-and-a"
+   ]
+  },
+  {
+   "id": "72609594",
+   "title": "Softgel Capsule Shells Market Demand Advances Toward 2035 as Oral Drug Delivery and Nutraceutical Use Expand",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPekRVNW53UWw1bUg4RWtIZ2NWaDhCa3Rqcm1Zd3luZmNxZFppLUJjVDY1WnJjUVhvZkwxNGcwVE1abmJZNGdWcV9ZeEZrMDdGbTdTem1LRFlIbU0yWVYwSlh1cTA0azItV0U0TllZUUtJSXNCcGZocjFJY29NWUhGTmdXOFJ2aUM4blIwTFNBT21WOHdMR0tCbVJMRGFPSlcwbldFQkk3WFotdG91eVdRaElvUEhBczV1TWc0bjB3Y3M1U000UTlXZGdGQlhFYURQTlFXVg?oc=5",
+   "date": "2026-12-26T17:26:36+00:00",
+   "source": "IndexBox (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "softgels"
    ]
   },
   {
@@ -1699,6 +1770,18 @@
    "topics": []
   },
   {
+   "id": "333f6cdc",
+   "title": "EVERMATE Launches AGELESS, Combining Eight Foundational Ingredients in One Daily Longevity Formula",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQlJ1NGYtaHlFcFQ4OGk0TkdlY1VFYVVsa1ZRbWlGa2xKU1hLLVhWUkV4TmJZS1plYlR2dy13dlJMd0RmNzU5enhXQ2pyNzVYSjhhdElHM3lOcWpidkNPOG44VEgzRDEtSGNOS01mQnJfb0d0VlFvM3oxNmVNUDBkRFIwck9JSjU3WHB6aEk4bnp0eHFvNGM5LW1KVkFSeHEyRm5TZDJrQmtoS0hDLWs0Q1Nhc0NBdlk3a2xQWU5iN0pZbFBxS2pRNEdfQVpiM2MtYXZLRzlvWmdkX3RzVF9zQ0VtVQ?oc=5",
+   "date": "2026-12-23T19:59:02+00:00",
+   "source": "USA Today (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "longevity"
+   ]
+  },
+  {
    "id": "9e70af11",
    "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
    "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
@@ -1717,6 +1800,18 @@
    "category": "pharma",
    "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
    "topics": []
+  },
+  {
+   "id": "e3e3c556",
+   "title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+   "date": "2026-12-23T18:23:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "ABBOTT PARK, Ill., December 23, 2026 — Abbott is initiating a voluntary recall of fifty-two (52) lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage. The recalled lots are sold...",
+   "topics": [
+    "recalls"
+   ]
   },
   {
    "id": "a33ea3ed",
@@ -4362,51 +4457,9 @@
    "topics": [
     "longevity"
    ]
-  },
-  {
-   "id": "22dba7ed",
-   "title": "Nongshim launches Lifill collagen supplements in China",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RbmIyOGxIU3Z0VkhzS0hoLXZPeGRRT2VaZUhaemVPYlE2TXN5VXljeTRHUUYtVElYb0xhd3VJT2hNZEpPMVdNelFEc2JVU1NUZ1JlVkFtSXBYQkcxV0dCaGxCa0t3MkdUNlp0T0QxTGRDZVhuR0ZYTllPYUdFd0nSAZMBQVVfeXFMUHhwbmxVYWdycjlZdkxJTVhwRUVRVTdidF9zRjBOZU1JOXVVM1JIbTB4d3dkOFVoVWZ6TWJfcjk0WWlQTjNVNHNnbl9Sa09VX19MRXZUOHZjQXZOR1FOb3RwSktDbXNuRTI1QjdEVmJlUldRal9iZmdvcnRhYlN2d21YSHNNMFQtSmxOdUFfdVZJNmE4?oc=5",
-   "date": "2026-12-21T00:22:00+00:00",
-   "source": "Chosunbiz (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "collagen"
-   ]
-  },
-  {
-   "id": "ccc06727",
-   "title": "Tabletting Machine Compression Tooling Market Growth Driven by Pharmaceutical Output to Extend Through 2035",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGUyZUtUMnd5OEt1NTdXTkZtb29McXZ1aVhhMVcyWVZUTHBKSmg5YXZZYVFoc3ZtWmhQQ2ZsbGk3RzdJQy1JdW5GQlZpTVlGdVdKUHhoSEFZRWJQbEQtdWx6bWkyOFh6SjBpTkxma0x3bzVZQ2xDbjlFUWxGb0lza1R0TGx4N19wdTVlTGRCNG9hZmlJX00zOTdtLWo2Qkh3OWxnQW43WlBkQUtWRjdOb05PX1ctTmxBV2RJcklRT01GSERkS2VCbzNMUFVRN1ZaeFh3?oc=5",
-   "date": "2026-12-21T00:21:25+00:00",
-   "source": "IndexBox (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "4774520c",
-   "title": "SK bioscience wins approval for Phase 1b trial plan for RSV preventive antibody candidate",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IendBRks5NDlBbDRRaURsZ0ZHdmZuT3pvVWNFbWcxUHNOS3QxT3ZuVWQwWE1MRnA4SUdjQ2FNUE9hQ1VvZ0J5a28yMjFuNTQyN2U4dDZ5by1xOXVIVzVxNkk5SG1ITV9JLThuUTZpQU44ZG8?oc=5",
-   "date": "2026-12-21T00:11:42+00:00",
-   "source": "아시아경제 (via Google News)",
-   "category": "regulatory",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "4b57f936",
-   "title": "Backbone Strength Launches Supplements and Training for Blue-Collar Men Who Work Long Shifts and Still Train",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMUp1VEpRZUhwWjgwakZPR3QwbDZjaE9IWklFZzJyWWhka1hVcVdwX1dYcE5pc2s1VlAwYXRVS0thTG12MEQ4bUctYjdac01tRTQ2dHhBWUJxSllic3VhMmpaendSQ0dXNVZqVnBNcWJhTWdHM0RsQ1JuYkkxYzdra1lzY3JyNUN1WVlRWmFIc3JtTXFESlhPNXEtemV2UU9ETEVNSko2aXdRdUVWaHltQnh5RHVjdzhXOFJMOEJDeW1BN0xZSTRSQ3k0ZHpNMnBVOEhLTVVTcE9YTkxtbkZXbHpuQ0h1bXp5QU9IQjQ1Z1NOaXJtS1B3emUzaw?oc=5",
-   "date": "2026-12-20T21:50:34+00:00",
-   "source": "StreetInsider (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
   }
  ],
- "itemCount": 2125,
+ "itemCount": 2126,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4453,16 +4506,16 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 38,
-   "new": 0
+   "items": 37,
+   "new": 1
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 68,
-   "new": 1
+   "items": 67,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
@@ -4470,42 +4523,39 @@
    "category": "news",
    "ok": true,
    "items": 100,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 64,
+   "new": 1
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 43,
+   "new": 1
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 73,
-   "new": 0
+   "items": 72,
+   "new": 1
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 75,
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4561,14 +4611,14 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 34,
+   "items": 31,
    "new": 0
   },
   {
@@ -4576,8 +4626,8 @@
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 67,
-   "new": 3
+   "items": 65,
+   "new": 1
   },
   {
    "name": "Health-e News",
