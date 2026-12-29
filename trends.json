@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:43:24.639420Z",
+ "generatedAt": "2026-12-29T01:50:09.797023Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -88,7 +88,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -96,7 +95,8 @@
     2,
     3,
     2,
-    4
+    4,
+    0
    ],
    "examples": [
     {
@@ -133,7 +133,6 @@
     "regulatory"
    ],
    "spark": [
-    0,
     2,
     0,
     1,
@@ -146,7 +145,8 @@
     3,
     3,
     1,
-    7
+    7,
+    0
    ],
    "examples": [
     {
@@ -173,32 +173,37 @@
    "kind": "topic",
    "score": 75,
    "direction": "up",
-   "growth": 2.02,
+   "growth": 1.98,
    "recent": 12,
-   "baseline": 49,
-   "mentions": 61,
+   "baseline": 50,
+   "mentions": 62,
    "sources": 27,
    "recentSources": 11,
    "categories": [
     "regulatory"
    ],
    "spark": [
-    2,
     1,
     2,
     2,
     1,
     0,
     2,
-    3,
+    4,
     2,
     5,
     5,
     3,
     2,
-    6
+    7,
+    0
    ],
    "examples": [
+    {
+     "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+     "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+     "source": "FDA recalls"
+    },
     {
      "title": "SAHPRA issues urgent recall of falsified high blood pressure medication - LNN - Network News",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWt0ajVYWkhSRmgySExpVThTZk5DNDQ3TjBXVk82eEhtRkF3WUV5Qnh1WFk2QkQxZGI5emFRb255aGNhV0FyODNHcFdpWlA2NzIzX3hXUUxUQzNla3RkVk5YRkxaRzBqYnAyVEdYMVUtRmlWTjFwQUdYMkM4UEhVUzFLeVJYd3FWVFNSeFAwdkcxTzgwNXJMQklIcnRTaktldGg0NUw3WFdPd3plamlTZWI1NjVTRGdDT1M4azFSbEQ?oc=5",
@@ -208,11 +213,6 @@
      "title": "South Africans Urged to Check Blood Pressure Medication as Recall Expands",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlhZd3YzUkdNbVE1RW1WTk8xZGRCV0dONElnT3RLV0NueV9mb3puMUVUa2xJUjlvUXowQnBBTnRPVjlQaUhzeXM5QlU4OUJnZlhtUG9jM05YUWxFV1I1bVlVbWstd1VSNGV5Qi1XM2FiSnVfVl9KSllCYmdCdDBQWHBfbXJqQXpB?oc=5",
      "source": "Newcastillian News (via Google News)"
-    },
-    {
-     "title": "SAHPRA orders urgent recall of falsified blood pressure medication",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2IxdmFPY3lySHRXUWhZSW9QYXJiU2RGWThYV2NXbDdmRnBOTFpSTzJxVTVOTHFwMk0zNkYxbTZKeWQ0TnNHTk9JUGxmWTZiT2hFWWVyemRlZUxvTllESTdPeGZaMDFMOE1pam1LeXJHZW1IYWktcVBmc29XbV9Lekw0UWFBTG5PcnJaOGdkZU1pNHFxWTl0dA?oc=5",
-     "source": "Jacaranda FM (via Google News)"
     }
    ]
   },
@@ -235,7 +235,6 @@
    ],
    "spark": [
     1,
-    1,
     0,
     0,
     0,
@@ -247,7 +246,8 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -279,7 +279,6 @@
     "news"
    ],
    "spark": [
-    1,
     0,
     0,
     0,
@@ -292,7 +291,8 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -304,6 +304,51 @@
      "title": "PharmaTher Gets FDA Rare Pediatric Designation for Creatine",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXUwc0UtanVvZTRReWpMbm5DeFZVUFRMdXhoc0xHbFVoeWItRG00QXZ4OE1WVnB4aUl5RTVXN3FWY2VPN05FZndmbkctXzdDY3RRdXF6UjZHdXpESmJkYVBfUVc2NGpGU3ZEdDFnU0I1ZmZuU3BQWEtMeGFEZkYtWnAwdXRGREhsM3p0eWdLcV9lcVNlZGZIMTRyT1VRRFlGS3B3SGNpdTBtc0xUMEY1Umc4T3ZSOHBuSWJZ?oc=5",
      "source": "StockTitan (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "label": "Joints & mobility",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 12,
+   "direction": "up",
+   "growth": 1.59,
+   "recent": 2,
+   "baseline": 8,
+   "mentions": 10,
+   "sources": 8,
+   "recentSources": 1,
+   "categories": [
+    "social"
+   ],
+   "spark": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "examples": [
+    {
+     "title": "YOUR FASCIA IS A MAP OF YOUR MOVEMENT HISTORY & YOU CAN CHANGE IT TO ACHIEVE BETTER MOBILITY",
+     "link": "https://www.youtube.com/shorts/trXk1LZVaL0",
+     "source": "YouTube: Andrew Huberman (example channel)"
+    },
+    {
+     "title": "Improve Fascia for Health, Mobility & Pain Relief",
+     "link": "https://www.youtube.com/watch?v=B4dLttZy77I",
+     "source": "YouTube: Andrew Huberman (example channel)"
     }
    ]
   },
@@ -325,7 +370,6 @@
     "pharma"
    ],
    "spark": [
-    1,
     7,
     0,
     1,
@@ -338,7 +382,8 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -360,17 +405,16 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.46,
-   "recent": 6,
+   "growth": 0.39,
+   "recent": 5,
    "baseline": 129,
-   "mentions": 135,
+   "mentions": 134,
    "sources": 89,
-   "recentSources": 6,
+   "recentSources": 5,
    "categories": [
     "news"
    ],
    "spark": [
-    4,
     6,
     6,
     3,
@@ -383,7 +427,8 @@
     2,
     1,
     0,
-    4
+    4,
+    0
    ],
    "examples": [
     {
@@ -412,15 +457,14 @@
    "direction": "down",
    "growth": 0.56,
    "recent": 4,
-   "baseline": 71,
-   "mentions": 75,
-   "sources": 60,
+   "baseline": 72,
+   "mentions": 76,
+   "sources": 61,
    "recentSources": 4,
    "categories": [
     "news"
    ],
    "spark": [
-    2,
     5,
     3,
     1,
@@ -433,9 +477,15 @@
     4,
     1,
     2,
+    1,
     0
    ],
    "examples": [
+    {
+     "title": "IntroDrink.ch Introduces Reading Resource Explaining Collagen Terms and Formats for Swiss Consumers",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSUFvUU1QODZUdllsWnBQcHBNNnJzbnJJUDBwdWF3cjFHLVBaYjZQeVVpNUgwUHpHeFRNS0d2TzdRUnc0RGV3Uy1pdEVrWUVzQjZoTG91N3BiTXBuTjFKS2Q0T0oxMHZMZDl2M1kyaVNGZ2ZrT1U4X0lQZGF4LUcxVHNUSnpGdWlZMTZKV1lTWFgxSi1CUF9HT0ZzZHB4T3FLWUdPWVFycnRFbU1uQWF6MWt2b05XZXRvMGJNN0R0LXNnZGJSb2hsdU9XcTRHeWdlUm80N3VNSmJhM0g1dFpUeEtJQTlCNjg?oc=5",
+     "source": "Milwaukee Journal Sentinel (via Google News)"
+    },
     {
      "title": "Meet the Daily Collagen Ritual for Women 30+ That Supports Skin, Hair and Whole-Body Wellness",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHhJT091LU1mUGtsaVNUOVBySUNRSVF2T2FXMGVnampwcnF1Nk1pR0lUeHZNbGNlemtZd2h6Q3JFVDM5N3BBMVRVbE5RU2ZscnhGRW9rQmdENDNYWjkzT25RSkcxb2M2dmxFaWswSzl3WXRZZS1IdXRwa2RZQlI5MHJNd1UxVWxPcVFBQW1IRGc3WHA3d29UYXcxQmpVOUF5?oc=5",
@@ -445,11 +495,6 @@
      "title": "Research Shows Collagen Supplements May Help Support These Overlooked Aging Pathways",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTc5czFWVjZMYUFOZ2tlNXhMdTNXXzYyUlhXeENfZHJwS19Ibk9mNGhmaUd0N1JscWhoTUF5aVREYzVhWC1mcEZsUk5tRDBpem5hRTZ5U1FOMHNsZm9EanliNk5CanpHaUh0QnpHWjh6ZEMxenF3ZHhMM0h5dks1dnFpVk1SV19qUjhZaEpWeUVQUmZMQW1DMTFJdTZDeHBzbS1QMkxtVlN3Ync?oc=5",
      "source": "Yahoo (via Google News)"
-    },
-    {
-     "title": "White Wolf Nutrition ups the collagen in Whey Better Protein",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OcGxHdkRPSmlvdlc5NFFzUkt1UzU4TzE3U3EySHp4WmhPS1RhYU4wUEh6THQ4UDJ1Sy00WVcyLV9tbGhKdkpOSmFnajlwZzctSEl4M2lFcnh2RVpWNjkzVDJJSXRQbXpmWFA2RmttdEtaSVFDdlhDUA?oc=5",
-     "source": "Stack3d (via Google News)"
     }
    ]
   },
@@ -460,18 +505,17 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.55,
-   "recent": 3,
-   "baseline": 57,
+   "growth": 0.4,
+   "recent": 2,
+   "baseline": 58,
    "mentions": 60,
    "sources": 40,
-   "recentSources": 3,
+   "recentSources": 2,
    "categories": [
     "news",
     "social"
    ],
    "spark": [
-    2,
     2,
     3,
     3,
@@ -484,18 +528,14 @@
     1,
     0,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
      "title": "Carbs are back! [Video]",
      "link": "https://www.vitafoodsinsights.com/sports-nutrition/carbs-are-back-video",
      "source": "Vitafoods Insights"
-    },
-    {
-     "title": "Chocolate Creatine Market Demand Expands Toward 2035 as Everyday Wellness Broadens Beyond Workout Use",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlSUklJQnMzak1Jc282d2FNaEk5bmExSnpuaWFJRzNvNFVvakRLRkw4eWp5ek1WQXJnN3BrTl9xcEh1X2lwY3ZsaXhWNjZ6clhHem1VdTlZRWNfMXBkVGFVYTJkY0g4OVM5aVUxczFCaFd5THFjbUQ3Y01rVk9vUF9mbnFCUFN2eVFqb2toNXA4S3YwNEMta2x1SXVSd1pOU2xZbGdvTHVrMHp0c2Jva19PTHMwdEo3OGdaRnhYX1pJdVFEcjk4N01vdw?oc=5",
-     "source": "IndexBox (via Google News)"
     },
     {
      "title": "Improve Fascia for Health, Mobility & Pain Relief",
@@ -513,18 +553,17 @@
    "direction": "down",
    "growth": 0.25,
    "recent": 2,
-   "baseline": 98,
-   "mentions": 100,
+   "baseline": 99,
+   "mentions": 101,
    "sources": 59,
    "recentSources": 2,
    "categories": [
     "news"
    ],
    "spark": [
-    7,
     2,
     3,
-    4,
+    5,
     2,
     1,
     8,
@@ -534,7 +573,8 @@
     1,
     1,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -566,7 +606,6 @@
     "news"
    ],
    "spark": [
-    4,
     3,
     4,
     5,
@@ -579,6 +618,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -618,7 +658,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -626,7 +665,8 @@
     3,
     3,
     1,
-    7
+    7,
+    0
    ],
    "examples": [
     {
@@ -671,12 +711,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     1,
     1,
-    5
+    5,
+    0
    ],
    "examples": [
     {
@@ -721,12 +761,12 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     2,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -771,12 +811,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     2,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -821,12 +861,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     2,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -871,12 +911,12 @@
     0,
     0,
     0,
-    0,
     2,
     0,
     0,
     1,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -921,12 +961,12 @@
     0,
     0,
     0,
-    0,
     2,
     1,
     1,
     0,
-    2
+    2,
+    0
    ],
    "examples": [
     {
@@ -971,12 +1011,12 @@
     0,
     0,
     0,
-    0,
     2,
     2,
     2,
     0,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -998,6 +1038,74 @@
   }
  ],
  "items": [
+  {
+   "id": "255f5c61",
+   "title": "How integrated biology is reshaping drug discovery",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzdveDY1cVctc1o0NXlOa2plVjB5eGdYUU42MEEyd1VNXzNYcm9wWXRQZFJMeWY2VGQtbkU4aVdjdGpmLUY2Nktya1Z6N0hnQnVlY1B1WFB0WGtwM2VCWFEwLXExNEhoOWtYaTlYYm1NeWFmOEFTZzlhRGJzdU9aOFhZODhnWW1uLTgxbElrUQ?oc=5",
+   "date": "2026-12-29T01:06:33+00:00",
+   "source": "Fierce Pharma (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "88599bfc",
+   "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "date": "2026-12-28T22:36:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.",
+   "topics": [
+    "recalls"
+   ]
+  },
+  {
+   "id": "aa1d93bf",
+   "title": "IntroDrink.ch Introduces Reading Resource Explaining Collagen Terms and Formats for Swiss Consumers",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSUFvUU1QODZUdllsWnBQcHBNNnJzbnJJUDBwdWF3cjFHLVBaYjZQeVVpNUgwUHpHeFRNS0d2TzdRUnc0RGV3Uy1pdEVrWUVzQjZoTG91N3BiTXBuTjFKS2Q0T0oxMHZMZDl2M1kyaVNGZ2ZrT1U4X0lQZGF4LUcxVHNUSnpGdWlZMTZKV1lTWFgxSi1CUF9HT0ZzZHB4T3FLWUdPWVFycnRFbU1uQWF6MWt2b05XZXRvMGJNN0R0LXNnZGJSb2hsdU9XcTRHeWdlUm80N3VNSmJhM0g1dFpUeEtJQTlCNjg?oc=5",
+   "date": "2026-12-28T20:34:04+00:00",
+   "source": "Milwaukee Journal Sentinel (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "collagen"
+   ]
+  },
+  {
+   "id": "7750484b",
+   "title": "Woman struggling with IBS for 35 years says £1.07-a-day fix 'transformed my life'",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPek0tMUtJTTdKWUxKOVZ3NE5EV1N3NV9oWmRfVm5qNTNseEQxVHhMaW9oeldvX05rQmp0cV84NUswcTBBeGlfN0tTN0prM3BqbDZnMFZxQ1RhcWYzN1JaLWxMQXZ6UWJfMXZtVGp0UFlkbEFZTjF0ZVhZNVhUQUc0b25Qc1PSAYoBQVVfeXFMUDVuR2VTUXh2cEM4RkVUT2VsY01mZl9jX1F1cjY4R3lqOG5TVVBFUjJDMkpsQWpaenk1aHp6LURpQmpwTXMyWnlBNTJQeTBBRDNVcUx2Y3pNWXVPaTNNWU1YNjRmemtKdV9YeldBN2o2cHRxYW5GY2E3UnVuN1AtX2g2X3FCMG1lRnJ3?oc=5",
+   "date": "2026-12-28T20:03:00+00:00",
+   "source": "The Mirror (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "388021e3",
+   "title": "YOUR FASCIA IS A MAP OF YOUR MOVEMENT HISTORY & YOU CAN CHANGE IT TO ACHIEVE BETTER MOBILITY",
+   "link": "https://www.youtube.com/shorts/trXk1LZVaL0",
+   "date": "2026-12-28T19:33:18+00:00",
+   "source": "YouTube: Andrew Huberman (example channel)",
+   "category": "social",
+   "summary": "In the episode, I explain the biology of fascia, the connective tissue network that is essential to how you move, feel and perform. I discuss how fascia adapts to your movement patterns and how training the fascial system with simple...",
+   "topics": [
+    "joints"
+   ]
+  },
+  {
+   "id": "b5a9f6cc",
+   "title": "ConsumerLab Puts Magnesium Supplements to the Test: Is Premium Worth the Price?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HdU9kMU1VTGdGZnlRV040cWptRU1IbExmRFVZU19ITk1GTEdPVHg0YUg0TVQwOGc2aWJBaUtMamROYVc2dVpMTFU4a2xma04tblJqc0ZUQUpzYVJXdm1MOHdXQnZBTUozeFZnejZZLXJaY0psUG1xeTM1SQ?oc=5",
+   "date": "2026-12-28T18:53:30+00:00",
+   "source": "ConsumerLab.com (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "magnesium"
+   ]
+  },
   {
    "id": "67009fd3",
    "title": "Doctor explains if one can take psyllium husk every night: How it works, amount of water needed and who should avoid | Health",
@@ -3098,6 +3206,18 @@
    "topics": []
   },
   {
+   "id": "0be05979",
+   "title": "Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+   "date": "2026-12-22T17:20:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "KENTWOOD, Mich. — Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run...",
+   "topics": [
+    "recalls"
+   ]
+  },
+  {
    "id": "f8badbcc",
    "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
    "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
@@ -4314,85 +4434,9 @@
    "topics": [
     "heart"
    ]
-  },
-  {
-   "id": "9ee12fad",
-   "title": "Laila Nutra: Botanical Extracts Built With Pharmaceutical Rigor and a Collaborative Mindset",
-   "link": "https://www.nutritionaloutlook.com/view/laila-nutra-botanical-extracts-built-with-pharmaceutical-rigor-and-a-collaborative-mindset",
-   "date": "2026-12-21T14:00:00+00:00",
-   "source": "Nutritional Outlook",
-   "category": "news",
-   "summary": "For nearly 50 years, India-based botanical supplier Laila Nutra has let its products do the talking, confident in the robust research and development that its ingredients have undergone.",
-   "topics": []
-  },
-  {
-   "id": "0ef080e0",
-   "title": "J&J taps antibody biotech Veraxa in $1.1B deal to develop differentiated TCEs",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODZQNWQ2U04xMkdPNl9uWHRSblBkamVvZ0lYYnJJUGNDTGlhNC1tOTBNZEJFV0hBdnc1T2tkakstcjJ4dVp2ZzJpejJKVGdYMkV2bDF1WVRMMV8yalhIc01hQ1VqODNQbjhTcWRONVRURUFidHV4VWNHQkp3cThQUnhQZjJjUUVqSjNON0tHWmVtdWxwUnlZM0VYQkZiQXl0YWJ4YnF5V2ZMZw?oc=5",
-   "date": "2026-12-21T13:50:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "1969fc17",
-   "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5",
-   "date": "2026-12-21T13:33:31+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": [
-    "glp1",
-    "weight"
-   ]
-  },
-  {
-   "id": "0a0cfd1d",
-   "title": "Momentous Creatine Reviews: Will It Work For Brain Health?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9XLUVKMHdsNGhvQXN5c0FWSUNFYVhVbnNDdzMwR3BzZ0xROGdPUWJCemRrQmoySmhkOGQybzJqckowQWZFNVRRbjlCelIxdk9KU1JEM0xiYXc1YmdZYVJycGlUdDlHeko5Z2Jqa2s0WTlzaHpfWTJwN1IxaEhfcTlENjA?oc=5",
-   "date": "2026-12-21T13:30:26+00:00",
-   "source": "Healthline (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "creatine",
-    "cognitive"
-   ]
-  },
-  {
-   "id": "15210605",
-   "title": "FDA knocks back Hansa kidney transplant drug over CDMO issues",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTllWV1VqMzNDQ2lOTzFHN1owQm1HOXlTbjc0WkJ6cW5LRDQ4cFh6WHNtVDhaNXRZc21MT2dyR1JQclhFcHJjQjFPSVdVdmZFWmJzOFdBajVYUnJiMHBFS05fRFgyNUswc2k3aWYtWmZGQnhEMk5MWUJ4Qm5PSTZIMkJaOFNlQUpRMW1WZ2plWDNnZHVjaWxaeEljUUhKdUtOdC1oeFZ4NFUtSmE1QjdZcQ?oc=5",
-   "date": "2026-12-21T13:08:00+00:00",
-   "source": "Fierce Pharma (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "89b61031",
-   "title": "More drugs enter trials, but approvals remain steady",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3lUcU5LM3hVQTFyVWFNODlxVzgzWWd3V2FFZVFjZDB5cFExank2N3oxMXc2SjBhb21GUjB2RGxNSDVFZjREZjU0aHg1b0RpZEZuSWFXcHV2QzBWSExJUW5zUVBtV0NuYUNuQnl3TTlPak5uNm5Kb19jY2xqRzQwTmtmdWVoYThfdHFaYzVDeEw?oc=5",
-   "date": "2026-12-21T13:00:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "7cbbf656",
-   "title": "How to Avoid Travel Constipation and Other Holiday-Related Poop Problems",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW95a1J1QzVydUZjNF9OQlUtOGlxLVg1dk5ObVhsNDlra2hxaHNyZnFVZHdFRzhoek5ST1hscGE4dU0tcmVEV1g0X21zcUxkc055dTgxd3pzSUxseERVX2dMWWw3TEFpQVU5VHhpekd6QTVIQzFTRzJabzA5OTRzQkRB?oc=5",
-   "date": "2026-12-21T12:57:17+00:00",
-   "source": "Prevention (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": []
   }
  ],
- "itemCount": 2093,
+ "itemCount": 2092,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4416,7 +4460,7 @@
    "category": "news",
    "ok": true,
    "items": 30,
-   "new": 1
+   "new": 0
   },
   {
    "name": "SupplySide Supplement Journal",
@@ -4424,7 +4468,7 @@
    "category": "news",
    "ok": true,
    "items": 50,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Vitafoods Insights",
@@ -4439,16 +4483,16 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 43,
-   "new": 1
+   "items": 38,
+   "new": 0
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 67,
-   "new": 3
+   "items": 66,
+   "new": 1
   },
   {
    "name": "Google News: gut health",
@@ -4462,9 +4506,10 @@
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 65,
-   "new": 4
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News: magnesium",
@@ -4472,15 +4517,15 @@
    "category": "news",
    "ok": true,
    "items": 42,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 75,
-   "new": 0
+   "items": 63,
+   "new": 1
   },
   {
    "name": "Google News: GLP-1 supplements",
@@ -4488,7 +4533,7 @@
    "category": "news",
    "ok": true,
    "items": 62,
-   "new": 2
+   "new": 0
   },
   {
    "name": "BioPharma Dive",
@@ -4512,7 +4557,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 5
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4520,7 +4565,7 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: Fierce Pharma / Fierce Biotech",
@@ -4528,7 +4573,7 @@
    "category": "pharma",
    "ok": true,
    "items": 100,
-   "new": 0
+   "new": 1
   },
   {
    "name": "FDA press releases",
@@ -4544,23 +4589,23 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 2
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 39,
-   "new": 7
+   "items": 37,
+   "new": 0
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
    "ok": true,
-   "items": 65,
-   "new": 3
+   "items": 62,
+   "new": 0
   },
   {
    "name": "Health-e News",
