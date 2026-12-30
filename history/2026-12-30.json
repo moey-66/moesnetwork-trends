@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T14:18:03.547195Z",
+ "generatedAt": "2026-12-30T21:18:59.968844Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
@@ -8,11 +8,11 @@
    "id": "heart",
    "label": "Heart health",
    "group": "Health area",
-   "score": 132,
+   "score": 134,
    "direction": "up",
-   "growth": 4.75,
+   "growth": 4.89,
    "recent": 18,
-   "baseline": 27,
+   "baseline": 26,
    "recentSources": 14,
    "categories": [
     "news",
@@ -137,10 +137,10 @@
    "id": "recalls",
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
-   "score": 117,
+   "score": 119,
    "direction": "up",
-   "growth": 3.69,
-   "recent": 24,
+   "growth": 3.84,
+   "recent": 25,
    "baseline": 52,
    "recentSources": 18,
    "categories": [
@@ -249,11 +249,11 @@
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
-   "score": 34,
+   "score": 35,
    "direction": "flat",
-   "growth": 0.82,
+   "growth": 0.83,
    "recent": 11,
-   "baseline": 123,
+   "baseline": 121,
    "recentSources": 11,
    "categories": [
     "news"
@@ -345,11 +345,11 @@
    "id": "collagen",
    "label": "Collagen",
    "group": "Ingredient",
-   "score": 7,
+   "score": 8,
    "direction": "flat",
-   "growth": 0.71,
+   "growth": 0.72,
    "recent": 5,
-   "baseline": 67,
+   "baseline": 66,
    "recentSources": 5,
    "categories": [
     "news"
@@ -394,6 +394,55 @@
      "date": "2026-12-28T20:34:04+00:00",
      "category": "news",
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports nutrition",
+   "group": "Health area",
+   "score": 5,
+   "direction": "flat",
+   "growth": 0.67,
+   "recent": 4,
+   "baseline": 58,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "social"
+   ],
+   "articles": [
+    {
+     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
+     "source": "Health.com (via Google News)",
+     "date": "2026-12-29T13:51:06+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Carbs are back! [Video]",
+     "link": "https://www.vitafoodsinsights.com/sports-nutrition/carbs-are-back-video",
+     "source": "Vitafoods Insights",
+     "date": "2026-12-28T05:00:00+00:00",
+     "category": "news",
+     "summary": "This session from Dr Susan Kleiner at Vitafoods Europe 2026 examines the evolving role of carbohydrates in athletic performance. Watch now to gain practical insights into carbohydrate forms, functional benefits, and delivery formats..."
+    },
+    {
+     "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & “ERASES” LOW MOTIVATION",
+     "link": "https://www.youtube.com/shorts/Dq7gY9Q2lw4",
+     "source": "YouTube: Andrew Huberman (example channel)",
+     "date": "2026-12-30T17:31:19+00:00",
+     "category": "social",
+     "summary": "If you experience low motivation to exercise, to study, focus etc. the information in this post will help. Assuming you’ve been sleeping reasonably well, that you are nourished, hydrated, etc. — any moderate intensity movements..."
+    },
+    {
+     "title": "Improve Fascia for Health, Mobility & Pain Relief",
+     "link": "https://www.youtube.com/watch?v=B4dLttZy77I",
+     "source": "YouTube: Andrew Huberman (example channel)",
+     "date": "2026-12-28T13:00:22+00:00",
+     "category": "social",
+     "summary": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can..."
     }
    ]
   },
@@ -467,9 +516,9 @@
    "group": "Ingredient",
    "score": 0,
    "direction": "down",
-   "growth": 0.45,
+   "growth": 0.46,
    "recent": 4,
-   "baseline": 91,
+   "baseline": 88,
    "recentSources": 4,
    "categories": [
     "news"
@@ -565,7 +614,7 @@
    "direction": "down",
    "growth": 0.43,
    "recent": 4,
-   "baseline": 96,
+   "baseline": 95,
    "recentSources": 4,
    "categories": [
     "news"
@@ -602,47 +651,6 @@
      "date": "2026-12-28T09:21:34+00:00",
      "category": "news",
      "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "sports",
-   "label": "Sports nutrition",
-   "group": "Health area",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.54,
-   "recent": 3,
-   "baseline": 58,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "social"
-   ],
-   "articles": [
-    {
-     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
-     "source": "Health.com (via Google News)",
-     "date": "2026-12-29T13:51:06+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Carbs are back! [Video]",
-     "link": "https://www.vitafoodsinsights.com/sports-nutrition/carbs-are-back-video",
-     "source": "Vitafoods Insights",
-     "date": "2026-12-28T05:00:00+00:00",
-     "category": "news",
-     "summary": "This session from Dr Susan Kleiner at Vitafoods Europe 2026 examines the evolving role of carbohydrates in athletic performance. Watch now to gain practical insights into carbohydrate forms, functional benefits, and delivery formats..."
-    },
-    {
-     "title": "Improve Fascia for Health, Mobility & Pain Relief",
-     "link": "https://www.youtube.com/watch?v=B4dLttZy77I",
-     "source": "YouTube: Andrew Huberman (example channel)",
-     "date": "2026-12-28T13:00:22+00:00",
-     "category": "social",
-     "summary": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can..."
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:18:03.547195Z",
+ "generatedAt": "2026-12-30T21:18:59.968844Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -71,13 +71,13 @@
    "label": "Heart health",
    "group": "Health area",
    "kind": "topic",
-   "score": 132,
+   "score": 134,
    "direction": "up",
-   "growth": 4.75,
+   "growth": 4.89,
    "recent": 18,
-   "baseline": 27,
-   "mentions": 45,
-   "sources": 32,
+   "baseline": 26,
+   "mentions": 44,
+   "sources": 31,
    "recentSources": 14,
    "categories": [
     "news",
@@ -172,12 +172,12 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 117,
+   "score": 119,
    "direction": "up",
-   "growth": 3.69,
-   "recent": 24,
+   "growth": 3.84,
+   "recent": 25,
    "baseline": 52,
-   "mentions": 76,
+   "mentions": 77,
    "sources": 34,
    "recentSources": 18,
    "categories": [
@@ -196,7 +196,7 @@
     3,
     2,
     9,
-    8,
+    9,
     7
    ],
    "examples": [
@@ -272,12 +272,12 @@
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 34,
+   "score": 35,
    "direction": "flat",
-   "growth": 0.82,
+   "growth": 0.83,
    "recent": 11,
-   "baseline": 123,
-   "mentions": 134,
+   "baseline": 121,
+   "mentions": 132,
    "sources": 86,
    "recentSources": 11,
    "categories": [
@@ -367,13 +367,13 @@
    "label": "Collagen",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 7,
+   "score": 8,
    "direction": "flat",
-   "growth": 0.71,
+   "growth": 0.72,
    "recent": 5,
-   "baseline": 67,
-   "mentions": 72,
-   "sources": 60,
+   "baseline": 66,
+   "mentions": 71,
+   "sources": 59,
    "recentSources": 5,
    "categories": [
     "news"
@@ -409,6 +409,57 @@
      "title": "Creatine, collagen and electrolytes in your water: Is water-stacking a smarter hydration strategy, or just a fad?",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVVdOaVZidXhzdURBOUNmSThQUERpSFJ4Ym50b3BaTWkwRjlpRmNGQlZHaFFfRkhiVmNqSjhyVVJzdnFDZ2tkV2YzWWJId1BEaklVNXdjT1F3RDM3NGxGejlSdUE0RTg0YzAzTWU1MllmRG5wWVlOR0ttUWZfR2F2YmpMTEhwemdHc2o3R0prYXBJUkJUWUpkRm54ZlRkSkl6Y1R5Mmt2ajdPT2xNR0l1MUJVek0yRXRuVHVYYnNxMUtlY3RldWdEcWdwMkFCVDVGQVVZanZPb0NsQWhmMEwwZ1IxVFBrb3JpTlNV?oc=5",
      "source": "Her World Singapore (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports nutrition",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 5,
+   "direction": "flat",
+   "growth": 0.67,
+   "recent": 4,
+   "baseline": 58,
+   "mentions": 62,
+   "sources": 40,
+   "recentSources": 3,
+   "categories": [
+    "news",
+    "social"
+   ],
+   "spark": [
+    3,
+    3,
+    0,
+    1,
+    1,
+    4,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1,
+    1
+   ],
+   "examples": [
+    {
+     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
+     "source": "Health.com (via Google News)"
+    },
+    {
+     "title": "Carbs are back! [Video]",
+     "link": "https://www.vitafoodsinsights.com/sports-nutrition/carbs-are-back-video",
+     "source": "Vitafoods Insights"
+    },
+    {
+     "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & “ERASES” LOW MOTIVATION",
+     "link": "https://www.youtube.com/shorts/Dq7gY9Q2lw4",
+     "source": "YouTube: Andrew Huberman (example channel)"
     }
    ]
   },
@@ -509,11 +560,11 @@
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.45,
+   "growth": 0.46,
    "recent": 4,
-   "baseline": 91,
-   "mentions": 95,
-   "sources": 58,
+   "baseline": 88,
+   "mentions": 92,
+   "sources": 56,
    "recentSources": 4,
    "categories": [
     "news"
@@ -611,9 +662,9 @@
    "direction": "down",
    "growth": 0.43,
    "recent": 4,
-   "baseline": 96,
-   "mentions": 100,
-   "sources": 51,
+   "baseline": 95,
+   "mentions": 99,
+   "sources": 50,
    "recentSources": 4,
    "categories": [
     "news"
@@ -649,57 +700,6 @@
      "title": "GLP-1 prices often discounted in first cycles: Analysis",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLX21xbUt4OURPUWZYd0xnN0RCRlB0bTgxTzBXUjFjcVMzazgzOEFpSU1wS1NDaFU1MXprcDFrZnJub1luTzhfanBwRUdzZkI2R1ZLSk4wTWFVMHp0RERsMlhzT0hmcUFSZ2hnMG1zQWR5TDlaNXRrUnVoM2E3Zw?oc=5",
      "source": "AOL.com (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "sports",
-   "label": "Sports nutrition",
-   "group": "Health area",
-   "kind": "topic",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.54,
-   "recent": 3,
-   "baseline": 58,
-   "mentions": 61,
-   "sources": 40,
-   "recentSources": 3,
-   "categories": [
-    "news",
-    "social"
-   ],
-   "spark": [
-    3,
-    3,
-    0,
-    1,
-    1,
-    4,
-    2,
-    1,
-    1,
-    0,
-    0,
-    2,
-    1,
-    0
-   ],
-   "examples": [
-    {
-     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
-     "source": "Health.com (via Google News)"
-    },
-    {
-     "title": "Carbs are back! [Video]",
-     "link": "https://www.vitafoodsinsights.com/sports-nutrition/carbs-are-back-video",
-     "source": "Vitafoods Insights"
-    },
-    {
-     "title": "Improve Fascia for Health, Mobility & Pain Relief",
-     "link": "https://www.youtube.com/watch?v=B4dLttZy77I",
-     "source": "YouTube: Andrew Huberman (example channel)"
     }
    ]
   },
@@ -1154,6 +1154,18 @@
  ],
  "items": [
   {
+   "id": "58e96d65",
+   "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & “ERASES” LOW MOTIVATION",
+   "link": "https://www.youtube.com/shorts/Dq7gY9Q2lw4",
+   "date": "2026-12-30T17:31:19+00:00",
+   "source": "YouTube: Andrew Huberman (example channel)",
+   "category": "social",
+   "summary": "If you experience low motivation to exercise, to study, focus etc. the information in this post will help. Assuming you’ve been sleeping reasonably well, that you are nourished, hydrated, etc. — any moderate intensity movements...",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
    "id": "b35a5b45",
    "title": "Patients urged to check and return recalled Arya Enalapril blood-pressure medicine",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWpJS0ZISU1EelpBeXR0N1JQeVNjVkp0ejFjcVVjN2dfSVp4ZjEyNHRWWVJqSWFUZzE4dDVQTzk3Ympnd3VhclRzQ2NTdEUtOHZxbEJ1cUNqLXoySWZHdi1RUE1XUEtrMDNlS3BnT1dHbWcwOVl1eUtoN2hGbS10UF9sYTBFazNTaEFoTHA4d2d4cHZPellSSWJxX09mUEhuY3QyNkRCTmdjNDdpcEFsdlE1Y1RDd3A2M1pGWE9kZFFBQQ?oc=5",
@@ -1513,6 +1525,18 @@
    "summary": "",
    "topics": [
     "creatine"
+   ]
+  },
+  {
+   "id": "623cc2d2",
+   "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+   "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+   "date": "2026-12-29T16:35:00+00:00",
+   "source": "FDA recalls",
+   "category": "regulatory",
+   "summary": "Chagrin Falls, Ohio (December 28, 2026) – The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the...",
+   "topics": [
+    "recalls"
    ]
   },
   {
@@ -4566,29 +4590,9 @@
    "category": "pharma",
    "summary": "",
    "topics": []
-  },
-  {
-   "id": "9a916550",
-   "title": "AstraZeneca pens $440M licensing pact for SpliSense respiratory oligonucleotide",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkVTcnRQZ3FnYTZSanMxMl83am4zYkVqcHlFc2Q2WkxiQTJiMTdvcGxMYzA5NFBSVzItc2g3cmtJM09CTlF2NllQUzFKXy03Mldna1JBUVNYb3hla3JrcXBmUXUwSk9Fa25JTG1ma3JPSHZwci1wTmhWTnM2T1NZeHF0WnVoU3RkR3JSQ1FpWUhnNlY1MlhZb09IeFotQ3VRMk9LblhKMzk?oc=5",
-   "date": "2026-12-22T13:00:00+00:00",
-   "source": "Fierce Biotech (via Google News)",
-   "category": "pharma",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "19b3150c",
-   "title": "Chemi gains first EU Novel Food authorization for alpha-GPC",
-   "link": "https://www.nutraingredients.com/Article/2026/12/22/chemi-secures-first-eu-novel-food-authorization-for-alpha-gpc/",
-   "date": "2026-12-22T12:43:55+00:00",
-   "source": "NutraIngredients",
-   "category": "news",
-   "summary": "Chemi S.p.A. has secured the first EU Novel Food authorisation for Alpha-GPC, allowing its AlphaSize ingredient to be marketed across all 27 EU Member States, with five years of data protection until January 2032. The approval is...",
-   "topics": []
   }
  ],
- "itemCount": 2084,
+ "itemCount": 2052,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4612,7 +4616,7 @@
    "category": "news",
    "ok": true,
    "items": 30,
-   "new": 2
+   "new": 0
   },
   {
    "name": "SupplySide Supplement Journal",
@@ -4634,57 +4638,64 @@
    "name": "Google News: nutraceutical trends",
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 37,
-   "new": 2
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 65,
-   "new": 2
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: gut health",
    "url": "https://news.google.com/rss/search?q=gut+health+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 100,
-   "new": 3
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: creatine",
    "url": "https://news.google.com/rss/search?q=creatine+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 67,
-   "new": 1
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: magnesium",
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 38,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: collagen",
    "url": "https://news.google.com/rss/search?q=collagen+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 61,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: GLP-1 supplements",
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 59,
-   "new": 4
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "BioPharma Dive",
@@ -4708,7 +4719,7 @@
    "category": "pharma",
    "ok": true,
    "items": 20,
-   "new": 4
+   "new": 0
   },
   {
    "name": "Pharmaceutical Technology",
@@ -4716,15 +4727,16 @@
    "category": "pharma",
    "ok": true,
    "items": 10,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News: Fierce Pharma / Fierce Biotech",
    "url": "https://news.google.com/rss/search?q=site%3Afiercepharma.com+OR+site%3Afiercebiotech.com+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "pharma",
-   "ok": true,
-   "items": 100,
-   "new": 0
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "FDA press releases",
@@ -4740,23 +4752,25 @@
    "category": "regulatory",
    "ok": true,
    "items": 20,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News: SAHPRA",
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
-   "ok": true,
-   "items": 56,
-   "new": 7
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: supplements South Africa",
    "url": "https://news.google.com/rss/search?q=supplements+South+Africa+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "sa",
-   "ok": true,
-   "items": 59,
-   "new": 1
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Health-e News",
@@ -4790,7 +4804,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "HTTP 429"
   },
   {
    "name": "Reddit r/Supplements",
@@ -4825,7 +4839,7 @@
    "category": "social",
    "ok": true,
    "items": 15,
-   "new": 0
+   "new": 1
   }
  ],
  "summary": null
