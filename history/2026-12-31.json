@@ -1,23 +1,105 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T10:46:04.048171Z",
+ "generatedAt": "2026-12-31T18:41:48.521288Z",
  "generator": "local_scan.py",
  "recentDays": 3,
  "trends": [
   {
+   "id": "heart",
+   "label": "Heart health",
+   "group": "Health area",
+   "score": 126,
+   "direction": "up",
+   "growth": 3.73,
+   "recent": 16,
+   "baseline": 32,
+   "recentSources": 10,
+   "categories": [
+    "news",
+    "regulatory",
+    "social"
+   ],
+   "articles": [
+    {
+     "title": "Life-threatening health risks: Patients warned over recalled blood pressure medication",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTduTUZ2Q1NpbUl3RzBsVmpuU01LVlBVdTJhbDlvWDlsN040MzkxY3VQcV9wQ1E5bXBsR0dVN3Foc1VGNjZGYjB1a3V6WElBY3BRNHNVYzlmTTdqZnMwTWJacXFkeTJKaWxrWGFUekNyYS1tN05KczBDUkpKdDVfcVU5aXdTNlRmb2RnTGlIb2xwUmtLQ0RSNGJDT0l6NjZDQkdWaVFFYU5DQVlPV2dmRDRPQkJmcFdYRTdGMGxKTjBscjgydm9qR0V3?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-31T15:04:23+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Arya Pharma launches internal investigation into recalled blood pressure pills",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1ZHMGhreTU0ekgwWWNyekIwa3JMbVpidkRfR3F4V3FremxlX0ZGUzRXZm5la284VHh6UFZfemYyUzFNY01RdVgtSlRrdzhDWU1uNDZVZkhqcmlPcTc4Y29McVhHOWdaZnFzNG81UmlUTUI2cVJtVTQ1dTBBNVhRb1lHdk5BMkh6Z2tDMUdRVFkySWVLNXNqaFhuX2VzdVNHUURHZGtmYWxTdGRrTWtV?oc=5",
+     "source": "Johannesburg Sunday World (via Google News)",
+     "date": "2026-12-31T12:57:43+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Probiotic boosts effect of common blood pressure drug in rat study",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUZXb2wtanItc3ZGTUwzbWNXR25aWXYyZnhtU210dmF6cTI0eUZDcU1LLXA5SkVjYmljeVZJT3hMVE9Ddm52SVEydmVwOHd4cFFnN184SkV0Wm5oZlc5LVhpNDRZV3ZucnJkUnp4QmlKV0hzX2dTaFJiWVZrR1dHNnZNeUg3WXdxc3NyeUltTU9tMjFsM1JLVA?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-31T09:21:59+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0J2aHhRRjFjak1WaUZuSlliWUZ3ZGQzbFQ5MVJvSmxwaTE3N0ZidnpreVJDMkxHU0huM1AxYXd3d0ZvMFpWd1hKNHk3ZmEwejB6c1VWR25QM1JDLVBjSVc4LThRWmxGcUpCOFZNTVc1WGw3a1VaWndPdHRYaFJ4aFdVY1BOSVp5WWh1ZUVzcFYxOFRxckhSRThXTXlBSlVLam5penNIcTRrWXp6cUd5R1BqcHhSNFF1M1VUV3RuQm5RZ0lITDNUbjVYOGg?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-30T15:29:14+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "EFF demands criminal action against Arya Pharma over dodgy blood pressure pills",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaEM3MDM5ZmRGTGFSYTByVTJRUXhTS2o5eGdObG9KdWpsZlAzZmZVNWdUcnV5NGNjdldZTFh3UUZMQ3p1a0Ezd1d2Tkt5eEs2SmZ2MEc5eG5LLU4yMkV4OGNmcmM4TDl2TGY1bXlIYU5JaGdaNFBlSURsbC1scC0wdWt2TUYyYmlNZFZJaVBmZDQ5cFJRSEdCZDBRTVZtZ25Pb2tldG5La2xHOGZOSXJpYQ?oc=5",
+     "source": "Johannesburg Sunday World (via Google News)",
+     "date": "2026-12-30T14:35:41+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "SAHPRA recalls Arya blood pressure medication over safety and quality concerns",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRE9JUVhxVlBJX054UldVTm9pVHZRblE5X01TamFNWW5maGFHTlB6OEJBU1NzSm5KVXpKaVhVczVXWlpNZjFRbWFkaHloVTkxai1TTDJ2dXZBOGNTdlFnQVNSSXcxckotOHdlTEVfUDVmUjg2TlM2OVY4UzRYNERFVEJyd042X1RtZHdGT0ZVaTlKbnpvaE9aNGlsTUFNZ1FkWkZ3Vy1kekZlNEZGR3F4VjRpWQ?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-30T09:53:17+00:00",
+     "category": "regulatory",
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "recalls",
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
-   "score": 114,
+   "score": 111,
    "direction": "up",
-   "growth": 3.41,
-   "recent": 24,
-   "baseline": 57,
-   "recentSources": 15,
+   "growth": 3.18,
+   "recent": 23,
+   "baseline": 59,
+   "recentSources": 14,
    "categories": [
     "regulatory"
    ],
    "articles": [
+    {
+     "title": "Life-threatening health risks: Patients warned over recalled blood pressure medication",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTduTUZ2Q1NpbUl3RzBsVmpuU01LVlBVdTJhbDlvWDlsN040MzkxY3VQcV9wQ1E5bXBsR0dVN3Foc1VGNjZGYjB1a3V6WElBY3BRNHNVYzlmTTdqZnMwTWJacXFkeTJKaWxrWGFUekNyYS1tN05KczBDUkpKdDVfcVU5aXdTNlRmb2RnTGlIb2xwUmtLQ0RSNGJDT0l6NjZDQkdWaVFFYU5DQVlPV2dmRDRPQkJmcFdYRTdGMGxKTjBscjgydm9qR0V3?oc=5",
+     "source": "IOL (via Google News)",
+     "date": "2026-12-31T15:04:23+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
+    {
+     "title": "Arya Pharma launches internal investigation into recalled blood pressure pills",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1ZHMGhreTU0ekgwWWNyekIwa3JMbVpidkRfR3F4V3FremxlX0ZGUzRXZm5la284VHh6UFZfemYyUzFNY01RdVgtSlRrdzhDWU1uNDZVZkhqcmlPcTc4Y29McVhHOWdaZnFzNG81UmlUTUI2cVJtVTQ1dTBBNVhRb1lHdk5BMkh6Z2tDMUdRVFkySWVLNXNqaFhuX2VzdVNHUURHZGtmYWxTdGRrTWtV?oc=5",
+     "source": "Johannesburg Sunday World (via Google News)",
+     "date": "2026-12-31T12:57:43+00:00",
+     "category": "regulatory",
+     "summary": ""
+    },
     {
      "title": "Highest risk level recall: Patients urged to return and replace Arya Enalapril blood-pressure medicine",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNblB5aTBodDBGNFdfaFBpWXJXdHJkb0VDWVY1YVY5WVFOT0Fqai1KX3paMTJLeld2YVp2STJJRXlLYzVIZzVPYTdQNVRmZy1SaUpSLXFtbnhYVmk3WEFXSmEwUTR2czUyMXhaOXJXRC05ME50TEhLdjNWMlcxYmhCTy1CakF6QXItRzN0VEdYc05kNWRkbWo1T0lpdGpnOUMycXpmUHZiVWVMV29QZzBqekhVUHRKbnNDVGJUUEt3TVlEcEVrd1piY3dlZmV1djV4b2tFUmJUdXlqaGtR?oc=5",
@@ -49,87 +131,6 @@
      "date": "2026-12-30T15:29:14+00:00",
      "category": "regulatory",
      "summary": ""
-    },
-    {
-     "title": "Patients urged to check and return recalled Arya Enalapril blood-pressure medicine",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWpJS0ZISU1EelpBeXR0N1JQeVNjVkp0ejFjcVVjN2dfSVp4ZjEyNHRWWVJqSWFUZzE4dDVQTzk3Ympnd3VhclRzQ2NTdEUtOHZxbEJ1cUNqLXoySWZHdi1RUE1XUEtrMDNlS3BnT1dHbWcwOVl1eUtoN2hGbS10UF9sYTBFazNTaEFoTHA4d2d4cHZPellSSWJxX09mUEhuY3QyNkRCTmdjNDdpcEFsdlE1Y1RDd3A2M1pGWE9kZFFBQQ?oc=5",
-     "source": "The Mercury.co.za (via Google News)",
-     "date": "2026-12-30T14:03:02+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "SAHPRA recalls Arya blood pressure medication over safety and quality concerns",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRE9JUVhxVlBJX054UldVTm9pVHZRblE5X01TamFNWW5maGFHTlB6OEJBU1NzSm5KVXpKaVhVczVXWlpNZjFRbWFkaHloVTkxai1TTDJ2dXZBOGNTdlFnQVNSSXcxckotOHdlTEVfUDVmUjg2TlM2OVY4UzRYNERFVEJyd042X1RtZHdGT0ZVaTlKbnpvaE9aNGlsTUFNZ1FkWkZ3Vy1kekZlNEZGR3F4VjRpWQ?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-30T09:53:17+00:00",
-     "category": "regulatory",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "label": "Heart health",
-   "group": "Health area",
-   "score": 110,
-   "direction": "up",
-   "growth": 3.38,
-   "recent": 14,
-   "baseline": 31,
-   "recentSources": 10,
-   "categories": [
-    "news",
-    "regulatory"
-   ],
-   "articles": [
-    {
-     "title": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0J2aHhRRjFjak1WaUZuSlliWUZ3ZGQzbFQ5MVJvSmxwaTE3N0ZidnpreVJDMkxHU0huM1AxYXd3d0ZvMFpWd1hKNHk3ZmEwejB6c1VWR25QM1JDLVBjSVc4LThRWmxGcUpCOFZNTVc1WGw3a1VaWndPdHRYaFJ4aFdVY1BOSVp5WWh1ZUVzcFYxOFRxckhSRThXTXlBSlVLam5penNIcTRrWXp6cUd5R1BqcHhSNFF1M1VUV3RuQm5RZ0lITDNUbjVYOGg?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-30T15:29:14+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "EFF demands criminal action against Arya Pharma over dodgy blood pressure pills",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaEM3MDM5ZmRGTGFSYTByVTJRUXhTS2o5eGdObG9KdWpsZlAzZmZVNWdUcnV5NGNjdldZTFh3UUZMQ3p1a0Ezd1d2Tkt5eEs2SmZ2MEc5eG5LLU4yMkV4OGNmcmM4TDl2TGY1bXlIYU5JaGdaNFBlSURsbC1scC0wdWt2TUYyYmlNZFZJaVBmZDQ5cFJRSEdCZDBRTVZtZ25Pb2tldG5La2xHOGZOSXJpYQ?oc=5",
-     "source": "Johannesburg Sunday World (via Google News)",
-     "date": "2026-12-30T14:35:41+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "SAHPRA recalls Arya blood pressure medication over safety and quality concerns",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRE9JUVhxVlBJX054UldVTm9pVHZRblE5X01TamFNWW5maGFHTlB6OEJBU1NzSm5KVXpKaVhVczVXWlpNZjFRbWFkaHloVTkxai1TTDJ2dXZBOGNTdlFnQVNSSXcxckotOHdlTEVfUDVmUjg2TlM2OVY4UzRYNERFVEJyd042X1RtZHdGT0ZVaTlKbnpvaE9aNGlsTUFNZ1FkWkZ3Vy1kekZlNEZGR3F4VjRpWQ?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-30T09:53:17+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "Urgent Medication Recall: SAHPRA Pulls Arya Enalapril Used for High Blood Pressure and Heart Failure",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm05X09hOFV3SHVSdGRjYThsMVZWeGFzVzZDbExxeGpMYnNJYkNjVEVMY2JqbjJfbTJhbEg2UTRKMkpNTk9EZjl0WWNkVEpucFRzeWZEaGlzbEQwMEtEN0hlRnV3VkhwY0I1QmoxR3NSQjFjXzQ1eTlUaWlSYVpBeDdZTElRLWd2ZmNlUjc2T1pFSXhIdkc0TGszZjQwM25hMS1OaGZrN0NJVngtNVBWVlY1eGJ2c0ZtSi0tVU1QdGFwX1Vp?oc=5",
-     "source": "Free State Central News (via Google News)",
-     "date": "2026-12-30T07:49:30+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "Patients urged to return Arya Pharma blood pressure medication after expanded recall",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXEwUUxvT2dEX3FNNU1rX3d6Z2RhTzNGd3dqQjRYckQzMXFzd1MtOGRYVVNEMFp2NzZybnMtY1FRN1lZVElIRmJROW1QRkhLY0pJNkRWUXFmMnlrcEtTLXBhMlZ3Zzd6OGtCVE91TTV0eHFRcmNmWU5hanpyWWhsUUgybllsWnl0VDVkV2c0QThKU0ZqbnVBcjZ6SVFrOHNZV1IyNW92R0Y2RW1HY2dpYk5kQTIwUGJWblNNbUpHRnQ2amxoRGpuczJ4SndBQmxnTXow?oc=5",
-     "source": "IOL (via Google News)",
-     "date": "2026-12-30T06:26:44+00:00",
-     "category": "regulatory",
-     "summary": ""
-    },
-    {
-     "title": "Sahpra Recalls Falsified Arya Blood Pressure and Heart Pills",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMm5OWlhuMGhzVlNmdnRKRDFRTlFueVNJbkJXWm9aQ05xUmNKdFBPMzJHRFlyNUlESVh1TThhdHp1MG9ucWJ2VkdwZHVROGQ3SmNDbzVVUkVfc2JueHIxS0t2VHNNNGQ0b1o0Yy1LR2oxSTJpcC1RSTdrM0pfcTlyS18zNjRZdUYxQ0dLbjhRbk1weWhIbnJjcUVYSk12WnUyMmpoRWFYLXlMQ2hLekxPTHpjdWttRzVwdWViblZCLVREdw?oc=5",
-     "source": "Business explainer (via Google News)",
-     "date": "2026-12-29T20:37:59+00:00",
-     "category": "regulatory",
-     "summary": ""
     }
    ]
   },
@@ -137,12 +138,12 @@
    "id": "sahpra",
    "label": "SAHPRA & SA regulation",
    "group": "Regulatory",
-   "score": 105,
+   "score": 98,
    "direction": "up",
-   "growth": 4.03,
-   "recent": 12,
-   "baseline": 20,
-   "recentSources": 11,
+   "growth": 3.6,
+   "recent": 11,
+   "baseline": 21,
+   "recentSources": 10,
    "categories": [
     "regulatory"
    ],
@@ -198,62 +199,14 @@
    ]
   },
   {
-   "id": "kids",
-   "label": "Kids & infant",
-   "group": "Health area",
-   "score": 54,
-   "direction": "up",
-   "growth": 2.37,
-   "recent": 4,
-   "baseline": 10,
-   "recentSources": 4,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "PharmaTher receives FDA rare pediatric disease designation",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUFjdlp4YmJxcEsxX0RQSnB2cWQxYWdhRS11eXVtRlpoQnZWS0d3U3hQM3pGbUlHN0hIdmtZcnlYcFpiUEI2ZXVtQ2xUdlROeXNxcUtDV2Y4eEhteDR4Skh5eFROMnVJUWhId1Z2bVhmZzdYMFlCQmo0bGZRSVVaWWZRWS1QdHBrM0U2LUdqVnQ2Z9IBlwFBVV95cUxNeWJnZy04YXBNX2c0S2sxZmxHR3hrVnlVWGc3TUNUYjA5c19iWUMybHdJaWlXWnRkX2hTT2FBQWxxOFhRcGhCc21YT2xmU3o4dkF2ZVpERjJEWlNBeUM4TS1teDl0ekRfRGQ4TlZhcEttYUVKMVdqRmF3bFdUUzdEY19KNUFhbFNVcnNuV0Z0azdIU3JPWTlj?oc=5",
-     "source": "VoxelMatters (via Google News)",
-     "date": "2026-12-29T10:46:43+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "PharmaTher Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency and Provides Corporate Update",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkllQTg2NVNjMENmZlFrcERkdmlBUVJzV1NTckx4emR2Y2tIaDMzRk1MbWxidGNIZGV6WFBQM1NVMFh4VzJVTmJ3eWc3VFhjOFg0Rm9iVkVUYVM0VUR0YkFnZEhvRlRST0l1VFhESFNjTGJWRlFETE5QVnR4eHhfMkdiODBrbjItUEQ1dXdWTUZRZmFHSzNlOHFEbU5ROHRCaWswT3o4TVVOU3pGWk5vY2lPX3FsMFJGS05jZ3hHNnFRSEctMjdBbDlqMEwwUzdQbVprNW84bnRwRDdFZ25BT2JGTWg4MzNyZFhyUGhBdUw1c3dRSHlwWk0tcGFMdFV1ZkZ3NC1jVQ?oc=5",
-     "source": "TMX Newsfile (via Google News)",
-     "date": "2026-12-28T13:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "PharmaTher Gets FDA Rare Pediatric Designation for Creatine",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXUwc0UtanVvZTRReWpMbm5DeFZVUFRMdXhoc0xHbFVoeWItRG00QXZ4OE1WVnB4aUl5RTVXN3FWY2VPN05FZndmbkctXzdDY3RRdXF6UjZHdXpESmJkYVBfUVc2NGpGU3ZEdDFnU0I1ZmZuU3BQWEtMeGFEZkYtWnAwdXRGREhsM3p0eWdLcV9lcVNlZGZIMTRyT1VRRFlGS3B3SGNpdTBtc0xUMEY1Umc4T3ZSOHBuSWJZ?oc=5",
-     "source": "StockTitan (via Google News)",
-     "date": "2026-12-28T13:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "PharmaTher (PHRM) Receives FDA Rare Pediatric Disease Designation for Creatine Monohydrate in GAMT Deficiency",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM0JERlI1aVVGLVNrNU5qN0lVWnpCSWg4c0NoVklwcV9tMmJGRUFJY09FRGtIMUo0QWJHRWR1VWdqR2hpQUVNamVCdXY2ZFN2Q2lPdHhmdC0wLWNYaG1SNnVHMVprckFLcGtpNFZoblNBc09rYWJzY2J5WURucThTQ3dMemoySV9hUmNpcnBoZWstaVh5VGROQWJZODVlUVoyNV81NEVXNVRaNDF4U2RKRzZhYTRnLU5aejJKanl5UU9MM1FkSGNrVlh5cG1pTzBzcWVWUUdlaVdXa3RmOGc?oc=5",
-     "source": "kalkine.ca (via Google News)",
-     "date": "2026-12-28T13:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "sports",
    "label": "Sports nutrition",
    "group": "Health area",
-   "score": 37,
+   "score": 28,
    "direction": "flat",
-   "growth": 1.0,
-   "recent": 7,
-   "baseline": 63,
+   "growth": 0.85,
+   "recent": 6,
+   "baseline": 65,
    "recentSources": 6,
    "categories": [
     "news",
@@ -307,70 +260,6 @@
      "date": "2026-12-30T17:31:19+00:00",
      "category": "social",
      "summary": "If you experience low motivation to exercise, to study, focus etc. the information in this post will help. Assuming you’ve been sleeping reasonably well, that you are nourished, hydrated, etc. — any moderate intensity movements..."
-    }
-   ]
-  },
-  {
-   "id": "creatine",
-   "label": "Creatine",
-   "group": "Ingredient",
-   "score": 34,
-   "direction": "flat",
-   "growth": 0.82,
-   "recent": 11,
-   "baseline": 123,
-   "recentSources": 11,
-   "categories": [
-    "news"
-   ],
-   "articles": [
-    {
-     "title": "Collagen, creatine, CBD — the rise of the ‘supplement junkie’",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjNNUXVGbnM5N3BWbV9VbmdSOVJoYVJraW80VklKZXJMeXJMQnVza3pRaEtVcEtLOWFoSDFJSmlGa2FKdVNMTS05LUI1UWFybF9TVDVtcF9JZWxaMExHXzl6NzkzTFZWMXZkRnBsa1VnN1RBX2tzU1ZkUHVPc1FRc2lqcXZ5NFA1Qzg2UFkzQTUxV0E0QzlVcnlMMVgwcEZzbUdlcTZKVGJmSnluSm5mUGpzdw?oc=5",
-     "source": "The Times (via Google News)",
-     "date": "2026-12-31T05:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Quince Creatine Review (2026): RD Reviewed",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V1lIU2dwVEJmMmU0NG5sQjM5d2kxS2Y2dkJxVk5xMVVpWEM3dTFUdHhiSVBpT1ZRSTk3eld0X25iTE9qNkdzV0FPN25VS2pmbEVKS2RPZmhyVGZlSmRXYg?oc=5",
-     "source": "Fortune (via Google News)",
-     "date": "2026-12-30T12:59:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Protein, Creatine & Peptides Headline Vitamin Shoppe’s Wellness Trends to Watch",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1owbHlpczg1R1ZMX2ZxZTZxQzBZZmlNUDZpNGpST1NfcVFGRG1sdENuWUVyMnk0YUk2aEVfMWFuWXAzNVVmQzV2Sk5QenIyaTM4SVhuQzRQci10ZFhxZmczTlh3X21lVlJjYXVjT3JZMlVzWWVoOVZTVjZGWU4yU0VLRUtEVnp4UjRodkpneGlla3dLd09oWm4wMG53OWZUQzRr?oc=5",
-     "source": "Athletech News (via Google News)",
-     "date": "2026-12-29T16:55:44+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
-     "source": "Health.com (via Google News)",
-     "date": "2026-12-29T13:51:06+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Creatine Is Everywhere, Everyone’s Taking It, and Things Are Getting Weird",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlQ2emo4LUZvam90SHdLa3F0YVNXTkIzQUVoeEs4QVVtZEdicnU4b003V3g4VGxSVEo1NzBxbEdURjNBZFdkQ2xwVy1UUFZFbl9jbTZGZ1JRNHZtNHk3b2ZxanpZN0p6S09PdDRTV3dSdXRFeWRwZy00QmRBUHFLQWJlbmx5Y2R5Y1pfaUV6UDY?oc=5",
-     "source": "Women's Health (via Google News)",
-     "date": "2026-12-29T12:00:00+00:00",
-     "category": "news",
-     "summary": ""
-    },
-    {
-     "title": "Brain Health in 2026: Why Memory Is No Longer the Whole Story for Cognition Supplements",
-     "link": "https://www.nutritionaloutlook.com/view/brain-health-2026-why-memory-no-longer-whole-story-cognition-supplements",
-     "source": "Nutritional Outlook",
-     "date": "2026-12-29T11:00:00+00:00",
-     "category": "news",
-     "summary": "A look back at the year's developments in brain health, from butyrate and magnesium trials to cautious takes on creatine and nutrition guidance."
     }
    ]
   },
@@ -471,34 +360,66 @@
    ]
   },
   {
-   "id": "joints",
-   "label": "Joints & mobility",
-   "group": "Health area",
+   "id": "creatine",
+   "label": "Creatine",
+   "group": "Ingredient",
    "score": 15,
-   "direction": "up",
-   "growth": 1.8,
-   "recent": 2,
-   "baseline": 6,
-   "recentSources": 1,
+   "direction": "down",
+   "growth": 0.6,
+   "recent": 8,
+   "baseline": 126,
+   "recentSources": 8,
    "categories": [
-    "social"
+    "news"
    ],
    "articles": [
     {
-     "title": "YOUR FASCIA IS A MAP OF YOUR MOVEMENT HISTORY & YOU CAN CHANGE IT TO ACHIEVE BETTER MOBILITY",
-     "link": "https://www.youtube.com/shorts/trXk1LZVaL0",
-     "source": "YouTube: Andrew Huberman (example channel)",
-     "date": "2026-12-28T19:33:18+00:00",
-     "category": "social",
-     "summary": "In the episode, I explain the biology of fascia, the connective tissue network that is essential to how you move, feel and perform. I discuss how fascia adapts to your movement patterns and how training the fascial system with simple..."
+     "title": "Collagen, creatine, CBD — the rise of the ‘supplement junkie’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjNNUXVGbnM5N3BWbV9VbmdSOVJoYVJraW80VklKZXJMeXJMQnVza3pRaEtVcEtLOWFoSDFJSmlGa2FKdVNMTS05LUI1UWFybF9TVDVtcF9JZWxaMExHXzl6NzkzTFZWMXZkRnBsa1VnN1RBX2tzU1ZkUHVPc1FRc2lqcXZ5NFA1Qzg2UFkzQTUxV0E0QzlVcnlMMVgwcEZzbUdlcTZKVGJmSnluSm5mUGpzdw?oc=5",
+     "source": "The Times (via Google News)",
+     "date": "2026-12-31T05:00:00+00:00",
+     "category": "news",
+     "summary": ""
     },
     {
-     "title": "Improve Fascia for Health, Mobility & Pain Relief",
-     "link": "https://www.youtube.com/watch?v=B4dLttZy77I",
-     "source": "YouTube: Andrew Huberman (example channel)",
-     "date": "2026-12-28T13:00:22+00:00",
-     "category": "social",
-     "summary": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can..."
+     "title": "Quince Creatine Review (2026): RD Reviewed",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V1lIU2dwVEJmMmU0NG5sQjM5d2kxS2Y2dkJxVk5xMVVpWEM3dTFUdHhiSVBpT1ZRSTk3eld0X25iTE9qNkdzV0FPN25VS2pmbEVKS2RPZmhyVGZlSmRXYg?oc=5",
+     "source": "Fortune (via Google News)",
+     "date": "2026-12-30T12:59:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Only a Handful of Creatine Supplements Are Worth Your Money. Which One Are You Taking?",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TzBmN0tfVXFnM1dJbDljemlfOW9XdUZEREQ1UGVfVm9jUFVlMllPaFZtaTFQdFdwbzJhcUZXRjNyMnEyTVpnZFFaMmJBOVZ4TWZkamdxeExUQldkY2s3Mm9hQzFST29jQzg0STRUYk9sMDF6RktZVEhRSkdTUQ?oc=5",
+     "source": "Men's Health (via Google News)",
+     "date": "2026-12-29T19:11:00+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Protein, Creatine & Peptides Headline Vitamin Shoppe’s Wellness Trends to Watch",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1owbHlpczg1R1ZMX2ZxZTZxQzBZZmlNUDZpNGpST1NfcVFGRG1sdENuWUVyMnk0YUk2aEVfMWFuWXAzNVVmQzV2Sk5QenIyaTM4SVhuQzRQci10ZFhxZmczTlh3X21lVlJjYXVjT3JZMlVzWWVoOVZTVjZGWU4yU0VLRUtEVnp4UjRodkpneGlla3dLd09oWm4wMG53OWZUQzRr?oc=5",
+     "source": "Athletech News (via Google News)",
+     "date": "2026-12-29T16:55:44+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "6 Supplements That Help Build Muscle Besides Creatine, According to a Pharmacist",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazVyY21sdzhGVjVEc2l6MmJGOWdUMXFpU2NDMHlIWjNzZ0JNb0d1ajRGSUM3WUplNlU4bHBlZXlaQVM2YWRGbHhjWGpSSUZqT2dBemJpTnljVFVMQjZMMkEzUll5alR1TUh1YWJMZkZ0WVFNZXpsSWpjcjh1TzV6cllSaGdxMHVzazJJ?oc=5",
+     "source": "Health.com (via Google News)",
+     "date": "2026-12-29T13:51:06+00:00",
+     "category": "news",
+     "summary": ""
+    },
+    {
+     "title": "Creatine Is Everywhere, Everyone’s Taking It, and Things Are Getting Weird",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlQ2emo4LUZvam90SHdLa3F0YVNXTkIzQUVoeEs4QVVtZEdicnU4b003V3g4VGxSVEo1NzBxbEdURjNBZFdkQ2xwVy1UUFZFbl9jbTZGZ1JRNHZtNHk3b2ZxanpZN0p6S09PdDRTV3dSdXRFeWRwZy00QmRBUHFLQWJlbmx5Y2R5Y1pfaUV6UDY?oc=5",
+     "source": "Women's Health (via Google News)",
+     "date": "2026-12-29T12:00:00+00:00",
+     "category": "news",
+     "summary": ""
     }
    ]
   },
@@ -508,9 +429,9 @@
    "group": "Ingredient",
    "score": 10,
    "direction": "flat",
-   "growth": 0.81,
+   "growth": 0.82,
    "recent": 5,
-   "baseline": 58,
+   "baseline": 57,
    "recentSources": 4,
    "categories": [
     "news"
@@ -559,51 +480,35 @@
    ]
   },
   {
-   "id": "prebiotics",
-   "label": "Prebiotics & fibre",
+   "id": "probiotics",
+   "label": "Probiotics",
    "group": "Ingredient",
-   "score": 4,
-   "direction": "flat",
-   "growth": 0.93,
-   "recent": 2,
-   "baseline": 20,
-   "recentSources": 2,
+   "score": 9,
+   "direction": "down",
+   "growth": 0.66,
+   "recent": 6,
+   "baseline": 87,
+   "recentSources": 6,
    "categories": [
     "news"
    ],
    "articles": [
     {
-     "title": "Performance Lab Prebiotic Review (2026)",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93a0NlNWRrYzJMMjRLam1Td3EzVmVPanN1WjBIb1NES1ZNVEpOWmVGQWU5ZnNXYXNTLThPc0pQVFN2bGxWREVyMnVqSk1NZmhONVVMTFc4NlJuclF1VjlQTDVIYTk1TzBKWHl4d3hfNA?oc=5",
-     "source": "Fortune (via Google News)",
-     "date": "2026-12-29T12:59:00+00:00",
+     "title": "Bifidobacterium Strain Cultures Market Demand Advances Toward 2035 as Gut-Health Formulations Expand",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjZfTV83dWtSVTNPUkhQZEpPV1J4blZZY196NXZBS3lYNExyc21QZnlsZ3pSQXZ3WEVhQ0U3S09WMU1tRFhOalY3S08yMlhJcVJPWUJ6NUs3QWhKampzTzNuOThUclNwcENPdTBfSUM3cHowOUY2eHFDckF4ZDlRUUZ2OGE4SlB5bEJ6LVVmMVR1bU9BbnJuVEY0TVNJQVBLX3JkWDgwMjd1LVNKdkNqQm9UdG1wNXRwRU52V1VKUDFERlhoaWxZOUFR?oc=5",
+     "source": "IndexBox (via Google News)",
+     "date": "2026-12-31T13:36:21+00:00",
      "category": "news",
      "summary": ""
     },
     {
-     "title": "Doctor explains if one can take psyllium husk every night: How it works, amount of water needed and who should avoid | Health",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMlpneDBhcHM4QWxqTkxGWlEzS3JkSGpUNC0tUTI4emxTYk1ESXdjVDEtSDc4WlZJNVJoRlhPbDBKbXBrT05OWXVITTlhMUxDNDJTbEFiaDRRd2lWbjlITy1FNURubW1fV2N5c3hNQVRVcGQ2akdyNGtvck0tOFZ2TUxPSWdoR3o2V00zZkI3THV6NU9ZRzNoWWZpSUN6Wk5CdzFuTjdXRXluNllzenRadTE4dWxtaC1DdXVOZ3VubDRjT21KVmRjMVM2WldLTmFrLXhaNVptTGN5NnhHZWFVd2pSeGt6eTBzS1Vabk55RlhuSi13Njlray02V0k3anByelhzUXUta1RURXBybVFhUNIBlgJBVV95cUxNQ1N2T3I0REpjSHk2cS1EVVRzT1FJWDViVUNsVkdRbzdnaE5ZOFpWZ0dhTHRyQ3hxOGV1QzZCUzRBcUVpM0g2RTZRelBOakVCNl94Uk05a0lGMzg5QjJ6RkFocnR1SUVqc21Mdkp1cUpLVXRoclVzLTdXSjlNLXlxRzZTNnpRSVlLX2M5RXJNZF8tSEd2VVcwZl9TQ1lpYnZzbGthdlZkc0l6YXNEWTdMOHJBQmpyOVVLY2Ffdlp0b1oyWldnbGVEWmhOamtsaGw1WEhNNWxjT2czUTVXLVpueXF4NHVsVlB2LWxOeDdJaVY1SjRDdV9HYURXWUlHX3NpNFdoNUJnQUlJbEk4LWtTWS02SHVkdw?oc=5",
-     "source": "Hindustan Times (via Google News)",
-     "date": "2026-12-28T14:00:04+00:00",
+     "title": "Probiotic boosts effect of common blood pressure drug in rat study",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUZXb2wtanItc3ZGTUwzbWNXR25aWXYyZnhtU210dmF6cTI0eUZDcU1LLXA5SkVjYmljeVZJT3hMVE9Ddm52SVEydmVwOHd4cFFnN184SkV0Wm5oZlc5LVhpNDRZV3ZucnJkUnp4QmlKV0hzX2dTaFJiWVZrR1dHNnZNeUg3WXdxc3NyeUltTU9tMjFsM1JLVA?oc=5",
+     "source": "Nutraceutical Business Review (via Google News)",
+     "date": "2026-12-31T09:21:59+00:00",
      "category": "news",
      "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "probiotics",
-   "label": "Probiotics",
-   "group": "Ingredient",
-   "score": 0,
-   "direction": "down",
-   "growth": 0.57,
-   "recent": 5,
-   "baseline": 86,
-   "recentSources": 5,
-   "categories": [
-    "news"
-   ],
-   "articles": [
+    },
     {
      "title": "Purple Labs Healthcare Gives ChildFund Korea 500 Probiotic Products Worth 22 Million Won",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40RFZLOFZDNzgxVWV2LXhRNWdvOGQ3YkYyQWtzQThIdlpGT3hLWW9uck9zd0hKc3M3UTZqVmNoOGtKMkIyMHlWSkxJSzNRSGV0MDZHUTBnLWc?oc=5",
@@ -635,14 +540,6 @@
      "date": "2026-12-29T06:13:56+00:00",
      "category": "news",
      "summary": ""
-    },
-    {
-     "title": "Probiotic Spore Formulations Market Demand Rises Toward 2035 as Shelf-Stable Formats Gain Ground",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTlQQlVyUGRNejhTVnBnTGZTVkJPQVBXSXZvV2dXX09kRkpLaEc1blNhcG1mNXZZXzM3MHZJMEktSnZEd0dBZDFEOXk1ckdUbUJ3U25UVWR1S2tBcGl5YnNpSFhqelpmdnp4ZUVhY1dCY0hvNmpmdVM1ME9VVV96aFZFZk9rWlRYM0RJZ09lVlpSaHY4NGFzbXdnS2RiWjBnQjBOU2I0RkhZVVJ0LVkwNGhkeE9JYkJBN3ViR2NMVWs4N1JV?oc=5",
-     "source": "IndexBox (via Google News)",
-     "date": "2026-12-28T11:21:20+00:00",
-     "category": "news",
-     "summary": ""
     }
    ]
   },
@@ -654,7 +551,7 @@
    "direction": "down",
    "growth": 0.49,
    "recent": 4,
-   "baseline": 83,
+   "baseline": 82,
    "recentSources": 4,
    "categories": [
     "news"
@@ -700,9 +597,9 @@
    "group": "Topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.43,
+   "growth": 0.44,
    "recent": 4,
-   "baseline": 95,
+   "baseline": 93,
    "recentSources": 4,
    "categories": [
     "news"
@@ -743,33 +640,32 @@
    ]
   },
   {
-   "id": "powders",
-   "label": "Powders & drink mixes",
-   "group": "Format",
+   "id": "metabolic",
+   "label": "Blood sugar & metabolic",
+   "group": "Health area",
    "score": 0,
-   "direction": "down",
-   "growth": 0.63,
+   "direction": "flat",
+   "growth": 0.69,
    "recent": 2,
-   "baseline": 34,
+   "baseline": 30,
    "recentSources": 2,
    "categories": [
-    "news",
-    "sa"
+    "news"
    ],
    "articles": [
     {
-     "title": "Avocado Powder Market Size, Share & Growth, 2027-2036",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12LV9MaXRGX1M5Q1BFV1ItU29najNGNmhqSFYxa09rSXNOX3JnVzRmck9uRHBLXzNhVjVYUTZXaElXcGVLWFpFeEJJcTNsSUN5Z3BXU2NxYWZuUG14RzFYLVNQbmZTV3otdWdCUGJtTQ?oc=5",
-     "source": "SNS Insider (via Google News)",
-     "date": "2026-12-29T18:30:00+00:00",
-     "category": "sa",
+     "title": "Mantra Pill: A No-Nonsense Review of Metabolic Support and Real-World Results - View xs6KUz752",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXdoSks1YmRlMlZ1dnZqUlpxZklGdlJTWTNaRE5WTC1lWFZYWk1MbWEtMHVqQV9YWTdsWU1rbW90cFVYMXBkNWpUT0dqZEM2TGNfRkpLZTlFYTZ6WjZOeERqcDBMUElIM3Y1TThRdEdzd1Q4OHMtaDNOT0VoMlhkNkVYUllKMEN1S0pCR01ZTWp4Z05oRWFN?oc=5",
+     "source": "NTNU (via Google News)",
+     "date": "2026-12-30T18:12:46+00:00",
+     "category": "news",
      "summary": ""
     },
     {
-     "title": "The Best Greens Powders You'll Actually Want to Drink Every Day",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CV1pQWmxzbmpwNjNEazVpeWVmWXRQWDM1SHFRX19YUlBQc2xLeGx5a1RGWlFScUN4SnNXNkk0WXBVcTBQU3hmME5TeGgyX1BhVHY1enhvOFVHNmtsQ0xKWg?oc=5",
-     "source": "Bon Appétit: Recipes, Cooking, Entertaining, Restaurants | Bon Appétit (via Google News)",
-     "date": "2026-12-28T12:33:00+00:00",
+     "title": "Male Infertility May Increase Risk of Cancer, Diabetes, and More Years Later, Doctors Say",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkRZWXVFWTlDVFhFLTNXWWVKaHVoUEk3X2R3RzY2b01XM3dCTjZ5Q0J5Uk5QUXZHOWdldjRlVklZbkZjSVQ4Y3BXVDdmUEVUMzZabmR3ZXZ6a0xlY0RNbjR1QUh5QlpBMi1XVGFhZVBfa256Slh4MERESXZlZE9EM1dEbUIwdU00N0tSbk5tZFpJellITVY0VGhwNEhtRU1ubEh0cEMzZ3g?oc=5",
+     "source": "Prevention (via Google News)",
+     "date": "2026-12-29T12:08:49+00:00",
      "category": "news",
      "summary": ""
     }
@@ -779,7 +675,7 @@
  "phrases": [
   {
    "label": "blood pressure",
-   "score": 122
+   "score": 125
   },
   {
    "label": "patients urged",
@@ -794,8 +690,8 @@
    "score": 87
   },
   {
-   "label": "fda rare",
-   "score": 87
+   "label": "arya enalapril",
+   "score": 74
   }
  ]
 }
