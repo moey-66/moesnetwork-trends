@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:41:48.521288Z",
+ "generatedAt": "2027-01-01T00:28:26.620706Z",
  "generator": "local_scan.py",
  "windowDays": 30,
  "recentDays": 3,
@@ -85,7 +85,6 @@
     "social"
    ],
    "spark": [
-    1,
     0,
     0,
     1,
@@ -98,7 +97,8 @@
     8,
     7,
     5,
-    4
+    4,
+    0
    ],
    "examples": [
     {
@@ -123,11 +123,11 @@
    "label": "Recalls & safety alerts",
    "group": "Regulatory",
    "kind": "topic",
-   "score": 111,
+   "score": 109,
    "direction": "up",
-   "growth": 3.18,
-   "recent": 23,
-   "baseline": 59,
+   "growth": 3.0,
+   "recent": 22,
+   "baseline": 60,
    "mentions": 82,
    "sources": 34,
    "recentSources": 14,
@@ -135,7 +135,6 @@
     "regulatory"
    ],
    "spark": [
-    2,
     1,
     0,
     2,
@@ -148,7 +147,8 @@
     10,
     9,
     9,
-    4
+    4,
+    0
    ],
    "examples": [
     {
@@ -187,7 +187,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -198,6 +197,7 @@
     5,
     8,
     3,
+    0,
     0
    ],
    "examples": [
@@ -223,12 +223,12 @@
    "label": "Sports nutrition",
    "group": "Health area",
    "kind": "topic",
-   "score": 28,
+   "score": 29,
    "direction": "flat",
-   "growth": 0.85,
+   "growth": 0.86,
    "recent": 6,
-   "baseline": 65,
-   "mentions": 71,
+   "baseline": 64,
+   "mentions": 70,
    "sources": 47,
    "recentSources": 6,
    "categories": [
@@ -236,7 +236,6 @@
     "social"
    ],
    "spark": [
-    3,
     1,
     1,
     1,
@@ -249,6 +248,7 @@
     3,
     3,
     3,
+    0,
     0
    ],
    "examples": [
@@ -286,7 +286,6 @@
     "news"
    ],
    "spark": [
-    2,
     0,
     0,
     0,
@@ -299,6 +298,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -315,73 +315,22 @@
    ]
   },
   {
-   "id": "collagen",
-   "label": "Collagen",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 25,
-   "direction": "flat",
-   "growth": 0.91,
-   "recent": 7,
-   "baseline": 70,
-   "mentions": 77,
-   "sources": 61,
-   "recentSources": 6,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    0,
-    2,
-    3,
-    2,
-    4,
-    1,
-    4,
-    1,
-    2,
-    1,
-    2,
-    2,
-    2
-   ],
-   "examples": [
-    {
-     "title": "Liquid I.V. debuts Lychee with collagen and calcium in China",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54emxpa2ZueHRVM1lZcW0zNDdKTDhlVjd6ZjBFX0Y3TlJQcVV0Y0p4Q0lvN2JTY0dQVWJPN2QtNHRRTzRndlF5YmVYZGRrOFdOeWR5N3Zfdl9fQnlYRzlEOU5jMjRYS2tWc0hLb28wWnh0dw?oc=5",
-     "source": "Stack3d (via Google News)"
-    },
-    {
-     "title": "Collagen, creatine, CBD — the rise of the ‘supplement junkie’",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjNNUXVGbnM5N3BWbV9VbmdSOVJoYVJraW80VklKZXJMeXJMQnVza3pRaEtVcEtLOWFoSDFJSmlGa2FKdVNMTS05LUI1UWFybF9TVDVtcF9JZWxaMExHXzl6NzkzTFZWMXZkRnBsa1VnN1RBX2tzU1ZkUHVPc1FRc2lqcXZ5NFA1Qzg2UFkzQTUxV0E0QzlVcnlMMVgwcEZzbUdlcTZKVGJmSnluSm5mUGpzdw?oc=5",
-     "source": "The Times (via Google News)"
-    },
-    {
-     "title": "Emrald Labs Whey + Collagen Protein Complex packs 23g of protein",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYS1Rrb0ZnVTZqNVExLWFoZmVfZFRlS2JVLTBPcDNJZ0I0dVMwc1BIZTFlQXp3Wmg5ZUgwdl9zT1JfQkNhVzhmNjdtMjZvTkl4cWFzRVR6d3Z2LVdIVktnVzI0a2NDc1dSLXE0UWZUUFZMQXdMZkJULWxpMVpVVlE?oc=5",
-     "source": "Stack3d (via Google News)"
-    }
-   ]
-  },
-  {
    "id": "creatine",
    "label": "Creatine",
    "group": "Ingredient",
    "kind": "topic",
-   "score": 15,
-   "direction": "down",
-   "growth": 0.6,
-   "recent": 8,
-   "baseline": 126,
+   "score": 22,
+   "direction": "flat",
+   "growth": 0.67,
+   "recent": 9,
+   "baseline": 125,
    "mentions": 134,
-   "sources": 89,
-   "recentSources": 8,
+   "sources": 88,
+   "recentSources": 9,
    "categories": [
     "news"
    ],
    "spark": [
-    3,
     7,
     5,
     7,
@@ -394,9 +343,15 @@
     6,
     6,
     1,
-    1
+    2,
+    0
    ],
    "examples": [
+    {
+     "title": "Just Ingredients launches convenient sugarless Creatine Quick Stix",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVmpiQXoxUUdqQVhETDdqUnpVeTd3RDJQOHpRelpnVE5ISmtYaTd0RkVFU051emxsdHQ0Tm9Gd3pzMlRLU09jZFBBMUVjOEVzMG1xQXBRbFBFVHM5eDdBd1U1cFlubEZWbUFfbVoxTkNWVVZtdUVTSA?oc=5",
+     "source": "Stack3d (via Google News)"
+    },
     {
      "title": "Collagen, creatine, CBD — the rise of the ‘supplement junkie’",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjNNUXVGbnM5N3BWbV9VbmdSOVJoYVJraW80VklKZXJMeXJMQnVza3pRaEtVcEtLOWFoSDFJSmlGa2FKdVNMTS05LUI1UWFybF9TVDVtcF9JZWxaMExHXzl6NzkzTFZWMXZkRnBsa1VnN1RBX2tzU1ZkUHVPc1FRc2lqcXZ5NFA1Qzg2UFkzQTUxV0E0QzlVcnlMMVgwcEZzbUdlcTZKVGJmSnluSm5mUGpzdw?oc=5",
@@ -406,61 +361,6 @@
      "title": "Quince Creatine Review (2026): RD Reviewed",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V1lIU2dwVEJmMmU0NG5sQjM5d2kxS2Y2dkJxVk5xMVVpWEM3dTFUdHhiSVBpT1ZRSTk3eld0X25iTE9qNkdzV0FPN25VS2pmbEVKS2RPZmhyVGZlSmRXYg?oc=5",
      "source": "Fortune (via Google News)"
-    },
-    {
-     "title": "Only a Handful of Creatine Supplements Are Worth Your Money. Which One Are You Taking?",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TzBmN0tfVXFnM1dJbDljemlfOW9XdUZEREQ1UGVfVm9jUFVlMllPaFZtaTFQdFdwbzJhcUZXRjNyMnEyTVpnZFFaMmJBOVZ4TWZkamdxeExUQldkY2s3Mm9hQzFST29jQzg0STRUYk9sMDF6RktZVEhRSkdTUQ?oc=5",
-     "source": "Men's Health (via Google News)"
-    }
-   ]
-  },
-  {
-   "id": "magnesium",
-   "label": "Magnesium",
-   "group": "Ingredient",
-   "kind": "topic",
-   "score": 10,
-   "direction": "flat",
-   "growth": 0.82,
-   "recent": 5,
-   "baseline": 57,
-   "mentions": 62,
-   "sources": 48,
-   "recentSources": 4,
-   "categories": [
-    "news"
-   ],
-   "spark": [
-    1,
-    0,
-    1,
-    1,
-    3,
-    2,
-    1,
-    0,
-    0,
-    0,
-    1,
-    2,
-    2,
-    0
-   ],
-   "examples": [
-    {
-     "title": "We Asked a Doctor If You Need Magnesium When You’re Not Deficient",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNS1LMFVNTjZYdURpOXZuM2ttZDRvaXpnUUxBT3lGa2RaS1hpcF9Ga015ZnBBYWpRVGZ2emRPdUIxNEVBMEpWczNzZXlRS1pyclhkOXpkeUdxS3psSkFxSGFXNktKT2c1am10Yi04RTFkT2JwVGdVOVA5bmsxMlZrR1dDZ3ZIaG00Njk0?oc=5",
-     "source": "Verywell Health (via Google News)"
-    },
-    {
-     "title": "The Best Time to Take Magnesium for Better Sleep",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHlRMVpsdUppVjk4eFR0bEpCT19NNEJZVDVNOGRxTEJGb29VU2ZtYlJzREZCbGY1WkdfaVdpMVNoakEtRDRmR2ZIR1prYkdIVkM3ckQ2U2tVU0JWbHB5b1ZQNmFvNFdVU1VOUl9hdWFzUjdwdFlpdGhCdmdsbXB0ZkJR?oc=5",
-     "source": "AOL.com (via Google News)"
-    },
-    {
-     "title": "Can Magnesium Supplements Help Lower Blood Pressure?",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0ZTTFZxN09VSV9kTXc3RXNpLXpGZUkyRWpJbTRGektpb0J2eWlrOWpmQ1h4dmpiOXpHXzQxbEg0clRGeWJJRmhNR3l4ZHl5VU5oZ2hYNUFJMU8wQ01kVGpjdFY3cmN1NnVPYXliY20zM21IX0FaWHVsZm5qcVdENlJNelFvZw?oc=5",
-     "source": "Verywell Health (via Google News)"
     }
    ]
   },
@@ -473,15 +373,14 @@
    "direction": "down",
    "growth": 0.66,
    "recent": 6,
-   "baseline": 87,
-   "mentions": 93,
+   "baseline": 86,
+   "mentions": 92,
    "sources": 56,
    "recentSources": 6,
    "categories": [
     "news"
    ],
    "spark": [
-    5,
     2,
     1,
     8,
@@ -494,7 +393,8 @@
     1,
     2,
     1,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -515,23 +415,72 @@
    ]
   },
   {
+   "id": "collagen",
+   "label": "Collagen",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 3,
+   "direction": "flat",
+   "growth": 0.69,
+   "recent": 5,
+   "baseline": 69,
+   "mentions": 74,
+   "sources": 58,
+   "recentSources": 4,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    2,
+    3,
+    2,
+    4,
+    1,
+    4,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Liquid I.V. debuts Lychee with collagen and calcium in China",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54emxpa2ZueHRVM1lZcW0zNDdKTDhlVjd6ZjBFX0Y3TlJQcVV0Y0p4Q0lvN2JTY0dQVWJPN2QtNHRRTzRndlF5YmVYZGRrOFdOeWR5N3Zfdl9fQnlYRzlEOU5jMjRYS2tWc0hLb28wWnh0dw?oc=5",
+     "source": "Stack3d (via Google News)"
+    },
+    {
+     "title": "Collagen, creatine, CBD — the rise of the ‘supplement junkie’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjNNUXVGbnM5N3BWbV9VbmdSOVJoYVJraW80VklKZXJMeXJMQnVza3pRaEtVcEtLOWFoSDFJSmlGa2FKdVNMTS05LUI1UWFybF9TVDVtcF9JZWxaMExHXzl6NzkzTFZWMXZkRnBsa1VnN1RBX2tzU1ZkUHVPc1FRc2lqcXZ5NFA1Qzg2UFkzQTUxV0E0QzlVcnlMMVgwcEZzbUdlcTZKVGJmSnluSm5mUGpzdw?oc=5",
+     "source": "The Times (via Google News)"
+    },
+    {
+     "title": "Emrald Labs Whey + Collagen Protein Complex packs 23g of protein",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYS1Rrb0ZnVTZqNVExLWFoZmVfZFRlS2JVLTBPcDNJZ0I0dVMwc1BIZTFlQXp3Wmg5ZUgwdl9zT1JfQkNhVzhmNjdtMjZvTkl4cWFzRVR6d3Z2LVdIVktnVzI0a2NDc1dSLXE0UWZUUFZMQXdMZkJULWxpMVpVVlE?oc=5",
+     "source": "Stack3d (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "gut-health",
    "label": "Gut health",
    "group": "Health area",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.49,
+   "growth": 0.5,
    "recent": 4,
-   "baseline": 82,
-   "mentions": 86,
+   "baseline": 81,
+   "mentions": 85,
    "sources": 46,
    "recentSources": 4,
    "categories": [
     "news"
    ],
    "spark": [
-    7,
     4,
     2,
     5,
@@ -544,6 +493,7 @@
     0,
     1,
     3,
+    0,
     0
    ],
    "examples": [
@@ -565,23 +515,72 @@
    ]
   },
   {
+   "id": "magnesium",
+   "label": "Magnesium",
+   "group": "Ingredient",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.66,
+   "recent": 4,
+   "baseline": 59,
+   "mentions": 63,
+   "sources": 49,
+   "recentSources": 3,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    1,
+    1,
+    4,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0
+   ],
+   "examples": [
+    {
+     "title": "We Asked a Doctor If You Need Magnesium When You’re Not Deficient",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNS1LMFVNTjZYdURpOXZuM2ttZDRvaXpnUUxBT3lGa2RaS1hpcF9Ga015ZnBBYWpRVGZ2emRPdUIxNEVBMEpWczNzZXlRS1pyclhkOXpkeUdxS3psSkFxSGFXNktKT2c1am10Yi04RTFkT2JwVGdVOVA5bmsxMlZrR1dDZ3ZIaG00Njk0?oc=5",
+     "source": "Verywell Health (via Google News)"
+    },
+    {
+     "title": "The Best Time to Take Magnesium for Better Sleep",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHlRMVpsdUppVjk4eFR0bEpCT19NNEJZVDVNOGRxTEJGb29VU2ZtYlJzREZCbGY1WkdfaVdpMVNoakEtRDRmR2ZIR1prYkdIVkM3ckQ2U2tVU0JWbHB5b1ZQNmFvNFdVU1VOUl9hdWFzUjdwdFlpdGhCdmdsbXB0ZkJR?oc=5",
+     "source": "AOL.com (via Google News)"
+    },
+    {
+     "title": "Can Magnesium Supplements Help Lower Blood Pressure?",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0ZTTFZxN09VSV9kTXc3RXNpLXpGZUkyRWpJbTRGektpb0J2eWlrOWpmQ1h4dmpiOXpHXzQxbEg0clRGeWJJRmhNR3l4ZHl5VU5oZ2hYNUFJMU8wQ01kVGpjdFY3cmN1NnVPYXliY20zM21IX0FaWHVsZm5qcVdENlJNelFvZw?oc=5",
+     "source": "Verywell Health (via Google News)"
+    }
+   ]
+  },
+  {
    "id": "glp1",
    "label": "GLP-1 (and 'GLP-1 support')",
    "group": "Topic",
    "kind": "topic",
    "score": 0,
    "direction": "down",
-   "growth": 0.44,
-   "recent": 4,
+   "growth": 0.35,
+   "recent": 3,
    "baseline": 93,
-   "mentions": 97,
-   "sources": 50,
-   "recentSources": 4,
+   "mentions": 96,
+   "sources": 49,
+   "recentSources": 3,
    "categories": [
     "news"
    ],
    "spark": [
-    6,
     0,
     1,
     5,
@@ -594,6 +593,7 @@
     1,
     3,
     1,
+    0,
     0
    ],
    "examples": [
@@ -611,6 +611,51 @@
      "title": "Pharmacist names drink that 'could help' Mounjaro and Wegovy users",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkF3eWU5Wm9ZYnFFZGlCNFNhQ0Z1c3NpbGNPS0pNdGp5Z0xrSEdoZ3FRRnJjdEJ3WkhzNnZ1bFVwclVOYkw4VC1zbHQ0eTBxRUhQSVlTcXhZNTAyeUNVWk1UNGUwcmhGZjNsWGdVWVgwV1RXeGRWcTItNTFnaDhmdDJsTmNoYWtvV0HSAY8BQVVfeXFMT2xud1lacFBBNlA5UjYtZmlCQUFhcnZqbEg2S3RsTDMtaDJfVE5wb1FFdS0wZkktOUE5SWFxMnRkcmo3SXJ4SmVBTjZkbUl0R2VzcDdld200Mnp1Y2pjRkN2WnREQjZyR2hfU3hSdWJDekpsZUlyeW43WnBoaVJyQS1HNVVlNVlFd2lXcjB0bXM?oc=5",
      "source": "The Mirror (via Google News)"
+    }
+   ]
+  },
+  {
+   "id": "longevity",
+   "label": "Longevity & healthy ageing",
+   "group": "Health area",
+   "kind": "topic",
+   "score": 0,
+   "direction": "down",
+   "growth": 0.56,
+   "recent": 2,
+   "baseline": 39,
+   "mentions": 41,
+   "sources": 24,
+   "recentSources": 2,
+   "categories": [
+    "news"
+   ],
+   "spark": [
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0
+   ],
+   "examples": [
+    {
+     "title": "Longevity Experts Reveal 2027 Health Trends to Watch — and What’s Overhyped",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3lENWVlODdJcEMwT2NWa3M5UG1teHg0c2JOZC1WRE1BMVJuMUkwU1Z5VzRja1BjbS0tbmxaZW1HemZ5QzVsbDJzUTJSWGVDODNacG5xRUlMQTd3SXFlaWtMbE9pSjFzRTkxUE1KOWRDLUhSZmwybVdDS1NCSW9TNmRNX3BtUmplY0Q3UEhIaVZJTk1mMTkxVVZ0WHM1blY5?oc=5",
+     "source": "SSBCrack (via Google News)"
+    },
+    {
+     "title": "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWE8tWklLa1RtbzRpTlk3SFdBZHFVeGVsd2RscGZYT1ZJa2lqTlhQWWRpY2hZRHFMVHFoVlBvd0RSeGtmY1BHSnVWTEZkbktUZ1dYRWplTldNOGp4V0JEQ2FWUG8yamp5Skx2U3hDNy1NMGNIUkZrZWp0S1dtVjV5bEZXZGJJejREOUJoYllJSVoxbkV2bGfSAZsBQVVfeXFMTkxSdzUwN3d3a1ZfOGJCWDRVWTBmaFFSZGRpWk9zVl9xNHkteVR6NlNkRXY5RXQzNzhjN0llXzNDX2lUUU8wY1VYeFdibl9yZzRwTU9wUjV1Z3dNU0ZvdFNCRlNvVVFmY3VURHpmZFNNV3RuOFFhcTdUTFEySDQ0WGhxbTExM1RkVzFGa1Z1eHB6NUFkZjJESXZKaU0?oc=5",
+     "source": "Fox News (via Google News)"
     }
    ]
   },
@@ -633,7 +678,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -644,6 +688,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "examples": [
@@ -681,7 +726,6 @@
    "spark": [
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -692,7 +736,8 @@
     8,
     7,
     5,
-    3
+    3,
+    0
    ],
    "examples": [
     {
@@ -739,10 +784,10 @@
     0,
     0,
     0,
-    0,
     1,
     4,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -789,9 +834,9 @@
     0,
     0,
     0,
-    0,
     3,
     1,
+    0,
     0
    ],
    "examples": [
@@ -839,9 +884,9 @@
     0,
     0,
     0,
-    0,
     3,
     1,
+    0,
     0
    ],
    "examples": [
@@ -885,14 +930,14 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
     1,
     1,
     2,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -940,8 +985,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0
    ],
    "examples": [
@@ -989,9 +1034,9 @@
     0,
     0,
     0,
-    0,
     2,
     1,
+    0,
     0
    ],
    "examples": [
@@ -1039,10 +1084,10 @@
     0,
     0,
     0,
-    0,
     1,
     1,
-    1
+    1,
+    0
    ],
    "examples": [
     {
@@ -1064,6 +1109,28 @@
   }
  ],
  "items": [
+  {
+   "id": "8ed12f4a",
+   "title": "Joe Rogan's favorite supplement faces new rules",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUNxclkxZWc0Tnd1RTMtMmdFTmNPOXJmVERRZE5YTzd3VUpVeThtbXBoeGhHV0xmbHpSUmd3WmREbUZqemtuRE4zd2lwNGtzWmdsS3JpWHN5ZWg5NEhVZzY0QUNlWThwMWkxRHVYRnoxcU5TR1p1aldoRWhUVkpNZ0YzU0REbGd5R3BNYkJpRTlndkxVc0ttWHlPS2pXc0NENTBxanB3?oc=5",
+   "date": "2027-01-01T00:22:00+00:00",
+   "source": "Newsweek (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "976a5683",
+   "title": "Just Ingredients launches convenient sugarless Creatine Quick Stix",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVmpiQXoxUUdqQVhETDdqUnpVeTd3RDJQOHpRelpnVE5ISmtYaTd0RkVFU051emxsdHQ0Tm9Gd3pzMlRLU09jZFBBMUVjOEVzMG1xQXBRbFBFVHM5eDdBd1U1cFlubEZWbUFfbVoxTkNWVVZtdUVTSA?oc=5",
+   "date": "2026-12-31T21:26:00+00:00",
+   "source": "Stack3d (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "creatine"
+   ]
+  },
   {
    "id": "d54d3d62",
    "title": "SARS Seizes Unregistered Medicines Worth Over R50 Million at OR Tambo Airport",
@@ -1095,6 +1162,18 @@
    "topics": []
   },
   {
+   "id": "d6ef0431",
+   "title": "Longevity Experts Reveal 2027 Health Trends to Watch — and What’s Overhyped",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3lENWVlODdJcEMwT2NWa3M5UG1teHg0c2JOZC1WRE1BMVJuMUkwU1Z5VzRja1BjbS0tbmxaZW1HemZ5QzVsbDJzUTJSWGVDODNacG5xRUlMQTd3SXFlaWtMbE9pSjFzRTkxUE1KOWRDLUhSZmwybVdDS1NCSW9TNmRNX3BtUmplY0Q3UEhIaVZJTk1mMTkxVVZ0WHM1blY5?oc=5",
+   "date": "2026-12-31T15:35:20+00:00",
+   "source": "SSBCrack (via Google News)",
+   "category": "news",
+   "summary": "",
+   "topics": [
+    "longevity"
+   ]
+  },
+  {
    "id": "62d79e47",
    "title": "Life-threatening health risks: Patients warned over recalled blood pressure medication",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTduTUZ2Q1NpbUl3RzBsVmpuU01LVlBVdTJhbDlvWDlsN040MzkxY3VQcV9wQ1E5bXBsR0dVN3Foc1VGNjZGYjB1a3V6WElBY3BRNHNVYzlmTTdqZnMwTWJacXFkeTJKaWxrWGFUekNyYS1tN05KczBDUkpKdDVfcVU5aXdTNlRmb2RnTGlIb2xwUmtLQ0RSNGJDT0l6NjZDQkdWaVFFYU5DQVlPV2dmRDRPQkJmcFdYRTdGMGxKTjBscjgydm9qR0V3?oc=5",
@@ -1106,6 +1185,16 @@
     "heart",
     "recalls"
    ]
+  },
+  {
+   "id": "a1b8330c",
+   "title": "Cash-strapped Seres considers restructuring, winding down among available options",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUdzLWd2V3FrR0hwenpQZUlMbjVBQ1A0MTRobVNwVjNZN3l6X1lJd2dJX2I0RURQb0RwRHU0V1cxVjRsM3JDWE1ydG9ZX3YwTXJ0dEo2Vi1JekxtSk1wMUJZRnFRUTRzeWh1ZThsRHM2X3dfU3gyYkRKMi1YVlRJMDJTYlBSRElhMXJNMjBNOWJfNWEycnNfMVgyRWNTRjNJdHhjVFNNYnB5dGhGbkUwQndSVGNiRXVzenc?oc=5",
+   "date": "2026-12-31T13:55:00+00:00",
+   "source": "Fierce Biotech (via Google News)",
+   "category": "pharma",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "e6825f24",
@@ -4465,55 +4554,9 @@
    "category": "pharma",
    "summary": "",
    "topics": []
-  },
-  {
-   "id": "e0e4d9ae",
-   "title": "The parallel clinical and consumer markets for GLP-1RAs",
-   "link": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
-   "date": "2026-12-23T08:30:00+00:00",
-   "source": "Pharmaceutical Technology",
-   "category": "pharma",
-   "summary": "Massive consumer interest in GLP-1RAs is leading drug developers to explore a consumer-oriented approach.",
-   "topics": []
-  },
-  {
-   "id": "9cfa9679",
-   "title": "6 Doctors Agree on These Supplements for Helping to Lower Blood Pressure",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2dyQkhvM0NQZmJoQmNmb3lkMm1EdTJmMkdxakduM0htVlVKZGNMR0FsYkFjOFFNSHRzTm9Hc1o0emEyS09BRUJRdG5vVUNFaXRCTnpqQUxvMmMwLWNZc0lCSTNnVDBESWdnekw3NnhMQ0M1MmMwVE9MZ3ZGTkItMFRjQm0xR2R4?oc=5",
-   "date": "2026-12-23T08:00:00+00:00",
-   "source": "Verywell Health (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "heart"
-   ]
-  },
-  {
-   "id": "ea95d7e0",
-   "title": "14 best collagen supplements 2027, tested by 350 panellists",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2owSlloMmdmYU9tQWk5UmxEV2RaR2p6WTVjR1ZxVXg3dnM1a090UHBRMzg0NFlKQjRhZnhHdGVERG1CRHZhUnJkcGNtWF9pSHQxekw4WlJodmlwaGFEVndDV2pFcnN4OXZxdDBrX1FzVG5EYmtjb3N6YUNvQWxBZng1MzdjbkxkN2Q1NVRVRlBQUQ?oc=5",
-   "date": "2026-12-23T08:00:00+00:00",
-   "source": "Good Housekeeping (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "collagen"
-   ]
-  },
-  {
-   "id": "1f93b6b0",
-   "title": "Probiotic Supplements Review (Including Pet Probiotics) & Top Picks",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xM2NKc1o5bVh5OXFndmt3SlVaZ254Mkx0N2JFTjRkZEk5OTVIQkptTkxrNTdFV29BSTNrYW5CVWkxUnRmcDJoWjNSTmRXem9kbTVBVHotaklyY1NwRUdid3lRWGs5cTNDNncxY3F0MTZ3UkNtbHcwYw?oc=5",
-   "date": "2026-12-23T08:00:00+00:00",
-   "source": "ConsumerLab.com (via Google News)",
-   "category": "news",
-   "summary": "",
-   "topics": [
-    "probiotics"
-   ]
   }
  ],
- "itemCount": 2057,
+ "itemCount": 2046,
  "sources": [
   {
    "name": "NutraIngredients",
@@ -4537,7 +4580,7 @@
    "category": "news",
    "ok": true,
    "items": 30,
-   "new": 1
+   "new": 0
   },
   {
    "name": "SupplySide Supplement Journal",
@@ -4560,24 +4603,25 @@
    "url": "https://news.google.com/rss/search?q=nutraceutical+trend+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 39,
-   "new": 0
+   "items": 42,
+   "new": 2
   },
   {
    "name": "Google News: probiotics",
    "url": "https://news.google.com/rss/search?q=probiotics+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 67,
-   "new": 4
+   "items": 65,
+   "new": 0
   },
   {
    "name": "Google News: gut health",
    "url": "https://news.google.com/rss/search?q=gut+health+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
-   "ok": true,
-   "items": 100,
-   "new": 2
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "no items parsed (HTTP 200)"
   },
   {
    "name": "Google News: creatine",
@@ -4592,8 +4636,8 @@
    "url": "https://news.google.com/rss/search?q=magnesium+supplement+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 37,
-   "new": 0
+   "items": 38,
+   "new": 1
   },
   {
    "name": "Google News: collagen",
@@ -4608,8 +4652,8 @@
    "url": "https://news.google.com/rss/search?q=GLP-1+supplements+when%3A30d&hl=en-US&gl=US&ceid=US:en",
    "category": "news",
    "ok": true,
-   "items": 66,
-   "new": 4
+   "items": 65,
+   "new": 1
   },
   {
    "name": "BioPharma Dive",
@@ -4672,8 +4716,8 @@
    "url": "https://news.google.com/rss/search?q=SAHPRA+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA:en",
    "category": "regulatory",
    "ok": true,
-   "items": 73,
-   "new": 8
+   "items": 72,
+   "new": 0
   },
   {
    "name": "Google News: supplements South Africa",
@@ -4681,7 +4725,7 @@
    "category": "sa",
    "ok": true,
    "items": 52,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Health-e News",
@@ -4712,10 +4756,9 @@
    "name": "Food Business Africa",
    "url": "https://www.foodbusinessafrica.com/feed/",
    "category": "sa",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 10,
+   "new": 0
   },
   {
    "name": "Reddit r/Supplements",
@@ -4733,7 +4776,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "name": "Reddit r/southafrica (supplements)",
@@ -4742,7 +4785,7 @@
    "ok": false,
    "items": 0,
    "new": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "YouTube: Andrew Huberman (example channel)",
@@ -4750,7 +4793,7 @@
    "category": "social",
    "ok": true,
    "items": 15,
-   "new": 1
+   "new": 0
   }
  ],
  "summary": null
